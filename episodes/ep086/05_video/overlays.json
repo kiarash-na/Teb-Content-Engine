@@ -1,0 +1,9 @@
+{
+  "$comment": "Episode-specific graphics on the long-form, anchored to recorder time (the words they follow). Lower thirds and chapter tags are automatic; list only the extras here.",
+  "info": [
+    { "id": "F2", "at_src": 1604.7, "dur": 8,
+      "label": "For scale",
+      "text": "One simple chatbot answer ≈ **0.3 Wh**: a 10 W LED bulb for about 2 minutes, or a TV for about 10 seconds.",
+      "source": "Epoch AI, 2025" }
+  ]
+}

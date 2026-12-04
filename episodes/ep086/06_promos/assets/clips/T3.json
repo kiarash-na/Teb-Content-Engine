@@ -1,0 +1,87 @@
+{
+ "id": "T3",
+ "src_t0": 338.042,
+ "src_t1": 343.164,
+ "duration": 5.122,
+ "sync_lag_ms": -4.1,
+ "words": [
+  {
+   "text": "Team",
+   "start": 0.15,
+   "end": 0.39,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "of",
+   "start": 0.45,
+   "end": 0.57,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "roughly",
+   "start": 0.65,
+   "end": 1.01,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "12",
+   "start": 1.07,
+   "end": 1.37,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "people.",
+   "start": 1.41,
+   "end": 1.771,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "I",
+   "start": 2.611,
+   "end": 2.711,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "reduced",
+   "start": 2.811,
+   "end": 3.391,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "it",
+   "start": 3.531,
+   "end": 3.631,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "to",
+   "start": 3.851,
+   "end": 4.051,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "one",
+   "start": 4.371,
+   "end": 4.491,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "and",
+   "start": 4.531,
+   "end": 4.611,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "a",
+   "start": 4.631,
+   "end": 4.651,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "half,",
+   "start": 4.731,
+   "end": 4.972,
+   "speaker": "kiarash"
+  }
+ ]
+}

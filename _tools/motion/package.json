@@ -1,0 +1,25 @@
+{
+  "name": "teb-motion",
+  "private": true,
+  "description": "TEB content engine motion templates (Remotion). Per-episode work is a props JSON, not code.",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.544",
+    "@remotion/google-fonts": "4.0.544",
+    "@remotion/layout-utils": "4.0.544",
+    "@remotion/media-utils": "4.0.544",
+    "@remotion/shapes": "4.0.544",
+    "@remotion/transitions": "4.0.544",
+    "@remotion/captions": "4.0.544",
+    "remotion": "4.0.544",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}

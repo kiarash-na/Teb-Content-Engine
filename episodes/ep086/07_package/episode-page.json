@@ -1,0 +1,48 @@
+{
+  "$comment": "Every block of TEB's episode page (_shared/episode-page.md). Timestamps are on the edited episode (YouTube = Spotify). Written 2026-11-17 from the transcript; figures attributed or sourced (see flag F6 on the $500).",
+  "title": "Your ChatGPT Subscription Doesn't Cost $20: Data Centers & the Grid | Kiarash N.A., 1slash | S2E17",
+  "byline": "with Kiarash N.A. · 1slash · 50 m",
+  "tldr": "A $20 AI subscription is a subsidised ticket. Kiarash N.A. estimates that serving an average ChatGPT Plus user costs about $52 a month and a heavy user up to $175, with investors covering the gap. Prices can't jump overnight, so limits and metering come instead. His bet: small, specialised models on local hardware, which would also make AI demand easier for the grid.",
+  "synopsis": "Daniel Schaub opens with Gmail's free gigabyte and today's AI losses: who pays when the subsidy ends? Kiarash N.A., an AI researcher and builder who runs AI systems for SMEs at 1slash, walks through what happens physically when you press Enter, why serving AI is expensive, and how he rebuilt a 12-person venture around agents. They cover what a single query costs in energy, why free tiers won't change much, and how the money flows from chip makers to model labs. Looking ahead, Kiarash argues for small models running locally, and Daniel connects that to grid flexibility. \"You cannot say today it costs 20 bucks and tomorrow is 40,\" Kiarash says, which is why limits arrive before price rises. The episode closes on one piece of advice: train your people.",
+  "metrics": [
+    { "figure": "$52 / $175", "what": "real monthly cost of a $20 ChatGPT Plus plan, average vs heavy user (Kiarash's research)", "t": "40:23" },
+    { "figure": "$520 / $3,500", "what": "the same for the $200 tier", "t": "40:48" },
+    { "figure": "~$5 B", "what": "OpenAI's loss in 2024, on about $3.7 B revenue", "t": "01:55" },
+    { "figure": "12 → 1.5", "what": "people needed after Kiarash rebuilt a venture around AI agents", "t": "05:46" },
+    { "figure": "0.3 Wh", "what": "energy of one simple chatbot answer, about a 10 W LED bulb for 2 minutes (Epoch AI)", "t": "26:00" },
+    { "figure": "~1,000 TWh", "what": "global data-centre electricity by 2030 (the IEA projects about 945 TWh)", "t": "33:14" }
+  ],
+  "topics": ["ai costs", "subscriptions", "data centers", "energy consumption", "grid flexibility", "small language models", "ai agents", "smes"],
+  "stats": { "duration": "49:30", "words": 7327, "questions": 50 },
+  "timeline": [
+    { "t": "00:00", "title": "The $20 question", "line": "Gmail's free gigabyte, billion-dollar losses, and who pays when the subsidy ends" },
+    { "t": "02:48", "title": "From 12 people to one", "line": "How Kiarash rebuilt a 12-person venture around AI agents, and why he works with SMEs" },
+    { "t": "08:00", "title": "The bill behind the chat", "line": "Why AI is expensive to serve, and Moonshot's waitlist when demand outran compute" },
+    { "t": "11:04", "title": "$20 in, $500 out", "line": "Kiarash's first estimate of the real cost per subscription, and why prices can't jump overnight" },
+    { "t": "14:48", "title": "Free tiers and lock-in", "line": "What the free tier is for, and how to keep your data portable" },
+    { "t": "19:19", "title": "What happens when you press Enter", "line": "A plain-language tour of inference, probabilities and guardrails" },
+    { "t": "21:31", "title": "Regulate first or later?", "line": "US and China vs Europe, and why big AI asks for regulation" },
+    { "t": "25:50", "title": "The cost of one query", "line": "0.3 Wh, prompting habits, and whether \"please\" costs money" },
+    { "t": "31:55", "title": "Who funds the losses", "line": "The investment chain from chips to model labs" },
+    { "t": "32:56", "title": "1,000 TWh and smaller models", "line": "Why the future is small, specialised models on local hardware" },
+    { "t": "36:00", "title": "AI and the grid", "line": "Distributed compute, idle weekends and flexible demand" },
+    { "t": "40:01", "title": "Quick-fire: the real numbers", "line": "Real cost per plan, the most overhyped claim, one number and one date" },
+    { "t": "46:42", "title": "Advice: train your people", "line": "Why training, not tools, is the bottleneck" }
+  ],
+  "insights": [
+    { "headline": "Your $20 plan is a subsidised ticket.", "body": "Serving a chatbot costs more than the subscription brings in. By Kiarash's research-based numbers, an average ChatGPT Plus user costs about $52 a month and a heavy user up to $175; on the $200 tier, $520 to $3,500. Investors cover the difference, which is why the big labs report billion-dollar losses." },
+    { "headline": "Prices can't jump, so limits arrive instead.", "body": "Subscriptions live on trust: a provider cannot charge 20 today and 40 tomorrow. So usage gets rationed with rate limits, like five-hour windows. If running costs don't fall fast enough, Kiarash expects a move to metered, pay-per-use pricing, as Sam Altman has suggested." },
+    { "headline": "The next wave is small and local.", "body": "Kiarash expects a handful of small, specialised models running on laptops and gaming PCs to cover most business needs, instead of one giant model in a remote data centre. That cuts cost, keeps data in-house, and supports Europe's push for digital sovereignty." },
+    { "headline": "Idle compute is grid flexibility.", "body": "Distributed compute changes where and when AI uses power. A company's own servers sit idle at weekends: jobs can run then, or the capacity can be rented out. Scheduling AI work for cheap or quiet hours turns it from a concentrated load into flexible demand." },
+    { "headline": "Train people, not tools.", "body": "The bottleneck isn't the latest tool; it's training. Teach people how the systems work, down to what a token is, and within one or two months they become AI-powered employees. That is Kiarash's advice to every company, and to anyone worried about their job." }
+  ],
+  "quotes": [
+    { "quote": "Like you pay 20… 480 is covered by the investor.", "speaker": "Kiarash N.A.", "t": "11:15", "note": "from his first, back-of-envelope estimate ($500 per $20 plan)" },
+    { "quote": "You cannot say today it costs 20 bucks and tomorrow is 40.", "speaker": "Kiarash N.A.", "t": "12:47" },
+    { "quote": "When something is free, you are the product.", "speaker": "Daniel Schaub", "t": "14:48" },
+    { "quote": "The future of this AI technology is going to be smaller, specialized models that can run in any laptop.", "speaker": "Kiarash N.A.", "t": "34:07" },
+    { "quote": "The computers are sleeping. Guess what? You can run a few things until Monday morning.", "speaker": "Kiarash N.A.", "t": "39:26" },
+    { "quote": "Become an AI-native, AI-powered employee.", "speaker": "Kiarash N.A.", "t": "47:10" }
+  ],
+  "transcript": { "srt": "ep086_captions_en.srt", "vtt": "ep086_captions_en.vtt", "speaker_labelled": "../02_transcribe/transcript.md (recorder time)" }
+}

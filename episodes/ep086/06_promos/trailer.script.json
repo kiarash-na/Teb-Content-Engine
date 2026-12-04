@@ -1,0 +1,37 @@
+{
+  "$comment": "ep086 trailer v2: beat-indexed script (beat 0 = 3 bars before the first drop; 4 beats = 1 bar = 2.67 s; drops at b12, b32, b56). Daniel opens (T6) and asks who pays (T7). Build: _tools/py _tools/trailer_props.py; render: see stages/06_promos.",
+  "music": "_shared/music/ikoliks-how-ya-feeling-out-there.wav",
+  "logo": "_shared/brand/logo/teb-logo-white.png",
+  "drop_after_s": 8,
+  "lead_bars": 3,
+  "tail_s": 1.6,
+  "music_solo_lufs": -17,
+  "duck_db": 14,
+  "fps": { "9x16": 50, "4x5": 25, "16x9": 50 },
+  "flash_beats": [12, 28, 40, 56],
+  "scenes": [
+    { "type": "bite", "b0": 0, "b1": 6, "clip": "T6",
+      "headline": { "b": 1.75, "text": "The real cost?", "style": "accent" } },
+    { "type": "kinetic", "b0": 6, "b1": 12, "words": [
+      { "b": 6, "text": "You" }, { "b": 6.5, "text": "pay" }, { "b": 7, "text": "$20", "style": "gold" },
+      { "b": 8, "text": "a month." },
+      { "b": 9.5, "text": "The company", "br": true }, { "b": 10.5, "text": "pays…", "style": "accent" } ] },
+    { "type": "bite", "b0": 12, "b1": 20, "clip": "T1",
+      "headline": { "b": 16.5, "text": "$500", "sub": "his estimate for a $20 plan", "style": "gold" } },
+    { "type": "bite", "b0": 20, "b1": 24, "clip": "T7",
+      "headline": { "b": 21, "text": "$480?", "sub": "who covers the rest", "style": "gold" } },
+    { "type": "bite", "b0": 24, "b1": 28, "clip": "T2",
+      "headline": { "b": 25, "text": "Investors.", "sub": "for now", "style": "accent" } },
+    { "type": "numbers", "b0": 28, "b1": 40, "title": "Why AI burns cash", "items": [
+      { "b": 28, "value": 5, "prefix": "$", "suffix": "B", "label": "OpenAI lost in 2024, on $3.7B revenue", "source": "NYT / CNBC" },
+      { "b": 32, "value": 7.3, "prefix": "$", "suffix": "B", "decimals": 1, "label": "Anthropic's 2025 compute bill, on $4.6B revenue", "source": "Reuters" },
+      { "b": 36, "value": 945, "suffix": " TWh", "label": "data-centre power by 2030: about Japan", "source": "IEA" } ] },
+    { "type": "bite", "b0": 40, "b1": 48, "clip": "T3",
+      "headline": { "b": 45, "text": "12 → 1.5", "sub": "people on the team", "style": "accent" } },
+    { "type": "kinetic", "b0": 48, "b1": 50, "words": [
+      { "b": 48, "text": "Metered", "style": "accent" }, { "b": 48.75, "text": "like" }, { "b": 49.25, "text": "electricity?" } ] },
+    { "type": "bite", "b0": 50, "b1": 56, "clip": "T4" },
+    { "type": "end", "b0": 56, "b1": 64, "title": ["The", "*real*", "price", "of AI"],
+      "subtitle": "Daniel Schaub × Kiarash N.A. · The Energy Bridge", "cta": "Full episode · YouTube & Spotify", "tag": "S2E17" }
+  ]
+}

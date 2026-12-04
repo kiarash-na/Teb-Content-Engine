@@ -1,0 +1,57 @@
+{
+ "id": "T6",
+ "src_t0": 49.019,
+ "src_t1": 52.62,
+ "duration": 3.601,
+ "sync_lag_ms": 0.8,
+ "words": [
+  {
+   "text": "How",
+   "start": 0.15,
+   "end": 0.311,
+   "speaker": "daniel"
+  },
+  {
+   "text": "much",
+   "start": 0.431,
+   "end": 0.691,
+   "speaker": "daniel"
+  },
+  {
+   "text": "is",
+   "start": 0.891,
+   "end": 0.971,
+   "speaker": "daniel"
+  },
+  {
+   "text": "the",
+   "start": 1.011,
+   "end": 1.131,
+   "speaker": "daniel"
+  },
+  {
+   "text": "real",
+   "start": 1.211,
+   "end": 1.451,
+   "speaker": "daniel"
+  },
+  {
+   "text": "cost",
+   "start": 1.591,
+   "end": 1.951,
+   "speaker": "daniel"
+  },
+  {
+   "text": "of",
+   "start": 2.371,
+   "end": 2.471,
+   "speaker": "daniel"
+  },
+  {
+   "text": "AI?",
+   "start": 2.611,
+   "end": 3.451,
+   "speaker": "daniel"
+  }
+ ]
+}

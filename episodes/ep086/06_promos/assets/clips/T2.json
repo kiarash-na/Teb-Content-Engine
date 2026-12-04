@@ -1,0 +1,45 @@
+{
+ "id": "T2",
+ "src_t0": 674.811,
+ "src_t1": 677.152,
+ "duration": 2.341,
+ "sync_lag_ms": 1.7,
+ "words": [
+  {
+   "text": "480",
+   "start": 0.15,
+   "end": 0.41,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "is",
+   "start": 0.51,
+   "end": 0.97,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "covered",
+   "start": 1.03,
+   "end": 1.35,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "by",
+   "start": 1.411,
+   "end": 1.531,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "the",
+   "start": 1.571,
+   "end": 1.671,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "investor.",
+   "start": 1.711,
+   "end": 2.191,
+   "speaker": "kiarash"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "$comment": "Crops on the 1920x1080 camera as [x, y, w, h]. Measured 2026-11-17 on frames at 400/672/1300/2000 s. Heads: eye-line centres. seats: 3:4 singles for the vertical promos (eyes ~37% from the top, lead room toward the other speaker). shots: 16:9 long-form shots, 1.35x at most so the 1080p source stays sharp.",
+  "camera": [1920, 1080],
+  "heads": { "daniel": [582, 511], "kiarash": [1205, 466] },
+  "seats": {
+    "daniel": [330, 215, 600, 800],
+    "kiarash": [865, 170, 600, 800]
+  },
+  "shots": {
+    "wide": [0, 0, 1920, 1080],
+    "two": [97, 112, 1600, 900],
+    "lean_daniel": [40, 190, 1422, 800],
+    "lean_kiarash": [323, 150, 1422, 800]
+  }
+}

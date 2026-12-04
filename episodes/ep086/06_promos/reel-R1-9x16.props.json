@@ -1,0 +1,543 @@
+{
+ "format": "9x16",
+ "fps": 50,
+ "clip": "R1",
+ "clipDuration": 32.546,
+ "endCard": 2.6,
+ "hook": [
+  {
+   "text": "What"
+  },
+  {
+   "text": "does"
+  },
+  {
+   "text": "your"
+  },
+  {
+   "text": "$20",
+   "style": "gold"
+  },
+  {
+   "text": "AI"
+  },
+  {
+   "text": "plan"
+  },
+  {
+   "text": "really"
+  },
+  {
+   "text": "cost?"
+  }
+ ],
+ "kicker": "THE ENERGY BRIDGE · S2E17",
+ "words": [
+  {
+   "text": "I",
+   "start": 0.2,
+   "end": 0.24,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "did",
+   "start": 0.28,
+   "end": 0.42,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "a",
+   "start": 0.48,
+   "end": 0.5,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "little",
+   "start": 0.54,
+   "end": 0.7,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "bit",
+   "start": 0.72,
+   "end": 0.82,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "of",
+   "start": 0.86,
+   "end": 0.96,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "my",
+   "start": 1.0,
+   "end": 1.141,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "own",
+   "start": 1.241,
+   "end": 1.401,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "math.",
+   "start": 1.441,
+   "end": 2.781,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "I",
+   "start": 3.982,
+   "end": 4.102,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "estimate",
+   "start": 4.262,
+   "end": 4.982,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "that",
+   "start": 6.183,
+   "end": 6.623,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "the",
+   "start": 6.663,
+   "end": 6.783,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "$20",
+   "start": 6.759,
+   "end": 7.2,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "subscription",
+   "start": 7.263,
+   "end": 7.964,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "is",
+   "start": 8.244,
+   "end": 8.324,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "more",
+   "start": 8.564,
+   "end": 8.844,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "or",
+   "start": 8.924,
+   "end": 9.004,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "less",
+   "start": 9.064,
+   "end": 9.224,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "$500",
+   "start": 9.381,
+   "end": 9.942,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "for",
+   "start": 9.985,
+   "end": 10.105,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "the",
+   "start": 10.125,
+   "end": 10.185,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "company",
+   "start": 10.245,
+   "end": 10.625,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "at",
+   "start": 10.665,
+   "end": 10.785,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "the",
+   "start": 10.805,
+   "end": 12.726,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "moment.",
+   "start": 12.766,
+   "end": 13.006,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "$500.",
+   "start": 13.306,
+   "end": 13.667,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "of",
+   "start": 13.458,
+   "end": 13.518,
+   "speaker": "daniel"
+  },
+  {
+   "text": "20,",
+   "start": 13.718,
+   "end": 13.858,
+   "speaker": "daniel"
+  },
+  {
+   "text": "okay.",
+   "start": 13.938,
+   "end": 14.259,
+   "speaker": "daniel"
+  },
+  {
+   "text": "Like",
+   "start": 14.567,
+   "end": 14.747,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "you",
+   "start": 14.767,
+   "end": 14.907,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "pay",
+   "start": 14.947,
+   "end": 15.147,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "20,",
+   "start": 15.347,
+   "end": 15.567,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "Oh,",
+   "start": 16.3,
+   "end": 16.56,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "480",
+   "start": 16.468,
+   "end": 16.728,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "is",
+   "start": 16.828,
+   "end": 17.288,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "covered",
+   "start": 17.348,
+   "end": 17.668,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "by",
+   "start": 17.729,
+   "end": 17.849,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "the",
+   "start": 17.889,
+   "end": 17.989,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "investor.",
+   "start": 18.029,
+   "end": 18.509,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "And",
+   "start": 19.719,
+   "end": 19.839,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "the",
+   "start": 19.879,
+   "end": 19.959,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "company",
+   "start": 20.019,
+   "end": 20.52,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "and,",
+   "start": 20.64,
+   "end": 20.8,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "you",
+   "start": 21.08,
+   "end": 21.16,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "know.",
+   "start": 21.22,
+   "end": 21.36,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "And",
+   "start": 22.003,
+   "end": 22.063,
+   "speaker": "daniel"
+  },
+  {
+   "text": "for",
+   "start": 22.083,
+   "end": 22.223,
+   "speaker": "daniel"
+  },
+  {
+   "text": "the",
+   "start": 22.243,
+   "end": 22.343,
+   "speaker": "daniel"
+  },
+  {
+   "text": "other",
+   "start": 22.383,
+   "end": 22.683,
+   "speaker": "daniel"
+  },
+  {
+   "text": "tiers?",
+   "start": 22.884,
+   "end": 23.184,
+   "speaker": "daniel"
+  },
+  {
+   "text": "Yeah.",
+   "start": 23.204,
+   "end": 24.064,
+   "speaker": "daniel"
+  },
+  {
+   "text": "Yeah,",
+   "start": 23.561,
+   "end": 23.902,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "I",
+   "start": 24.002,
+   "end": 24.162,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "mean,",
+   "start": 24.262,
+   "end": 24.462,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "if",
+   "start": 24.742,
+   "end": 24.822,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "you",
+   "start": 24.862,
+   "end": 25.002,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "move",
+   "start": 25.042,
+   "end": 25.242,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "to",
+   "start": 25.282,
+   "end": 25.442,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "100",
+   "start": 25.462,
+   "end": 25.563,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "euro",
+   "start": 25.583,
+   "end": 26.743,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "tier,",
+   "start": 26.763,
+   "end": 27.544,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "100",
+   "start": 27.624,
+   "end": 27.844,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "bucks",
+   "start": 27.884,
+   "end": 28.104,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "tier",
+   "start": 28.144,
+   "end": 28.424,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "for",
+   "start": 28.484,
+   "end": 28.704,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "Anthropic,",
+   "start": 28.824,
+   "end": 29.305,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "for",
+   "start": 29.325,
+   "end": 29.445,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "example,",
+   "start": 29.505,
+   "end": 29.945,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "it's",
+   "start": 30.065,
+   "end": 30.185,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "couple",
+   "start": 30.465,
+   "end": 30.786,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "of",
+   "start": 30.806,
+   "end": 30.886,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "thousand",
+   "start": 30.926,
+   "end": 31.386,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "easily.",
+   "start": 31.666,
+   "end": 32.046,
+   "speaker": "kiarash"
+  }
+ ],
+ "shots": [
+  {
+   "speaker": "kiarash",
+   "start": 0.0,
+   "end": 13.34
+  },
+  {
+   "speaker": "daniel",
+   "start": 13.34,
+   "end": 14.44
+  },
+  {
+   "speaker": "kiarash",
+   "start": 14.44,
+   "end": 21.88
+  },
+  {
+   "speaker": "daniel",
+   "start": 21.88,
+   "end": 23.44
+  },
+  {
+   "speaker": "kiarash",
+   "start": 23.44,
+   "end": 32.54
+  }
+ ],
+ "speakers": {
+  "daniel": {
+   "name": "Daniel Schaub",
+   "role": "Co-founder & Host, The Energy Bridge"
+  },
+  "kiarash": {
+   "name": "Kiarash N.A.",
+   "role": "AI Researcher & Builder, 1slash"
+  }
+ },
+ "emphasis": [
+  {
+   "word": "$20",
+   "t": 6.759
+  }
+ ],
+ "end": {
+  "title": [
+   "The",
+   "*real*",
+   "price",
+   "of",
+   "AI"
+  ],
+  "subtitle": "Daniel Schaub × Kiarash N.A.",
+  "cta": "Full episode · YouTube & Spotify",
+  "tag": "S2E17 · The Energy Bridge podcast"
+ },
+ "logo": "logo/teb-logo-white.png"
+}

@@ -1,0 +1,70 @@
+{
+ "mapping": "t_cam = a * t_rec + b  (t_rec = recorder/WAV time, t_cam = camera/video time, seconds)",
+ "a": 1.0000013137543045,
+ "b": -8.126703714148006,
+ "offset_s": -8.1267,
+ "drift_ppm": 1.31,
+ "drift_over_recording_ms": 4.0,
+ "coarse_offset_s": -8.119,
+ "coarse_peak_ratio": 18.89,
+ "dur_rec_s": 3041.608,
+ "dur_cam_s": 3063.84,
+ "points": [
+  {
+   "t_rec": 60.0,
+   "t_cam": 51.87308,
+   "peak_ratio": 1.26,
+   "residual_ms": -0.3
+  },
+  {
+   "t_rec": 422.701,
+   "t_cam": 414.57401,
+   "peak_ratio": 1.12,
+   "residual_ms": -0.84
+  },
+  {
+   "t_rec": 785.402,
+   "t_cam": 777.27933,
+   "peak_ratio": 1.25,
+   "residual_ms": 3.0
+  },
+  {
+   "t_rec": 1148.103,
+   "t_cam": 1139.97669,
+   "peak_ratio": 1.31,
+   "residual_ms": -1.11
+  },
+  {
+   "t_rec": 1510.804,
+   "t_cam": 1502.67791,
+   "peak_ratio": 1.02,
+   "residual_ms": -1.37
+  },
+  {
+   "t_rec": 1873.505,
+   "t_cam": 1865.37932,
+   "peak_ratio": 1.72,
+   "residual_ms": -1.44
+  },
+  {
+   "t_rec": 2236.206,
+   "t_cam": 2228.08417,
+   "peak_ratio": 1.1,
+   "residual_ms": 1.94
+  },
+  {
+   "t_rec": 2598.907,
+   "t_cam": 2590.78545,
+   "peak_ratio": 1.23,
+   "residual_ms": 1.74
+  },
+  {
+   "t_rec": 2961.608,
+   "t_cam": 2953.48357,
+   "peak_ratio": 1.27,
+   "residual_ms": -1.62
+  }
+ ],
+ "max_residual_ms": 3.0,
+ "verdict": "pass"
+}

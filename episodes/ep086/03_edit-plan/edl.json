@@ -1,0 +1,802 @@
+{
+ "episode_timeline": "cold open -> intro -> main segments -> outro; src times are recorder seconds",
+ "cold_open": [
+  {
+   "id": "cold-1",
+   "src_t0": 662.475,
+   "src_t1": 677.002,
+   "text": "I estimate that the $20 subscription is more or less $500 for the company at the 500 moment. $500. of 20, okay. Like you pay 20, Uh-huh. Oh, 480 is covered by the investor."
+  },
+  {
+   "id": "cold-2",
+   "src_t0": 338.192,
+   "src_t1": 351.844,
+   "text": "Team of roughly 12 people. I reduced it to one and a half, like Oof. one full-time and one part-time person. And 12 automated everything in the background. 12 people replaced for one agent."
+  },
+  {
+   "id": "cold-3",
+   "src_t0": 768.159,
+   "src_t1": 770.761,
+   "text": "you cannot say today it costs 20 bucks and tomorrow 40."
+  }
+ ],
+ "intro_s": 6.0,
+ "outro_s": 12.0,
+ "segments": [
+  {
+   "src_t0": 18.026,
+   "src_t1": 33.262,
+   "out_t0": 37.68
+  },
+  {
+   "src_t0": 34.286,
+   "src_t1": 64.173,
+   "out_t0": 52.916
+  },
+  {
+   "src_t0": 65.094,
+   "src_t1": 74.265,
+   "out_t0": 82.803
+  },
+  {
+   "src_t0": 75.166,
+   "src_t1": 95.063,
+   "out_t0": 91.974
+  },
+  {
+   "src_t0": 96.545,
+   "src_t1": 102.248,
+   "out_t0": 111.871
+  },
+  {
+   "src_t0": 103.79,
+   "src_t1": 131.466,
+   "out_t0": 117.574
+  },
+  {
+   "src_t0": 134.551,
+   "src_t1": 183.741,
+   "out_t0": 145.25
+  },
+  {
+   "src_t0": 185.062,
+   "src_t1": 190.448,
+   "out_t0": 194.44
+  },
+  {
+   "src_t0": 192.171,
+   "src_t1": 221.302,
+   "out_t0": 199.826
+  },
+  {
+   "src_t0": 222.664,
+   "src_t1": 252.625,
+   "out_t0": 228.957
+  },
+  {
+   "src_t0": 253.966,
+   "src_t1": 474.495,
+   "out_t0": 258.918
+  },
+  {
+   "src_t0": 476.315,
+   "src_t1": 610.383,
+   "out_t0": 479.447
+  },
+  {
+   "src_t0": 611.777,
+   "src_t1": 703.687,
+   "out_t0": 613.515
+  },
+  {
+   "src_t0": 704.778,
+   "src_t1": 720.244,
+   "out_t0": 705.425
+  },
+  {
+   "src_t0": 722.025,
+   "src_t1": 771.183,
+   "out_t0": 720.891
+  },
+  {
+   "src_t0": 772.461,
+   "src_t1": 880.79,
+   "out_t0": 770.049
+  },
+  {
+   "src_t0": 881.711,
+   "src_t1": 890.378,
+   "out_t0": 878.378
+  },
+  {
+   "src_t0": 892.321,
+   "src_t1": 894.202,
+   "out_t0": 887.045
+  },
+  {
+   "src_t0": 895.524,
+   "src_t1": 912.18,
+   "out_t0": 888.926
+  },
+  {
+   "src_t0": 913.142,
+   "src_t1": 916.885,
+   "out_t0": 905.582
+  },
+  {
+   "src_t0": 917.925,
+   "src_t1": 1108.772,
+   "out_t0": 909.325
+  },
+  {
+   "src_t0": 1109.752,
+   "src_t1": 1151.697,
+   "out_t0": 1100.172
+  },
+  {
+   "src_t0": 1153.184,
+   "src_t1": 1165.735,
+   "out_t0": 1142.117
+  },
+  {
+   "src_t0": 1182.37,
+   "src_t1": 1200.916,
+   "out_t0": 1154.668
+  },
+  {
+   "src_t0": 1202.097,
+   "src_t1": 1203.258,
+   "out_t0": 1173.214
+  },
+  {
+   "src_t0": 1204.379,
+   "src_t1": 1261.346,
+   "out_t0": 1174.375
+  },
+  {
+   "src_t0": 1262.307,
+   "src_t1": 1287.209,
+   "out_t0": 1231.342
+  },
+  {
+   "src_t0": 1288.191,
+   "src_t1": 1357.658,
+   "out_t0": 1256.244
+  },
+  {
+   "src_t0": 1358.699,
+   "src_t1": 1392.131,
+   "out_t0": 1325.711
+  },
+  {
+   "src_t0": 1393.192,
+   "src_t1": 1443.262,
+   "out_t0": 1359.143
+  },
+  {
+   "src_t0": 1444.523,
+   "src_t1": 1564.91,
+   "out_t0": 1409.213
+  },
+  {
+   "src_t0": 1565.933,
+   "src_t1": 1592.427,
+   "out_t0": 1529.6
+  },
+  {
+   "src_t0": 1594.529,
+   "src_t1": 1668.278,
+   "out_t0": 1556.094
+  },
+  {
+   "src_t0": 1669.24,
+   "src_t1": 1687.721,
+   "out_t0": 1629.843
+  },
+  {
+   "src_t0": 1689.402,
+   "src_t1": 1713.91,
+   "out_t0": 1648.324
+  },
+  {
+   "src_t0": 1715.771,
+   "src_t1": 1742.717,
+   "out_t0": 1672.832
+  },
+  {
+   "src_t0": 1743.738,
+   "src_t1": 1744.658,
+   "out_t0": 1699.778
+  },
+  {
+   "src_t0": 1746.309,
+   "src_t1": 1788.652,
+   "out_t0": 1700.698
+  },
+  {
+   "src_t0": 1789.773,
+   "src_t1": 1811.55,
+   "out_t0": 1743.041
+  },
+  {
+   "src_t0": 1813.391,
+   "src_t1": 1865.994,
+   "out_t0": 1764.818
+  },
+  {
+   "src_t0": 1868.175,
+   "src_t1": 1929.421,
+   "out_t0": 1817.421
+  },
+  {
+   "src_t0": 1930.382,
+   "src_t1": 1946.944,
+   "out_t0": 1878.667
+  },
+  {
+   "src_t0": 1948.145,
+   "src_t1": 1964.155,
+   "out_t0": 1895.229
+  },
+  {
+   "src_t0": 1965.466,
+   "src_t1": 2066.769,
+   "out_t0": 1911.239
+  },
+  {
+   "src_t0": 2067.843,
+   "src_t1": 2081.795,
+   "out_t0": 2012.542
+  },
+  {
+   "src_t0": 2085.276,
+   "src_t1": 2138.731,
+   "out_t0": 2026.494
+  },
+  {
+   "src_t0": 2139.851,
+   "src_t1": 2147.876,
+   "out_t0": 2079.949
+  },
+  {
+   "src_t0": 2149.778,
+   "src_t1": 2204.413,
+   "out_t0": 2087.974
+  },
+  {
+   "src_t0": 2205.434,
+   "src_t1": 2341.398,
+   "out_t0": 2142.609
+  },
+  {
+   "src_t0": 2342.398,
+   "src_t1": 2345.299,
+   "out_t0": 2278.573
+  },
+  {
+   "src_t0": 2346.22,
+   "src_t1": 2356.603,
+   "out_t0": 2281.474
+  },
+  {
+   "src_t0": 2357.744,
+   "src_t1": 2470.4,
+   "out_t0": 2291.857
+  },
+  {
+   "src_t0": 2471.741,
+   "src_t1": 2491.678,
+   "out_t0": 2404.513
+  },
+  {
+   "src_t0": 2493.1,
+   "src_t1": 2517.273,
+   "out_t0": 2424.45
+  },
+  {
+   "src_t0": 2518.194,
+   "src_t1": 2587.989,
+   "out_t0": 2448.623
+  },
+  {
+   "src_t0": 2589.83,
+   "src_t1": 2593.532,
+   "out_t0": 2518.418
+  },
+  {
+   "src_t0": 2594.493,
+   "src_t1": 2609.091,
+   "out_t0": 2522.12
+  },
+  {
+   "src_t0": 2610.593,
+   "src_t1": 2664.075,
+   "out_t0": 2536.718
+  },
+  {
+   "src_t0": 2665.036,
+   "src_t1": 2673.502,
+   "out_t0": 2590.2
+  },
+  {
+   "src_t0": 2676.133,
+   "src_t1": 2879.602,
+   "out_t0": 2598.666
+  },
+  {
+   "src_t0": 2880.598,
+   "src_t1": 2891.705,
+   "out_t0": 2802.135
+  },
+  {
+   "src_t0": 2892.73,
+   "src_t1": 2946.344,
+   "out_t0": 2813.242
+  },
+  {
+   "src_t0": 2947.406,
+   "src_t1": 2975.869,
+   "out_t0": 2866.856
+  },
+  {
+   "src_t0": 2976.79,
+   "src_t1": 3040.051,
+   "out_t0": 2895.319
+  }
+ ],
+ "pauses_shortened": [
+  {
+   "at": 33.26,
+   "removed_s": 1.02
+  },
+  {
+   "at": 64.17,
+   "removed_s": 0.92
+  },
+  {
+   "at": 74.27,
+   "removed_s": 0.9
+  },
+  {
+   "at": 95.06,
+   "removed_s": 1.48
+  },
+  {
+   "at": 102.25,
+   "removed_s": 1.54
+  },
+  {
+   "at": 131.47,
+   "removed_s": 3.08
+  },
+  {
+   "at": 183.74,
+   "removed_s": 1.32
+  },
+  {
+   "at": 190.45,
+   "removed_s": 1.72
+  },
+  {
+   "at": 221.3,
+   "removed_s": 1.36
+  },
+  {
+   "at": 252.62,
+   "removed_s": 1.34
+  },
+  {
+   "at": 474.5,
+   "removed_s": 1.82
+  },
+  {
+   "at": 610.38,
+   "removed_s": 1.39
+  },
+  {
+   "at": 703.69,
+   "removed_s": 1.09
+  },
+  {
+   "at": 720.24,
+   "removed_s": 1.78
+  },
+  {
+   "at": 771.18,
+   "removed_s": 1.28
+  },
+  {
+   "at": 880.79,
+   "removed_s": 0.92
+  },
+  {
+   "at": 890.38,
+   "removed_s": 1.94
+  },
+  {
+   "at": 894.2,
+   "removed_s": 1.32
+  },
+  {
+   "at": 912.18,
+   "removed_s": 0.96
+  },
+  {
+   "at": 916.88,
+   "removed_s": 1.04
+  },
+  {
+   "at": 1108.77,
+   "removed_s": 0.98
+  },
+  {
+   "at": 1151.7,
+   "removed_s": 1.49
+  },
+  {
+   "at": 1200.92,
+   "removed_s": 1.18
+  },
+  {
+   "at": 1203.26,
+   "removed_s": 1.12
+  },
+  {
+   "at": 1261.35,
+   "removed_s": 0.96
+  },
+  {
+   "at": 1287.21,
+   "removed_s": 0.98
+  },
+  {
+   "at": 1357.66,
+   "removed_s": 1.04
+  },
+  {
+   "at": 1392.13,
+   "removed_s": 1.06
+  },
+  {
+   "at": 1443.26,
+   "removed_s": 1.26
+  },
+  {
+   "at": 1564.91,
+   "removed_s": 1.02
+  },
+  {
+   "at": 1592.43,
+   "removed_s": 2.1
+  },
+  {
+   "at": 1668.28,
+   "removed_s": 0.96
+  },
+  {
+   "at": 1687.72,
+   "removed_s": 1.68
+  },
+  {
+   "at": 1713.91,
+   "removed_s": 1.86
+  },
+  {
+   "at": 1742.72,
+   "removed_s": 1.02
+  },
+  {
+   "at": 1744.66,
+   "removed_s": 1.65
+  },
+  {
+   "at": 1788.65,
+   "removed_s": 1.12
+  },
+  {
+   "at": 1811.55,
+   "removed_s": 1.84
+  },
+  {
+   "at": 1865.99,
+   "removed_s": 2.18
+  },
+  {
+   "at": 1929.42,
+   "removed_s": 0.96
+  },
+  {
+   "at": 1946.94,
+   "removed_s": 1.2
+  },
+  {
+   "at": 1964.15,
+   "removed_s": 1.31
+  },
+  {
+   "at": 2066.77,
+   "removed_s": 1.07
+  },
+  {
+   "at": 2081.8,
+   "removed_s": 3.48
+  },
+  {
+   "at": 2138.73,
+   "removed_s": 1.12
+  },
+  {
+   "at": 2147.88,
+   "removed_s": 1.9
+  },
+  {
+   "at": 2204.41,
+   "removed_s": 1.02
+  },
+  {
+   "at": 2341.4,
+   "removed_s": 1.0
+  },
+  {
+   "at": 2345.3,
+   "removed_s": 0.92
+  },
+  {
+   "at": 2356.6,
+   "removed_s": 1.14
+  },
+  {
+   "at": 2470.4,
+   "removed_s": 1.34
+  },
+  {
+   "at": 2491.68,
+   "removed_s": 1.42
+  },
+  {
+   "at": 2517.27,
+   "removed_s": 0.92
+  },
+  {
+   "at": 2587.99,
+   "removed_s": 1.84
+  },
+  {
+   "at": 2593.53,
+   "removed_s": 0.96
+  },
+  {
+   "at": 2609.09,
+   "removed_s": 1.5
+  },
+  {
+   "at": 2664.08,
+   "removed_s": 0.96
+  },
+  {
+   "at": 2673.5,
+   "removed_s": 2.63
+  },
+  {
+   "at": 2879.6,
+   "removed_s": 1.0
+  },
+  {
+   "at": 2891.71,
+   "removed_s": 1.02
+  },
+  {
+   "at": 2946.34,
+   "removed_s": 1.06
+  },
+  {
+   "at": 2975.87,
+   "removed_s": 0.92
+  }
+ ],
+ "cuts": [
+  {
+   "id": "cut-sandbox",
+   "why": "side question that doesn't land; \"…test it with Anthropic, OpenAI.\" flows straight into \"And you mentioned that you are coming also from the tech part\"",
+   "t0": 1165.785,
+   "t1": 1182.32,
+   "dur": 16.53,
+   "text": "Like this sandbox is the concept or not? Sandboxing is for little agents to test something. Yes. it comes like One of the tools I use is sandboxing. Yes. Just guessing because Yes, yes. I'm not from the sector, but I like it."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "ch01",
+   "title": "The $20 question",
+   "line": "Gmail's free gigabyte, billion-dollar losses, and who pays when the subsidy ends",
+   "src_t": 18.026,
+   "out_t": 0.0
+  },
+  {
+   "id": "ch02",
+   "title": "From 12 people to one",
+   "line": "How Kiarash rebuilt a 12-person venture around AI agents, and why he works with SMEs",
+   "src_t": 157.156,
+   "out_t": 167.86
+  },
+  {
+   "id": "ch03",
+   "title": "The bill behind the chat",
+   "line": "Why AI is expensive to serve, and Moonshot's waitlist when demand outran compute",
+   "src_t": 476.615,
+   "out_t": 479.75
+  },
+  {
+   "id": "ch04",
+   "title": "$20 in, $500 out",
+   "line": "Kiarash's estimate of the real cost per subscription, and why prices can't jump overnight",
+   "src_t": 662.475,
+   "out_t": 664.21
+  },
+  {
+   "id": "ch05",
+   "title": "Free tiers and lock-in",
+   "line": "What the free tier is for, and how to keep your data portable",
+   "src_t": 892.621,
+   "out_t": 887.34
+  },
+  {
+   "id": "ch06",
+   "title": "What happens when you press Enter",
+   "line": "A plain-language tour of inference, probabilities and guardrails",
+   "src_t": 1186.761,
+   "out_t": 1159.06
+  },
+  {
+   "id": "ch07",
+   "title": "Regulate first or later?",
+   "line": "US and China vs Europe, and why big AI asks for regulation",
+   "src_t": 1323.392,
+   "out_t": 1291.44
+  },
+  {
+   "id": "ch08",
+   "title": "The cost of one query",
+   "line": "0.3 Wh, prompting habits, and whether \"please\" costs money",
+   "src_t": 1586.622,
+   "out_t": 1550.29
+  },
+  {
+   "id": "ch09",
+   "title": "Who funds the losses",
+   "line": "The investment chain from chips to model labs",
+   "src_t": 1969.312,
+   "out_t": 1915.09
+  },
+  {
+   "id": "ch10",
+   "title": "1,000 TWh and smaller models",
+   "line": "Why the future is small, specialised models on local hardware",
+   "src_t": 2031.039,
+   "out_t": 1976.81
+  },
+  {
+   "id": "ch11",
+   "title": "AI and the grid",
+   "line": "Distributed compute, idle weekends and flexible demand",
+   "src_t": 2223.085,
+   "out_t": 2160.26
+  },
+  {
+   "id": "ch12",
+   "title": "Quick-fire: the real numbers",
+   "line": "Real cost per plan, the most overhyped claim, one number and one date",
+   "src_t": 2467.66,
+   "out_t": 2401.77
+  },
+  {
+   "id": "ch13",
+   "title": "Advice: train your people",
+   "line": "Why training, not tools, is the bottleneck",
+   "src_t": 2880.898,
+   "out_t": 2802.44
+  }
+ ],
+ "highlights": [
+  {
+   "id": "R1",
+   "hook on screen": "What does your $20 AI plan really cost?",
+   "t0": 658.693,
+   "t1": 690.539,
+   "dur": 31.85,
+   "text": "I did a little bit of my own math. I estimate that the $20 subscription is more or less $500 for the company at the 500 moment. $500. of 20, okay. Like you pay 20, Uh-huh. Oh, 480 is covered by the investor. chain And the company and, you know. And for the other tiers? Yeah. Yeah, I Yeah. mean, if you move to 100 euro tier, 100 bucks tier for Anthropic, for example, it's couple of thousand easily."
+  },
+  {
+   "id": "R2",
+   "hook on screen": "12 people → 1.5. Here's how.",
+   "t0": 324.508,
+   "t1": 387.184,
+   "dur": 62.68,
+   "text": "So my own example is I could optimize a small business that I was working on. It was adventure platform. Team of roughly 12 people. I reduced it to one and a half, like Oof. one full-time and one part-time person. And 12 automated everything in the background. 12 people replaced for one agent. That is correct. not one agent, multiple, but the only like the principles are the same. So you make all your data in one database, bucket, folder, whatever you name it, and you make it accessible, like reliably accessible to AI. And you set the boundaries, you set the rules, and you let the agents run and do the work for you. Classic example. A lot of the finances can be automated with AI very reliably."
+  },
+  {
+   "id": "R3",
+   "hook on screen": "Does saying \"thank you\" to AI cost money?",
+   "t0": 1659.633,
+   "t1": 1683.06,
+   "dur": 23.43,
+   "text": "there was this discussion of every time saying thank you, how much does it cost No, the AI? No, really. it's everybody. I always say, thank I'm you. Yeah, pleased. Okay, Yeah. one of the things I teach, no please, no thank you, no, Oh, wow. you know. But what happened with this? Machines rebellion? I don't that's think going to happen, honestly. Okay. They don't have feelings."
+  },
+  {
+   "id": "R4",
+   "hook on screen": "What your AI plan really costs",
+   "t0": 2485.814,
+   "t1": 2552.254,
+   "dur": 66.44,
+   "text": "So we have for the ChatGPT Plus model, 20 bucks. For an average user, the real cost would be 52 bucks. And for a heavy user, $150. 175. It's a bit lower than my first estimate. This is a little bit more research-based. It's already reduced from the research I did six months ago. I have to say that also. so it's also evolving the price. Absolutely. And then on the 200 bucks level for the easy user, 520, the real cost, and up to 3,500 for the heavy user. That number is even more than my estimate right now. For example, Claude Max is very much the same number I mentioned, 2,000 bucks. Like I'm using Claude Max myself and I'm very much using it up. like All You are the way, using yeah. I'm always on the red zone, with the rate limit. And it apparently costs 2000 bucks"
+  },
+  {
+   "id": "R5",
+   "hook on screen": "AI will replace jobs. Here's the fix.",
+   "t0": 2898.677,
+   "t1": 2960.218,
+   "dur": 61.54,
+   "text": "my advice would be the bottleneck at the moment is training. A lot of people are scared that AI is going to replace their job. That is 100% true. How to avoid it? Become an AI-native, AI-powered employee. OK, The bottleneck we have is training. The bottleneck is to connect and everybody talks the same language when it comes to new technology. Not only AI, any new technology. How to adopt it correctly, how to adopt it fast. I think companies would need to invest the most money not on getting the latest tool, but actually training their people. How does the system work? What is a token even? And from there it starts, like give it one or two months after the training and every employee is going to be AI powered and they're going to do a lot more. And I think education, training, these two are my advice to any company,"
+  }
+ ],
+ "trailer_bites": [
+  {
+   "id": "T1",
+   "role": "lands on the drop: the reveal",
+   "t0": 665.156,
+   "t1": 671.499,
+   "dur": 6.34,
+   "text": "the $20 subscription is more or less $500 for the company at the 500 moment."
+  },
+  {
+   "id": "T2",
+   "role": "answers \"who pays the rest?\"",
+   "t0": 674.961,
+   "t1": 677.002,
+   "dur": 2.04,
+   "text": "480 is covered by the investor."
+  },
+  {
+   "id": "T3",
+   "role": "stakes",
+   "t0": 338.192,
+   "t1": 343.014,
+   "dur": 4.82,
+   "text": "Team of roughly 12 people. I reduced it to one and a half,"
+  },
+  {
+   "id": "T4",
+   "role": "tension before the end card",
+   "t0": 768.159,
+   "t1": 770.761,
+   "dur": 2.6,
+   "text": "you cannot say today it costs 20 bucks and tomorrow 40."
+  },
+  {
+   "id": "T5",
+   "role": "light moment",
+   "t0": 1672.477,
+   "t1": 1673.858,
+   "dur": 1.38,
+   "text": "no please, no thank you,"
+  },
+  {
+   "id": "T6",
+   "role": "Daniel opens: the host asks the question over the build",
+   "t0": 49.169,
+   "t1": 52.47,
+   "dur": 3.3,
+   "text": "How much is the real cost of AI?"
+  },
+  {
+   "id": "T7",
+   "role": "Daniel asks who pays; T2 answers",
+   "t0": 89.9,
+   "t1": 92.222,
+   "dur": 2.32,
+   "text": "Who pays the bill? Who pays the computing, the storage?"
+  }
+ ],
+ "total_s": 2970.58,
+ "failures": []
+}

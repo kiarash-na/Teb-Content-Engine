@@ -1,0 +1,81 @@
+{
+ "id": "T4",
+ "src_t0": 768.009,
+ "src_t1": 770.911,
+ "duration": 2.902,
+ "sync_lag_ms": 1.8,
+ "words": [
+  {
+   "text": "you",
+   "start": 0.15,
+   "end": 0.25,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "cannot",
+   "start": 0.29,
+   "end": 0.571,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "say",
+   "start": 0.611,
+   "end": 0.771,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "today",
+   "start": 0.811,
+   "end": 1.071,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "it",
+   "start": 1.111,
+   "end": 1.171,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "costs",
+   "start": 1.211,
+   "end": 1.411,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "20",
+   "start": 1.511,
+   "end": 1.651,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "bucks",
+   "start": 1.691,
+   "end": 1.911,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "and",
+   "start": 1.971,
+   "end": 2.071,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "tomorrow",
+   "start": 2.091,
+   "end": 2.472,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "is",
+   "start": 2.493,
+   "end": 2.874,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "40.",
+   "start": 2.612,
+   "end": 2.752,
+   "speaker": "kiarash"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "colour",
+  "label": "Colour",
+  "note": "White balance and contrast: the warm cast is mostly gone (white wall spread 19.7 \u2192 5.9), contrast +6%, saturation +8%.",
+  "before": "colour_before.jpg",
+  "after": "colour_after.jpg"
+ },
+ {
+  "id": "lean_kiarash",
+  "label": "Lean-in on the guest",
+  "note": "Same moment (26:15 in the episode): the one static camera angle, reframed and graded in the edit.",
+  "before": "lean_kiarash_before.jpg",
+  "after": "lean_kiarash_after.jpg"
+ },
+ {
+  "id": "lean_daniel",
+  "label": "Lean-in on the host",
+  "note": "Same moment (25:57 in the episode): the one static camera angle, reframed and graded in the edit.",
+  "before": "lean_daniel_before.jpg",
+  "after": "lean_daniel_after.jpg"
+ },
+ {
+  "id": "two",
+  "label": "Two-shot",
+  "note": "Same moment (27:30 in the episode): the one static camera angle, reframed and graded in the edit.",
+  "before": "two_before.jpg",
+  "after": "two_after.jpg"
+ }
+]

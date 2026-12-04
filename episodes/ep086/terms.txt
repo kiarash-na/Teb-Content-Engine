@@ -1,0 +1,20 @@
+# Names and terms to spell right in ep086: one per line. Feeds the ASR prompt and caption/copy QA.
+Kiarash
+1slash
+Daniel Schaub
+The Energy Bridge
+OpenAI
+ChatGPT Plus
+ChatGPT Pro
+Anthropic
+Claude Pro
+Claude Max
+Gemini
+Sam Altman
+IEA
+Epoch AI
+SemiAnalysis
+terawatt hours
+data centers
+GPUs
+SMEs

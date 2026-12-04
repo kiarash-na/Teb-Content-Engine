@@ -1,0 +1,36 @@
+{
+ "rois": [
+  [
+   700,
+   5,
+   250,
+   65
+  ],
+  [
+   1060,
+   5,
+   300,
+   65
+  ]
+ ],
+ "wall_rgb_before": [
+  221.6,
+  213.7,
+  201.8
+ ],
+ "wall_rgb_after": [
+  215.1,
+  212.8,
+  209.2
+ ],
+ "gains_rgb": [
+  0.9709,
+  0.9957,
+  1.0365
+ ],
+ "clamped": false,
+ "filter": "scale=in_range=tv:out_range=pc,format=gbrp16le,colorchannelmixer=rr=0.9709:gg=0.9957:bb=1.0365,format=yuvj444p,eq=contrast=1.06:saturation=1.08:gamma=0.98,scale=in_range=pc:out_range=tv,format=yuv420p",
+ "strength": 0.7,
+ "spread_before": 19.7,
+ "spread_after": 5.9
+}

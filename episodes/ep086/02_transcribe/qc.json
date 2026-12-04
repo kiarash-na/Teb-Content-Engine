@@ -1,0 +1,1013 @@
+{
+ "words": 7392,
+ "turns": 284,
+ "talk_s_by_speaker": {
+  "daniel": 560.8,
+  "kiarash": 1216.6
+ },
+ "from_mix": 204,
+ "dropped_as_bleed": 70,
+ "corrections_applied": 4,
+ "islands_relabelled": 9,
+ "relabelled_by_energy": 0,
+ "word_islands_relabelled": 0,
+ "agreement": {
+  "mix30": 0.974,
+  "mix15": 0.9702,
+  "per_mic": 0.9683
+ },
+ "decision_counts": {
+  "A: C agrees with mix": 64,
+  "B: C agrees with per-mic": 31,
+  "B: tie; per-mic preferred (clean track)": 5,
+  "B: per-mic only, energy/confidence supports it": 16,
+  "A: mix only; per-mic skipped": 4
+ },
+ "speech_gaps_without_words": [],
+ "hallucination_loops": [],
+ "low_score_pct": 2.54,
+ "overlap_flagged": 256,
+ "term_hits": {
+  "Kiarash": 2,
+  "1slash": 0,
+  "Daniel Schaub": 0,
+  "The Energy Bridge": 1,
+  "OpenAI": 10,
+  "ChatGPT Plus": 1,
+  "ChatGPT Pro": 0,
+  "Anthropic": 12,
+  "Claude Pro": 0,
+  "Claude Max": 2,
+  "Gemini": 1,
+  "Sam Altman": 3,
+  "IEA": 0,
+  "Epoch AI": 0,
+  "SemiAnalysis": 0,
+  "terawatt hours": 1,
+  "data centers": 7,
+  "GPUs": 0,
+  "SMEs": 3
+ },
+ "decisions": [
+  {
+   "t": 32.8,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "26.",
+   "B_mic": "D:26th.",
+   "C_mix15": "November 26"
+  },
+  {
+   "t": 40.31,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "name it,",
+   "B_mic": "D:Nameit,",
+   "C_mix15": "name it"
+  },
+  {
+   "t": 82.28,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "10",
+   "B_mic": "D:ten",
+   "C_mix15": "five, 10 megabytes."
+  },
+  {
+   "t": 84.26,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "even",
+   "B_mic": "D:event",
+   "C_mix15": "the even point,"
+  },
+  {
+   "t": 183.96,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "",
+   "B_mic": "D:Mm D:hmm.",
+   "C_mix15": ""
+  },
+  {
+   "t": 237.47,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "break even",
+   "B_mic": "K:break-even",
+   "C_mix15": "There is a break-even point"
+  },
+  {
+   "t": 301.02,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "three or... Three of them,",
+   "B_mic": "K:3FM,",
+   "C_mix15": "three or... Three of them, yeah."
+  },
+  {
+   "t": 313.97,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "yeah.",
+   "B_mic": "K:Yes.",
+   "C_mix15": "Absolutely, yeah."
+  },
+  {
+   "t": 319.2,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "that option?",
+   "B_mic": "D:the D:adoption.",
+   "C_mix15": "do you see that option? So"
+  },
+  {
+   "t": 344.13,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "full time",
+   "B_mic": "K:full-time",
+   "C_mix15": "one full-time and"
+  },
+  {
+   "t": 345.93,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "part time",
+   "B_mic": "K:part-time",
+   "C_mix15": "part-time person."
+  },
+  {
+   "t": 347.28,
+   "choice": "B",
+   "why": "tie; per-mic preferred (clean track)",
+   "A_mix": "I",
+   "B_mic": "D:12",
+   "C_mix15": "I automated everything in the background. 12 people"
+  },
+  {
+   "t": 348.96,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "background. 12",
+   "B_mic": "",
+   "C_mix15": "everything in the background. 12 people"
+  },
+  {
+   "t": 440.57,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "K:you K:know.",
+   "C_mix15": "fast. When I"
+  },
+  {
+   "t": 665.25,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "$20",
+   "B_mic": "K:20 K:bucks",
+   "C_mix15": "the $20 subscription"
+  },
+  {
+   "t": 667.78,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "$500",
+   "B_mic": "K:500 K:bucks",
+   "C_mix15": "or less $500 for the company"
+  },
+  {
+   "t": 672.2,
+   "choice": "B",
+   "why": "tie; per-mic preferred (clean track)",
+   "A_mix": "$20,",
+   "B_mic": "D:20,",
+   "C_mix15": ""
+  },
+  {
+   "t": 673.84,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "$20, $480",
+   "B_mic": "K:20, D:Uh-huh. D:Oh, K:480",
+   "C_mix15": "pay 20, 480 is"
+  },
+  {
+   "t": 677.21,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "chain",
+   "B_mic": "D:wow. D:Okay.",
+   "C_mix15": "investor chain and the company"
+  },
+  {
+   "t": 711.26,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "",
+   "B_mic": "D:Thank D:you. K:I K:mean,",
+   "C_mix15": "And I mean, it's still, you know, it doesn't"
+  },
+  {
+   "t": 727.99,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "K:You K:know,",
+   "C_mix15": "optimized. There are"
+  },
+  {
+   "t": 742.27,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "equal",
+   "B_mic": "K:equals",
+   "C_mix15": "always equals to"
+  },
+  {
+   "t": 759.75,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "prices.",
+   "B_mic": "K:price.",
+   "C_mix15": "the same prices"
+  },
+  {
+   "t": 770.5,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "is",
+   "B_mic": "K:it's",
+   "C_mix15": "tomorrow is 40."
+  },
+  {
+   "t": 787.53,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "",
+   "B_mic": "K:A K:couple K:of K:thousand",
+   "C_mix15": "thousand, but"
+  },
+  {
+   "t": 795.83,
+   "choice": "B",
+   "why": "tie; per-mic preferred (clean track)",
+   "A_mix": "$2,000. Two, three hundred.",
+   "B_mic": "K:2,000 K:to K:300. D:Okay.",
+   "C_mix15": "is $2,300. Easy."
+  },
+  {
+   "t": 805.73,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "these people",
+   "B_mic": "K:this",
+   "C_mix15": "adopt these people until"
+  },
+  {
+   "t": 808.91,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "is",
+   "B_mic": "K:It's",
+   "C_mix15": "is going to take"
+  },
+  {
+   "t": 869.22,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "they're",
+   "B_mic": "D:they D:are",
+   "C_mix15": "So they're being paid"
+  },
+  {
+   "t": 912.66,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "",
+   "B_mic": "K:Thank K:you.",
+   "C_mix15": ""
+  },
+  {
+   "t": 927.15,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "be able",
+   "B_mic": "D:evolve",
+   "C_mix15": "going to evolve this"
+  },
+  {
+   "t": 936.9,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "it's",
+   "B_mic": "D:is D:it",
+   "C_mix15": "it's going to"
+  },
+  {
+   "t": 1013.39,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "at",
+   "B_mic": "K:Yeah.",
+   "C_mix15": "hooked at the end. It's like"
+  },
+  {
+   "t": 1034.65,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "",
+   "B_mic": "K:than, K:like,",
+   "C_mix15": "expensive than like it's up"
+  },
+  {
+   "t": 1053.36,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "medium sized",
+   "B_mic": "K:medium-sized",
+   "C_mix15": "small, medium sized businesses"
+  },
+  {
+   "t": 1063.58,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "host it",
+   "B_mic": "K:hosted",
+   "C_mix15": "database hosted in Cloudflare,"
+  },
+  {
+   "t": 1066.28,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "host it",
+   "B_mic": "K:hosted",
+   "C_mix15": "database hosted in"
+  },
+  {
+   "t": 1089.11,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "You",
+   "B_mic": "K:Because K:the K:code...",
+   "C_mix15": "tool. You create a different"
+  },
+  {
+   "t": 1174.44,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "it comes like",
+   "B_mic": "",
+   "C_mix15": "It comes like one"
+  },
+  {
+   "t": 1179.56,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "K:Yes, K:yes.",
+   "C_mix15": "guessing because I'm"
+  },
+  {
+   "t": 1188.26,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "happened",
+   "B_mic": "D:happens",
+   "C_mix15": "what happened since"
+  },
+  {
+   "t": 1191.7,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "happened",
+   "B_mic": "D:happens",
+   "C_mix15": "What happened internally"
+  },
+  {
+   "t": 1271.13,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "K:That's K:the...",
+   "C_mix15": "deterministic. It's stochastic."
+  },
+  {
+   "t": 1280.08,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "things",
+   "B_mic": "D:thing",
+   "C_mix15": "the same thing"
+  },
+  {
+   "t": 1286.21,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "Okay.",
+   "B_mic": "D:Exactly. K:And",
+   "C_mix15": "Exactly. Okay."
+  },
+  {
+   "t": 1290.73,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "",
+   "B_mic": "K:and K:how K:you...",
+   "C_mix15": "trained and what"
+  },
+  {
+   "t": 1301.88,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "K:And K:that K:is...",
+   "C_mix15": "immediately. Now,"
+  },
+  {
+   "t": 1304.7,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "that",
+   "B_mic": "D:it",
+   "C_mix15": "heard it happened."
+  },
+  {
+   "t": 1336.74,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "K:Very K:good K:point.",
+   "C_mix15": "And in"
+  },
+  {
+   "t": 1366.26,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "and take the world.",
+   "B_mic": "D:yeah.",
+   "C_mix15": "go crazy and take the world. Again,"
+  },
+  {
+   "t": 1451.43,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "released",
+   "B_mic": "K:release",
+   "C_mix15": "first released something."
+  },
+  {
+   "t": 1462.43,
+   "choice": "A",
+   "why": "mix only; per-mic skipped",
+   "A_mix": "You know,",
+   "B_mic": "",
+   "C_mix15": "and bad."
+  },
+  {
+   "t": 1473.35,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "Now",
+   "B_mic": "D:No,",
+   "C_mix15": "Now"
+  },
+  {
+   "t": 1485.25,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "D:the K:Barrier K:the K:regulation.",
+   "C_mix15": "Yes,"
+  },
+  {
+   "t": 1499.82,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "you know.",
+   "B_mic": "D:No.",
+   "C_mix15": "time, you know."
+  },
+  {
+   "t": 1502.7,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "I",
+   "B_mic": "D:Mm-hmm.",
+   "C_mix15": "obvious. I was like,"
+  },
+  {
+   "t": 1503.66,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "OK,",
+   "B_mic": "K:okay,",
+   "C_mix15": "was like, okay, I"
+  },
+  {
+   "t": 1522.33,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "that",
+   "B_mic": "K:That's",
+   "C_mix15": "that how"
+  },
+  {
+   "t": 1525.69,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "Yemeni",
+   "B_mic": "K:Yemenis",
+   "C_mix15": "Yemeni terrorists"
+  },
+  {
+   "t": 1529.31,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "Thank you very much.",
+   "B_mic": "K:code, K:and K:they're K:improving K:their K:code K:with K:AI. D:Oh, D:wow. K:And K:there K:was K:not K:many K:guardrails K:in K:place K:and K:apparently K:they K:could K:achieve K:some K:level K:of K:improvement K:from K:AI. K:And K:the K",
+   "C_mix15": "Code and they're improving their code with AI. And there was not many guardrails in place and apparently they could achieve some level of improvement from AI. And the article is still open. I even wrote my own version of it on my website. A"
+  },
+  {
+   "t": 1564.31,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "you know?",
+   "B_mic": "",
+   "C_mix15": "their own, you know?"
+  },
+  {
+   "t": 1583.32,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "true.",
+   "B_mic": "D:Yeah,",
+   "C_mix15": "Yeah, it's fun"
+  },
+  {
+   "t": 1653.79,
+   "choice": "A",
+   "why": "mix only; per-mic skipped",
+   "A_mix": "he said.",
+   "B_mic": "",
+   "C_mix15": "days ago."
+  },
+  {
+   "t": 1664.46,
+   "choice": "B",
+   "why": "tie; per-mic preferred (clean track)",
+   "A_mix": "to",
+   "B_mic": "D:No,",
+   "C_mix15": "cost to the AI? No, really?"
+  },
+  {
+   "t": 1665.1,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "No,",
+   "B_mic": "K:Yes,",
+   "C_mix15": "the AI? No, really?"
+  },
+  {
+   "t": 1665.38,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "K:it's K:everybody.",
+   "C_mix15": "AI? No, really? I always"
+  },
+  {
+   "t": 1666.84,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "thank you.",
+   "B_mic": "",
+   "C_mix15": "say thank you. I'm"
+  },
+  {
+   "t": 1670.06,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "Yeah.",
+   "B_mic": "D:so D:not.",
+   "C_mix15": "Okay. Yeah. One of the"
+  },
+  {
+   "t": 1674.16,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "D:Oh, D:wow.",
+   "C_mix15": "you, no, you know."
+  },
+  {
+   "t": 1676.56,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "machine",
+   "B_mic": "D:Machines",
+   "C_mix15": "this? Machines rebellion?"
+  },
+  {
+   "t": 1679.07,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "that's",
+   "B_mic": "D:No.",
+   "C_mix15": "that's going to happen,"
+  },
+  {
+   "t": 1720.37,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "than, you know,",
+   "B_mic": "",
+   "C_mix15": "simpler than a lot of people"
+  },
+  {
+   "t": 1815.85,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "tokens",
+   "B_mic": "D:token",
+   "C_mix15": "how much token are"
+  },
+  {
+   "t": 1838.58,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "",
+   "B_mic": "D:or D:written?",
+   "C_mix15": "voice or written?"
+  },
+  {
+   "t": 1865.26,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "And",
+   "B_mic": "D:yeah.",
+   "C_mix15": "going there. And then..."
+  },
+  {
+   "t": 1908.71,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "it's there.",
+   "B_mic": "",
+   "C_mix15": "but it's there. But"
+  },
+  {
+   "t": 1912.91,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "K:Exactly. K:That's",
+   "C_mix15": "like voice"
+  },
+  {
+   "t": 1922.94,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "",
+   "B_mic": "K:there K:are K:more. K:Also,",
+   "C_mix15": "there are more. Also, there are"
+  },
+  {
+   "t": 1965.77,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "",
+   "B_mic": "K:So D:The",
+   "C_mix15": "The losses"
+  },
+  {
+   "t": 1991.32,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "And whichever group of companies were investing in Oracle, then they would be interested to put more money on the higher level. Also, even with the public stocks, when you see a future to a technology",
+   "B_mic": "",
+   "C_mix15": "And whichever group of companies were investing in Oracle, then they would be interested to put more money on the higher level. And also even with the public stocks, you know, when you see a future to a technology that"
+  },
+  {
+   "t": 1991.44,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "NVIDIA supports, guess what? You will put more money to NVIDIA because it's going to be more important in the very near future.",
+   "B_mic": "K:is, K:yeah.",
+   "C_mix15": "And whichever group of companies were investing in Oracle, then they would be interested to put more money on the higher level. And also even with the public stocks, you know, when you see a future to a technology that NVIDIA supports, Gues"
+  },
+  {
+   "t": 2022.65,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "",
+   "B_mic": "D:in D:your",
+   "C_mix15": "investing in your business."
+  },
+  {
+   "t": 2065.17,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "it's play",
+   "B_mic": "D:it D:plays",
+   "C_mix15": "if it's play a role"
+  },
+  {
+   "t": 2143.59,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "K:they K:would K:want K:to K:avoid.",
+   "C_mix15": "tech. And"
+  },
+  {
+   "t": 2294.45,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "you know.",
+   "B_mic": "",
+   "C_mix15": "PC, you know. But"
+  },
+  {
+   "t": 2311.34,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "and so on.",
+   "B_mic": "D:Mm-hmm.",
+   "C_mix15": "and so on."
+  },
+  {
+   "t": 2322.93,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "D:GPU. K:you K:seen K:it K:already,",
+   "C_mix15": "CPU. Yes, yes, yes."
+  },
+  {
+   "t": 2359.84,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "everybody's",
+   "B_mic": "D:everybody D:is",
+   "C_mix15": "everybody is"
+  },
+  {
+   "t": 2419.01,
+   "choice": "A",
+   "why": "mix only; per-mic skipped",
+   "A_mix": "Acting on that good research,",
+   "B_mic": "",
+   "C_mix15": "I"
+  },
+  {
+   "t": 2438.84,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "go back to work.",
+   "B_mic": "",
+   "C_mix15": "people go back to work. You have the infrastructure"
+  },
+  {
+   "t": 2440.49,
+   "choice": "B",
+   "why": "tie; per-mic preferred (clean track)",
+   "A_mix": "Yeah.",
+   "B_mic": "K:Yes.",
+   "C_mix15": "there already."
+  },
+  {
+   "t": 2490.2,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "$20.",
+   "B_mic": "K:20 K:bucks.",
+   "C_mix15": "model, 20 bucks for"
+  },
+  {
+   "t": 2496.03,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "$52.",
+   "B_mic": "K:52 K:bucks.",
+   "C_mix15": "would be 52 bucks."
+  },
+  {
+   "t": 2507.92,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "research based.",
+   "B_mic": "K:research-based.",
+   "C_mix15": "research-based."
+  },
+  {
+   "t": 2545.64,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "D:You D:are",
+   "C_mix15": "up."
+  },
+  {
+   "t": 2546.02,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "D:using K:yeah.",
+   "C_mix15": "up. I'm"
+  },
+  {
+   "t": 2548.59,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "with",
+   "B_mic": "D:Okay.",
+   "C_mix15": "zone with the rate limit."
+  },
+  {
+   "t": 2613.06,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "they're",
+   "B_mic": "D:they D:are",
+   "C_mix15": "why they're not going"
+  },
+  {
+   "t": 2629.44,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "human beings",
+   "B_mic": "D:humans",
+   "C_mix15": "human beings are"
+  },
+  {
+   "t": 2642.14,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "looking around.",
+   "B_mic": "",
+   "C_mix15": "looking around."
+  },
+  {
+   "t": 2654.37,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "OpenAI,",
+   "B_mic": "D:open D:high,",
+   "C_mix15": "open AI,"
+  },
+  {
+   "t": 2680.25,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "Date,",
+   "B_mic": "D:Oh.",
+   "C_mix15": "Date,"
+  },
+  {
+   "t": 2688.8,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "estimate. I think",
+   "B_mic": "D:Ah, D:your",
+   "C_mix15": "That's an estimate. I think everybody"
+  },
+  {
+   "t": 2753.1,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "coming?",
+   "B_mic": "K:So,",
+   "C_mix15": "it's coming?"
+  },
+  {
+   "t": 2759.62,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "",
+   "B_mic": "K:metered K:subscription K:base. K:Sorry, K:the",
+   "C_mix15": "move to metered subscription base. Sorry, the metered"
+  },
+  {
+   "t": 2802.63,
+   "choice": "A",
+   "why": "mix only; per-mic skipped",
+   "A_mix": "You know,",
+   "B_mic": "",
+   "C_mix15": "big. Instead"
+  },
+  {
+   "t": 2828.78,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "ask",
+   "B_mic": "D:asked",
+   "C_mix15": "ah, you ask this,"
+  },
+  {
+   "t": 2831.86,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "a lot",
+   "B_mic": "",
+   "C_mix15": "happened a lot to people"
+  },
+  {
+   "t": 2847.19,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "D:but D:what D:happened",
+   "C_mix15": "doing something crazy."
+  },
+  {
+   "t": 2851.85,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "billed",
+   "B_mic": "D:built D:like",
+   "C_mix15": "billed for billions."
+  },
+  {
+   "t": 2911.88,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "AI native, AI powered",
+   "B_mic": "K:AI-native, K:AI-powered",
+   "C_mix15": "AI-native, AI-powered"
+  },
+  {
+   "t": 2962.03,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "Okay. Wow.",
+   "B_mic": "",
+   "C_mix15": "Okay. Wow. Thank"
+  },
+  {
+   "t": 2971.5,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "a",
+   "B_mic": "K:I K:loved K:it.",
+   "C_mix15": "had a"
+  },
+  {
+   "t": 2979.91,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "expert",
+   "B_mic": "D:experts",
+   "C_mix15": "people expert in"
+  },
+  {
+   "t": 2986.16,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "problem",
+   "B_mic": "D:problems",
+   "C_mix15": "our problem because"
+  },
+  {
+   "t": 2988.5,
+   "choice": "B",
+   "why": "C agrees with per-mic",
+   "A_mix": "week in",
+   "B_mic": "D:weekend,",
+   "C_mix15": "that weekend experiment"
+  },
+  {
+   "t": 3004.59,
+   "choice": "B",
+   "why": "per-mic only, energy/confidence supports it",
+   "A_mix": "",
+   "B_mic": "K:Thank K:you K:for K:inviting",
+   "C_mix15": "sharing your experience."
+  },
+  {
+   "t": 3030.14,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "for another episode.",
+   "B_mic": "K:right. D:But",
+   "C_mix15": "episode. That's for another episode. By its own,"
+  },
+  {
+   "t": 3030.57,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "its",
+   "B_mic": "D:your",
+   "C_mix15": "another episode. By its own, I"
+  },
+  {
+   "t": 3039.4,
+   "choice": "A",
+   "why": "C agrees with mix",
+   "A_mix": "Bye.",
+   "B_mic": "K:Okay.",
+   "C_mix15": "ciao. Bye."
+  }
+ ]
+}

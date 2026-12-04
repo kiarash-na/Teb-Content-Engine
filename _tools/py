@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Run the workspace Python (.venv, Python 3.12) with the venv's CUDA libraries on the library path.
+# Usage (from the workspace root): _tools/py _tools/<script>.py [args]
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+SP="$ROOT/.venv/lib/python3.12/site-packages/nvidia"
+export LD_LIBRARY_PATH="$(ls -d "$SP"/*/lib 2>/dev/null | tr '\n' ':')${LD_LIBRARY_PATH}"
+export PYTHONWARNINGS="${PYTHONWARNINGS:-ignore}"
+exec "$ROOT/.venv/bin/python" "$@"

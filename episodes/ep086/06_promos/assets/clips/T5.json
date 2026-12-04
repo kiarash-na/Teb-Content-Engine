@@ -1,0 +1,39 @@
+{
+ "id": "T5",
+ "src_t0": 1672.327,
+ "src_t1": 1674.008,
+ "duration": 1.681,
+ "sync_lag_ms": 1.9,
+ "words": [
+  {
+   "text": "no",
+   "start": 0.15,
+   "end": 0.37,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "please,",
+   "start": 0.43,
+   "end": 0.771,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "no",
+   "start": 0.811,
+   "end": 0.991,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "thank",
+   "start": 1.031,
+   "end": 1.311,
+   "speaker": "kiarash"
+  },
+  {
+   "text": "you,",
+   "start": 1.331,
+   "end": 1.531,
+   "speaker": "kiarash"
+  }
+ ]
+}

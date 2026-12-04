@@ -1,0 +1,17 @@
+{
+  "$comment": "Raw → final highlights for the viewer's 'From raw to final' section. Every figure is measured (see report.md and the qc.json files). Written 2026-11-18.",
+  "changes": [
+    { "what": "Length", "before": "51:04", "after": "49:30", "how": "one digression cut, 62 long pauses shortened: 84 s of dead air out" },
+    { "what": "Voice loudness", "before": "≈ −35 LUFS", "after": "−14 / −16 LUFS", "how": "YouTube and Spotify targets, true peak at or below −1 dB, no pumping" },
+    { "what": "Mic bleed", "before": "−12 dB", "after": "−34 dB", "how": "each mic heard the other speaker almost as loud; now 21.5 dB quieter" },
+    { "what": "Background noise", "before": "12 dB under speech", "after": "47.5 dB under speech", "how": "rumble filter, measured denoise, mics closed in their speaker's pauses" },
+    { "what": "Evenness", "before": "15-18 LU range", "after": "2.6 LU range", "how": "gentle compression: quiet and loud passages now sit together" },
+    { "what": "Colour", "before": "warm cast (19.7)", "after": "neutral (5.9)", "how": "white-wall spread; contrast +6%, saturation +8%" },
+    { "what": "Camera work", "before": "1 static wide", "after": "254 shots", "how": "four framings cut on edit points and speaker turns" },
+    { "what": "Sync", "before": "8.1 s apart", "after": "≤ 2.3 ms", "how": "camera and recorder aligned automatically, drift corrected, lip sync checked" },
+    { "what": "Graphics", "before": "none", "after": "19 elements", "how": "title card, 4 lower thirds, 12 chapter tags, an info card, end screen" },
+    { "what": "Captions", "before": "none", "after": "919 cues", "how": "7,392 words, transcribed 3 ways and voted; names and figures checked" },
+    { "what": "Promos", "before": "none", "after": "5 videos", "how": "3 beat-synced trailers, 2 reels, thumbnail and 5 covers" },
+    { "what": "Copy", "before": "none", "after": "23 texts", "how": "titles, descriptions, posts, captions, alt text, a posting plan" }
+  ]
+}

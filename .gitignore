@@ -1,0 +1,27 @@
+# Media never goes into git. Raw masters live on pCloud (P:\TEB); music is licensed; renders are shipped, not committed.
+**/raw/
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.wav
+*.WAV
+*.mp3
+*.m4a
+*.mxf
+*.braw
+# TEB's legacy artwork (~130 MB) is reference, not source
+_shared/brand/legacy-covers/*.png
+# tool environments
+node_modules/
+.venv/
+__pycache__/
+.cache/
+_tools/bin/
+out/
+
+# per-episode delivery folder (hard links to the finished files)
+episodes/*/deliver/
+
+# render scratch: shot lists and staged media, rebuilt by _tools/longform_render.py (holds absolute paths)
+episodes/*/05_video/work/

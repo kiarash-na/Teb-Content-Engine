@@ -1,0 +1,2 @@
+final: episodes/ep086/05_video/ep086_youtube.mp4
+fail: lip sync lags [33.4, 33.3, 32.8, 27.8, 33.4, 30.2, 33.7, 30.6] ms | {"frames": 148491, "loudness": {"I": -14.0, "LRA": 2.6, "TP": -1.0}, "sync_lags_ms": [33.4, 33.3, 32.8, 27.8, 33.4, 30.2, 33.7, 30.6]}

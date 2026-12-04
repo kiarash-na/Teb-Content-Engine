@@ -1,0 +1,2131 @@
+{
+ "fps": 50,
+ "frames": 148491,
+ "duration": 2969.82,
+ "marks": {
+  "intro_start": 32.18097916666667,
+  "main_start": 38.18097916666667,
+  "main_end": 2957.8210416666666,
+  "total": 2969.8210416666666
+ },
+ "shots": [
+  {
+   "f0": 0,
+   "f1": 736,
+   "kind": "cold",
+   "shot": "lean_kiarash",
+   "src0": 662.425
+  },
+  {
+   "f0": 736,
+   "f1": 750,
+   "kind": "gap"
+  },
+  {
+   "f0": 750,
+   "f1": 1441,
+   "kind": "cold",
+   "shot": "lean_kiarash",
+   "src0": 338.155
+  },
+  {
+   "f0": 1441,
+   "f1": 1455,
+   "kind": "gap"
+  },
+  {
+   "f0": 1455,
+   "f1": 1595,
+   "kind": "cold",
+   "shot": "lean_kiarash",
+   "src0": 768.11
+  },
+  {
+   "f0": 1595,
+   "f1": 1609,
+   "kind": "gap"
+  },
+  {
+   "f0": 1609,
+   "f1": 1909,
+   "kind": "intro"
+  },
+  {
+   "f0": 1909,
+   "f1": 2670,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 18.025
+  },
+  {
+   "f0": 2670,
+   "f1": 3177,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 34.289
+  },
+  {
+   "f0": 3177,
+   "f1": 4164,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 44.429
+  },
+  {
+   "f0": 4164,
+   "f1": 4621,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 65.11
+  },
+  {
+   "f0": 4621,
+   "f1": 5263,
+   "kind": "main",
+   "shot": "two",
+   "src0": 75.171
+  },
+  {
+   "f0": 5263,
+   "f1": 5615,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 88.011
+  },
+  {
+   "f0": 5615,
+   "f1": 5899,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 96.553
+  },
+  {
+   "f0": 5899,
+   "f1": 6343,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 103.795
+  },
+  {
+   "f0": 6343,
+   "f1": 6779,
+   "kind": "main",
+   "shot": "two",
+   "src0": 112.675
+  },
+  {
+   "f0": 6779,
+   "f1": 7282,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 121.395
+  },
+  {
+   "f0": 7282,
+   "f1": 8044,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 134.56
+  },
+  {
+   "f0": 8044,
+   "f1": 8548,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 149.8
+  },
+  {
+   "f0": 8548,
+   "f1": 9125,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 159.88
+  },
+  {
+   "f0": 9125,
+   "f1": 9504,
+   "kind": "main",
+   "shot": "two",
+   "src0": 171.42
+  },
+  {
+   "f0": 9504,
+   "f1": 9741,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 179.0
+  },
+  {
+   "f0": 9741,
+   "f1": 10009,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 185.081
+  },
+  {
+   "f0": 10009,
+   "f1": 10959,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 192.184
+  },
+  {
+   "f0": 10959,
+   "f1": 11464,
+   "kind": "main",
+   "shot": "two",
+   "src0": 211.184
+  },
+  {
+   "f0": 11464,
+   "f1": 12287,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 222.666
+  },
+  {
+   "f0": 12287,
+   "f1": 12961,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 239.126
+  },
+  {
+   "f0": 12961,
+   "f1": 13528,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 253.967
+  },
+  {
+   "f0": 13528,
+   "f1": 14023,
+   "kind": "main",
+   "shot": "two",
+   "src0": 265.307
+  },
+  {
+   "f0": 14023,
+   "f1": 14594,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 275.207
+  },
+  {
+   "f0": 14594,
+   "f1": 14970,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 286.627
+  },
+  {
+   "f0": 14970,
+   "f1": 15541,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 294.147
+  },
+  {
+   "f0": 15541,
+   "f1": 16329,
+   "kind": "main",
+   "shot": "two",
+   "src0": 305.567
+  },
+  {
+   "f0": 16329,
+   "f1": 16811,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 321.327
+  },
+  {
+   "f0": 16811,
+   "f1": 17165,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 330.967
+  },
+  {
+   "f0": 17165,
+   "f1": 17842,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 338.047
+  },
+  {
+   "f0": 17842,
+   "f1": 18304,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 351.587
+  },
+  {
+   "f0": 18304,
+   "f1": 18805,
+   "kind": "main",
+   "shot": "two",
+   "src0": 360.827
+  },
+  {
+   "f0": 18805,
+   "f1": 19716,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 370.847
+  },
+  {
+   "f0": 19716,
+   "f1": 20185,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 389.067
+  },
+  {
+   "f0": 20185,
+   "f1": 20630,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 398.447
+  },
+  {
+   "f0": 20630,
+   "f1": 20906,
+   "kind": "main",
+   "shot": "two",
+   "src0": 407.347
+  },
+  {
+   "f0": 20906,
+   "f1": 21553,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 412.867
+  },
+  {
+   "f0": 21553,
+   "f1": 22422,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 425.807
+  },
+  {
+   "f0": 22422,
+   "f1": 23156,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 443.187
+  },
+  {
+   "f0": 23156,
+   "f1": 23694,
+   "kind": "main",
+   "shot": "two",
+   "src0": 457.867
+  },
+  {
+   "f0": 23694,
+   "f1": 23987,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 468.627
+  },
+  {
+   "f0": 23987,
+   "f1": 24997,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 476.327
+  },
+  {
+   "f0": 24997,
+   "f1": 25329,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 496.527
+  },
+  {
+   "f0": 25329,
+   "f1": 26352,
+   "kind": "main",
+   "shot": "two",
+   "src0": 503.167
+  },
+  {
+   "f0": 26352,
+   "f1": 27273,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 523.627
+  },
+  {
+   "f0": 27273,
+   "f1": 28102,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 542.047
+  },
+  {
+   "f0": 28102,
+   "f1": 28450,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 558.627
+  },
+  {
+   "f0": 28450,
+   "f1": 29003,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 565.587
+  },
+  {
+   "f0": 29003,
+   "f1": 29708,
+   "kind": "main",
+   "shot": "two",
+   "src0": 576.647
+  },
+  {
+   "f0": 29708,
+   "f1": 30159,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 590.747
+  },
+  {
+   "f0": 30159,
+   "f1": 30689,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 599.767
+  },
+  {
+   "f0": 30689,
+   "f1": 30972,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 611.781
+  },
+  {
+   "f0": 30972,
+   "f1": 31869,
+   "kind": "main",
+   "shot": "two",
+   "src0": 617.441
+  },
+  {
+   "f0": 31869,
+   "f1": 32659,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 635.381
+  },
+  {
+   "f0": 32659,
+   "f1": 33326,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 651.181
+  },
+  {
+   "f0": 33326,
+   "f1": 34230,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 664.521
+  },
+  {
+   "f0": 34230,
+   "f1": 34672,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 682.601
+  },
+  {
+   "f0": 34672,
+   "f1": 35284,
+   "kind": "main",
+   "shot": "two",
+   "src0": 691.441
+  },
+  {
+   "f0": 35284,
+   "f1": 36056,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 704.792
+  },
+  {
+   "f0": 36056,
+   "f1": 36952,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 722.033
+  },
+  {
+   "f0": 36952,
+   "f1": 37219,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 739.953
+  },
+  {
+   "f0": 37219,
+   "f1": 38513,
+   "kind": "main",
+   "shot": "two",
+   "src0": 745.293
+  },
+  {
+   "f0": 38513,
+   "f1": 38911,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 772.471
+  },
+  {
+   "f0": 38911,
+   "f1": 39526,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 780.431
+  },
+  {
+   "f0": 39526,
+   "f1": 39892,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 792.731
+  },
+  {
+   "f0": 39892,
+   "f1": 40203,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 800.051
+  },
+  {
+   "f0": 40203,
+   "f1": 41069,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 806.271
+  },
+  {
+   "f0": 41069,
+   "f1": 41722,
+   "kind": "main",
+   "shot": "two",
+   "src0": 823.591
+  },
+  {
+   "f0": 41722,
+   "f1": 42805,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 836.651
+  },
+  {
+   "f0": 42805,
+   "f1": 43336,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 858.311
+  },
+  {
+   "f0": 43336,
+   "f1": 43928,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 868.931
+  },
+  {
+   "f0": 43928,
+   "f1": 44361,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 881.712
+  },
+  {
+   "f0": 44361,
+   "f1": 44454,
+   "kind": "main",
+   "shot": "two",
+   "src0": 892.335
+  },
+  {
+   "f0": 44454,
+   "f1": 45002,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 895.537
+  },
+  {
+   "f0": 45002,
+   "f1": 45286,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 906.497
+  },
+  {
+   "f0": 45286,
+   "f1": 45472,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 913.159
+  },
+  {
+   "f0": 45472,
+   "f1": 46490,
+   "kind": "main",
+   "shot": "two",
+   "src0": 917.939
+  },
+  {
+   "f0": 46490,
+   "f1": 46807,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 938.299
+  },
+  {
+   "f0": 46807,
+   "f1": 47799,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 944.639
+  },
+  {
+   "f0": 47799,
+   "f1": 48463,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 964.479
+  },
+  {
+   "f0": 48463,
+   "f1": 48899,
+   "kind": "main",
+   "shot": "two",
+   "src0": 977.759
+  },
+  {
+   "f0": 48899,
+   "f1": 49700,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 986.479
+  },
+  {
+   "f0": 49700,
+   "f1": 50467,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1002.499
+  },
+  {
+   "f0": 50467,
+   "f1": 50905,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 1017.839
+  },
+  {
+   "f0": 50905,
+   "f1": 51577,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1026.599
+  },
+  {
+   "f0": 51577,
+   "f1": 52386,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1040.039
+  },
+  {
+   "f0": 52386,
+   "f1": 52966,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1056.219
+  },
+  {
+   "f0": 52966,
+   "f1": 53628,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1067.819
+  },
+  {
+   "f0": 53628,
+   "f1": 54225,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1081.059
+  },
+  {
+   "f0": 54225,
+   "f1": 54631,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1092.999
+  },
+  {
+   "f0": 54631,
+   "f1": 55013,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1101.119
+  },
+  {
+   "f0": 55013,
+   "f1": 55835,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1109.759
+  },
+  {
+   "f0": 55835,
+   "f1": 56152,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1126.199
+  },
+  {
+   "f0": 56152,
+   "f1": 56842,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1132.539
+  },
+  {
+   "f0": 56842,
+   "f1": 57109,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1146.339
+  },
+  {
+   "f0": 57109,
+   "f1": 57736,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1153.186
+  },
+  {
+   "f0": 57736,
+   "f1": 58662,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 1182.381
+  },
+  {
+   "f0": 58662,
+   "f1": 58719,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1202.102
+  },
+  {
+   "f0": 58719,
+   "f1": 59660,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1204.383
+  },
+  {
+   "f0": 59660,
+   "f1": 60687,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1223.203
+  },
+  {
+   "f0": 60687,
+   "f1": 61567,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1243.743
+  },
+  {
+   "f0": 61567,
+   "f1": 62377,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1262.324
+  },
+  {
+   "f0": 62377,
+   "f1": 62811,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 1278.524
+  },
+  {
+   "f0": 62811,
+   "f1": 63873,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1288.206
+  },
+  {
+   "f0": 63873,
+   "f1": 64563,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 1309.446
+  },
+  {
+   "f0": 64563,
+   "f1": 64967,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1323.246
+  },
+  {
+   "f0": 64967,
+   "f1": 65284,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 1331.326
+  },
+  {
+   "f0": 65284,
+   "f1": 65805,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1337.666
+  },
+  {
+   "f0": 65805,
+   "f1": 66283,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1348.086
+  },
+  {
+   "f0": 66283,
+   "f1": 66701,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1358.707
+  },
+  {
+   "f0": 66701,
+   "f1": 67954,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1367.067
+  },
+  {
+   "f0": 67954,
+   "f1": 68958,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1393.208
+  },
+  {
+   "f0": 68958,
+   "f1": 69188,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1413.288
+  },
+  {
+   "f0": 69188,
+   "f1": 70456,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1417.888
+  },
+  {
+   "f0": 70456,
+   "f1": 71170,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1444.529
+  },
+  {
+   "f0": 71170,
+   "f1": 71890,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1458.809
+  },
+  {
+   "f0": 71890,
+   "f1": 72859,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 1473.209
+  },
+  {
+   "f0": 72859,
+   "f1": 73394,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1492.589
+  },
+  {
+   "f0": 73394,
+   "f1": 73672,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1503.289
+  },
+  {
+   "f0": 73672,
+   "f1": 74506,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1508.849
+  },
+  {
+   "f0": 74506,
+   "f1": 74867,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1525.529
+  },
+  {
+   "f0": 74867,
+   "f1": 75271,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1532.749
+  },
+  {
+   "f0": 75271,
+   "f1": 76005,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1540.829
+  },
+  {
+   "f0": 76005,
+   "f1": 76475,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1555.509
+  },
+  {
+   "f0": 76475,
+   "f1": 77566,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 1565.952
+  },
+  {
+   "f0": 77566,
+   "f1": 77798,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1587.772
+  },
+  {
+   "f0": 77798,
+   "f1": 78699,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 1594.534
+  },
+  {
+   "f0": 78699,
+   "f1": 79299,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1612.554
+  },
+  {
+   "f0": 79299,
+   "f1": 79701,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1624.554
+  },
+  {
+   "f0": 79701,
+   "f1": 80515,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1632.594
+  },
+  {
+   "f0": 80515,
+   "f1": 80991,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1648.874
+  },
+  {
+   "f0": 80991,
+   "f1": 81485,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1658.394
+  },
+  {
+   "f0": 81485,
+   "f1": 82102,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 1669.256
+  },
+  {
+   "f0": 82102,
+   "f1": 82408,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1681.596
+  },
+  {
+   "f0": 82408,
+   "f1": 82975,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1689.417
+  },
+  {
+   "f0": 82975,
+   "f1": 83201,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 1700.757
+  },
+  {
+   "f0": 83201,
+   "f1": 83632,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1705.277
+  },
+  {
+   "f0": 83632,
+   "f1": 84163,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1715.778
+  },
+  {
+   "f0": 84163,
+   "f1": 84427,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1726.398
+  },
+  {
+   "f0": 84427,
+   "f1": 84978,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1731.678
+  },
+  {
+   "f0": 84978,
+   "f1": 85023,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1743.739
+  },
+  {
+   "f0": 85023,
+   "f1": 85617,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1746.31
+  },
+  {
+   "f0": 85617,
+   "f1": 86528,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1758.19
+  },
+  {
+   "f0": 86528,
+   "f1": 87140,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1776.41
+  },
+  {
+   "f0": 87140,
+   "f1": 87644,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1789.791
+  },
+  {
+   "f0": 87644,
+   "f1": 88227,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1799.871
+  },
+  {
+   "f0": 88227,
+   "f1": 88609,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 1813.392
+  },
+  {
+   "f0": 88609,
+   "f1": 89566,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1821.032
+  },
+  {
+   "f0": 89566,
+   "f1": 90345,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1840.172
+  },
+  {
+   "f0": 90345,
+   "f1": 90857,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1855.752
+  },
+  {
+   "f0": 90857,
+   "f1": 91634,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1868.193
+  },
+  {
+   "f0": 91634,
+   "f1": 92381,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1883.733
+  },
+  {
+   "f0": 92381,
+   "f1": 93173,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1898.673
+  },
+  {
+   "f0": 93173,
+   "f1": 93552,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1914.513
+  },
+  {
+   "f0": 93552,
+   "f1": 93918,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1922.093
+  },
+  {
+   "f0": 93918,
+   "f1": 94448,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1930.394
+  },
+  {
+   "f0": 94448,
+   "f1": 94745,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 1940.994
+  },
+  {
+   "f0": 94745,
+   "f1": 95544,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 1948.155
+  },
+  {
+   "f0": 95544,
+   "f1": 96038,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1965.466
+  },
+  {
+   "f0": 96038,
+   "f1": 96820,
+   "kind": "main",
+   "shot": "two",
+   "src0": 1975.346
+  },
+  {
+   "f0": 96820,
+   "f1": 97717,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 1990.986
+  },
+  {
+   "f0": 97717,
+   "f1": 98072,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2008.926
+  },
+  {
+   "f0": 98072,
+   "f1": 98702,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2016.026
+  },
+  {
+   "f0": 98702,
+   "f1": 99478,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2028.626
+  },
+  {
+   "f0": 99478,
+   "f1": 100069,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2044.146
+  },
+  {
+   "f0": 100069,
+   "f1": 100385,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2055.966
+  },
+  {
+   "f0": 100385,
+   "f1": 100609,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2062.286
+  },
+  {
+   "f0": 100609,
+   "f1": 101305,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2067.86
+  },
+  {
+   "f0": 101305,
+   "f1": 101518,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2085.281
+  },
+  {
+   "f0": 101518,
+   "f1": 101926,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2089.541
+  },
+  {
+   "f0": 101926,
+   "f1": 102345,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2097.701
+  },
+  {
+   "f0": 102345,
+   "f1": 103286,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2106.081
+  },
+  {
+   "f0": 103286,
+   "f1": 103977,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2124.901
+  },
+  {
+   "f0": 103977,
+   "f1": 104377,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2139.861
+  },
+  {
+   "f0": 104377,
+   "f1": 105407,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2149.783
+  },
+  {
+   "f0": 105407,
+   "f1": 106222,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2170.383
+  },
+  {
+   "f0": 106222,
+   "f1": 106718,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2186.683
+  },
+  {
+   "f0": 106718,
+   "f1": 107108,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2196.603
+  },
+  {
+   "f0": 107108,
+   "f1": 107983,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2205.444
+  },
+  {
+   "f0": 107983,
+   "f1": 108422,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2222.944
+  },
+  {
+   "f0": 108422,
+   "f1": 109464,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2231.724
+  },
+  {
+   "f0": 109464,
+   "f1": 109718,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2252.564
+  },
+  {
+   "f0": 109718,
+   "f1": 110236,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2257.644
+  },
+  {
+   "f0": 110236,
+   "f1": 110726,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2268.004
+  },
+  {
+   "f0": 110726,
+   "f1": 111277,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2277.804
+  },
+  {
+   "f0": 111277,
+   "f1": 112061,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2288.824
+  },
+  {
+   "f0": 112061,
+   "f1": 112592,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2304.504
+  },
+  {
+   "f0": 112592,
+   "f1": 113175,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2315.124
+  },
+  {
+   "f0": 113175,
+   "f1": 113516,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2326.784
+  },
+  {
+   "f0": 113516,
+   "f1": 113905,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2333.604
+  },
+  {
+   "f0": 113905,
+   "f1": 114049,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2342.404
+  },
+  {
+   "f0": 114049,
+   "f1": 114567,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2346.225
+  },
+  {
+   "f0": 114567,
+   "f1": 114938,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2357.746
+  },
+  {
+   "f0": 114938,
+   "f1": 115571,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2365.166
+  },
+  {
+   "f0": 115571,
+   "f1": 115871,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2377.826
+  },
+  {
+   "f0": 115871,
+   "f1": 116760,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2383.826
+  },
+  {
+   "f0": 116760,
+   "f1": 117124,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2401.606
+  },
+  {
+   "f0": 117124,
+   "f1": 117623,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2408.886
+  },
+  {
+   "f0": 117623,
+   "f1": 118413,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2418.866
+  },
+  {
+   "f0": 118413,
+   "f1": 119025,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2434.666
+  },
+  {
+   "f0": 119025,
+   "f1": 119534,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2446.906
+  },
+  {
+   "f0": 119534,
+   "f1": 120199,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2457.086
+  },
+  {
+   "f0": 120199,
+   "f1": 120639,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2471.747
+  },
+  {
+   "f0": 120639,
+   "f1": 120895,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2480.547
+  },
+  {
+   "f0": 120895,
+   "f1": 121195,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2485.667
+  },
+  {
+   "f0": 121195,
+   "f1": 121741,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2493.109
+  },
+  {
+   "f0": 121741,
+   "f1": 122403,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2504.029
+  },
+  {
+   "f0": 122403,
+   "f1": 122639,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2518.21
+  },
+  {
+   "f0": 122639,
+   "f1": 123446,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2522.93
+  },
+  {
+   "f0": 123446,
+   "f1": 124449,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2539.07
+  },
+  {
+   "f0": 124449,
+   "f1": 125256,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2559.13
+  },
+  {
+   "f0": 125256,
+   "f1": 125573,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2575.27
+  },
+  {
+   "f0": 125573,
+   "f1": 125891,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2581.61
+  },
+  {
+   "f0": 125891,
+   "f1": 126076,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2589.831
+  },
+  {
+   "f0": 126076,
+   "f1": 126804,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2594.512
+  },
+  {
+   "f0": 126804,
+   "f1": 127180,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2610.594
+  },
+  {
+   "f0": 127180,
+   "f1": 128133,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2618.114
+  },
+  {
+   "f0": 128133,
+   "f1": 128389,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2637.174
+  },
+  {
+   "f0": 128389,
+   "f1": 128848,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2642.294
+  },
+  {
+   "f0": 128848,
+   "f1": 129478,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2651.474
+  },
+  {
+   "f0": 129478,
+   "f1": 129900,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2665.055
+  },
+  {
+   "f0": 129900,
+   "f1": 130215,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2676.146
+  },
+  {
+   "f0": 130215,
+   "f1": 130835,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2682.446
+  },
+  {
+   "f0": 130835,
+   "f1": 131360,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2694.846
+  },
+  {
+   "f0": 131360,
+   "f1": 131719,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2705.346
+  },
+  {
+   "f0": 131719,
+   "f1": 132126,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2712.526
+  },
+  {
+   "f0": 132126,
+   "f1": 132976,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2720.666
+  },
+  {
+   "f0": 132976,
+   "f1": 133231,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2737.666
+  },
+  {
+   "f0": 133231,
+   "f1": 134147,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2742.766
+  },
+  {
+   "f0": 134147,
+   "f1": 134411,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2761.086
+  },
+  {
+   "f0": 134411,
+   "f1": 135172,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2766.366
+  },
+  {
+   "f0": 135172,
+   "f1": 135520,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2781.586
+  },
+  {
+   "f0": 135520,
+   "f1": 136067,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2788.546
+  },
+  {
+   "f0": 136067,
+   "f1": 136868,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2799.486
+  },
+  {
+   "f0": 136868,
+   "f1": 137683,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2815.506
+  },
+  {
+   "f0": 137683,
+   "f1": 138520,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2831.806
+  },
+  {
+   "f0": 138520,
+   "f1": 139273,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2848.546
+  },
+  {
+   "f0": 139273,
+   "f1": 139613,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2863.606
+  },
+  {
+   "f0": 139613,
+   "f1": 140072,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2870.406
+  },
+  {
+   "f0": 140072,
+   "f1": 140627,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2880.602
+  },
+  {
+   "f0": 140627,
+   "f1": 140916,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2892.747
+  },
+  {
+   "f0": 140916,
+   "f1": 141453,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2898.527
+  },
+  {
+   "f0": 141453,
+   "f1": 142268,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2909.267
+  },
+  {
+   "f0": 142268,
+   "f1": 142603,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2925.567
+  },
+  {
+   "f0": 142603,
+   "f1": 142957,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2932.267
+  },
+  {
+   "f0": 142957,
+   "f1": 143306,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2939.347
+  },
+  {
+   "f0": 143306,
+   "f1": 143626,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 2947.409
+  },
+  {
+   "f0": 143626,
+   "f1": 144029,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 2953.809
+  },
+  {
+   "f0": 144029,
+   "f1": 144729,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2961.869
+  },
+  {
+   "f0": 144729,
+   "f1": 145669,
+   "kind": "main",
+   "shot": "two",
+   "src0": 2976.81
+  },
+  {
+   "f0": 145669,
+   "f1": 146144,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 2995.61
+  },
+  {
+   "f0": 146144,
+   "f1": 146430,
+   "kind": "main",
+   "shot": "wide",
+   "src0": 3005.11
+  },
+  {
+   "f0": 146430,
+   "f1": 147287,
+   "kind": "main",
+   "shot": "lean_kiarash",
+   "src0": 3010.83
+  },
+  {
+   "f0": 147287,
+   "f1": 147568,
+   "kind": "main",
+   "shot": "lean_daniel",
+   "src0": 3027.97
+  },
+  {
+   "f0": 147568,
+   "f1": 147891,
+   "kind": "main",
+   "shot": "two",
+   "src0": 3033.59
+  },
+  {
+   "f0": 147891,
+   "f1": 148491,
+   "kind": "outro"
+  }
+ ],
+ "overlays": [
+  {
+   "comp": "LowerThird",
+   "f0": 1959,
+   "frames": 300,
+   "props": {
+    "name": "Daniel Schaub",
+    "role": "Co-founder & Host, The Energy Bridge",
+    "side": "left"
+   }
+  },
+  {
+   "comp": "ChapterTag",
+   "f0": 8432,
+   "frames": 250,
+   "props": {
+    "index": 2,
+    "count": 13,
+    "title": "From 12 people to one"
+   }
+  },
+  {
+   "comp": "LowerThird",
+   "f0": 8606,
+   "frames": 300,
+   "props": {
+    "name": "Kiarash N.A.",
+    "role": "AI Researcher & Builder, 1slash",
+    "side": "right"
+   }
+  },
+  {
+   "comp": "ChapterTag",
+   "f0": 24021,
+   "frames": 250,
+   "props": {
+    "index": 3,
+    "count": 13,
+    "title": "The bill behind the chat"
+   }
+  },
+  {
+   "comp": "ChapterTag",
+   "f0": 33244,
+   "frames": 250,
+   "props": {
+    "index": 4,
+    "count": 13,
+    "title": "$20 in, $500 out"
+   }
+  },
+  {
+   "comp": "ChapterTag",
+   "f0": 44395,
+   "frames": 250,
+   "props": {
+    "index": 5,
+    "count": 13,
+    "title": "Free tiers and lock-in"
+   }
+  },
+  {
+   "comp": "ChapterTag",
+   "f0": 57975,
+   "frames": 250,
+   "props": {
+    "index": 6,
+    "count": 13,
+    "title": "What happens when you press Enter"
+   }
+  },
+  {
+   "comp": "ChapterTag",
+   "f0": 64590,
+   "frames": 250,
+   "props": {
+    "index": 7,
+    "count": 13,
+    "title": "Regulate first or later?"
+   }
+  },
+  {
+   "comp": "LowerThird",
+   "f0": 75329,
+   "frames": 300,
+   "props": {
+    "name": "Kiarash N.A.",
+    "role": "AI Researcher & Builder, 1slash",
+    "side": "right"
+   }
+  },
+  {
+   "comp": "LowerThird",
+   "f0": 76539,
+   "frames": 300,
+   "props": {
+    "name": "Daniel Schaub",
+    "role": "Co-founder & Host, The Energy Bridge",
+    "side": "left"
+   }
+  },
+  {
+   "comp": "ChapterTag",
+   "f0": 77529,
+   "frames": 250,
+   "props": {
+    "index": 8,
+    "count": 13,
+    "title": "The cost of one query"
+   }
+  },
+  {
+   "comp": "InfoCard",
+   "f0": 78306,
+   "frames": 400,
+   "props": {
+    "label": "For scale",
+    "text": "One simple chatbot answer ≈ **0.3 Wh**: a 10 W LED bulb for about 2 minutes, or a TV for about 10 seconds.",
+    "source": "Epoch AI, 2025"
+   }
+  },
+  {
+   "comp": "ChapterTag",
+   "f0": 95756,
+   "frames": 250,
+   "props": {
+    "index": 9,
+    "count": 13,
+    "title": "Who funds the losses"
+   }
+  },
+  {
+   "comp": "ChapterTag",
+   "f0": 98843,
+   "frames": 250,
+   "props": {
+    "index": 10,
+    "count": 13,
+    "title": "1,000 TWh and smaller models"
+   }
+  },
+  {
+   "comp": "ChapterTag",
+   "f0": 108010,
+   "frames": 250,
+   "props": {
+    "index": 11,
+    "count": 13,
+    "title": "AI and the grid"
+   }
+  },
+  {
+   "comp": "ChapterTag",
+   "f0": 120083,
+   "frames": 250,
+   "props": {
+    "index": 12,
+    "count": 13,
+    "title": "Quick-fire: the real numbers"
+   }
+  },
+  {
+   "comp": "ChapterTag",
+   "f0": 140107,
+   "frames": 250,
+   "props": {
+    "index": 13,
+    "count": 13,
+    "title": "Advice: train your people"
+   }
+  }
+ ],
+ "cards": {
+  "intro": {
+   "comp": "TitleCard",
+   "frames": 300,
+   "props": {
+    "title": [
+     "The",
+     "*real*",
+     "price",
+     "of",
+     "AI"
+    ],
+    "guest": {
+     "name": "Kiarash N.A.",
+     "role": "AI Researcher & Builder, 1slash"
+    },
+    "host": {
+     "name": "Daniel Schaub",
+     "role": "Co-founder & Host, The Energy Bridge"
+    },
+    "tag": "S2E17"
+   }
+  },
+  "outro": {
+   "comp": "EndScreen",
+   "frames": 600,
+   "props": {
+    "title": [
+     "The",
+     "*real*",
+     "price",
+     "of",
+     "AI"
+    ],
+    "tag": "S2E17",
+    "lines": [
+     "Listen on Spotify",
+     "theenergybridge.eu"
+    ]
+   }
+  }
+ },
+ "chapters": [
+  {
+   "id": "ch01",
+   "t": 0.0,
+   "stamp": "00:00",
+   "title": "The $20 question"
+  },
+  {
+   "id": "ch02",
+   "t": 168.24,
+   "stamp": "02:48",
+   "title": "From 12 people to one"
+  },
+  {
+   "id": "ch03",
+   "t": 480.03,
+   "stamp": "08:00",
+   "title": "The bill behind the chat"
+  },
+  {
+   "id": "ch04",
+   "t": 664.47,
+   "stamp": "11:04",
+   "title": "$20 in, $500 out"
+  },
+  {
+   "id": "ch05",
+   "t": 887.51,
+   "stamp": "14:48",
+   "title": "Free tiers and lock-in"
+  },
+  {
+   "id": "ch06",
+   "t": 1159.1,
+   "stamp": "19:19",
+   "title": "What happens when you press Enter"
+  },
+  {
+   "id": "ch07",
+   "t": 1291.41,
+   "stamp": "21:31",
+   "title": "Regulate first or later?"
+  },
+  {
+   "id": "ch08",
+   "t": 1550.17,
+   "stamp": "25:50",
+   "title": "The cost of one query"
+  },
+  {
+   "id": "ch09",
+   "t": 1914.73,
+   "stamp": "31:55",
+   "title": "Who funds the losses"
+  },
+  {
+   "id": "ch10",
+   "t": 1976.45,
+   "stamp": "32:56",
+   "title": "1,000 TWh and smaller models"
+  },
+  {
+   "id": "ch11",
+   "t": 2159.8,
+   "stamp": "36:00",
+   "title": "AI and the grid"
+  },
+  {
+   "id": "ch12",
+   "t": 2401.25,
+   "stamp": "40:01",
+   "title": "Quick-fire: the real numbers"
+  },
+  {
+   "id": "ch13",
+   "t": 2801.74,
+   "stamp": "46:42",
+   "title": "Advice: train your people"
+  }
+ ]
+}

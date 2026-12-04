@@ -1,0 +1,73 @@
+{
+ "bleed": {
+  "daniel": {
+   "own_speech_db": -31.9,
+   "bleed_before_db": -43.6,
+   "bleed_after_db": -65.3
+  },
+  "kiarash": {
+   "own_speech_db": -34.4,
+   "bleed_before_db": -42.9,
+   "bleed_after_db": -64.2
+  }
+ },
+ "chain_latency_ms": {
+  "daniel": 25.0,
+  "kiarash": 25.0
+ },
+ "voice_match_gain_db": {
+  "daniel": 7.3,
+  "kiarash": 6.8
+ },
+ "voice_vs_raw_lag_ms": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "assembly": {
+  "total_s": 2969.82,
+  "edl_total_s": 2970.58,
+  "intro_start": 32.18,
+  "main_start": 38.18,
+  "main_end": 2957.82
+ },
+ "spotify_master": {
+  "input": {
+   "I": -19.2,
+   "LRA": 2.6,
+   "TP": -0.8
+  },
+  "output": {
+   "I": -16.0,
+   "LRA": 2.6,
+   "TP": -1.7
+  },
+  "gain_db": 3.2
+ },
+ "youtube_master": {
+  "input": {
+   "I": -19.2,
+   "LRA": 2.6,
+   "TP": -0.8
+  },
+  "output": {
+   "I": -14.0,
+   "LRA": 2.6,
+   "TP": -1.2
+  },
+  "gain_db": 5.2
+ },
+ "spotify": {
+  "I_lufs": -16.0,
+  "LRA": 2.6,
+  "TP_dbtp": -1.7
+ },
+ "youtube": {
+  "I_lufs": -14.0,
+  "LRA": 2.6,
+  "TP_dbtp": -1.2
+ },
+ "noise_floor_below_speech_db": 47.5,
+ "pause_frames_s": 9.5,
+ "verdict": "pass"
+}
