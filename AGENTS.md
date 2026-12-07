@@ -27,7 +27,10 @@ Status: pilot on ep086. Stack chosen in [stack](setup/stack.md); build order in 
 | exporting anything | [platforms](_shared/platforms.md) | |
 | asked for status | run `python3 -I _tools/index.py episodes`, then read [the index](episodes/_index.md) | report what exists |
 | asked to show the outputs | `_tools/py _tools/viewer.py`, then point to `00_OPEN_ME.html` (root): every episode's deliverables, copy and review items in one branded page | |
-| asked to hand an episode over to TEB | `_tools/package.py` (stage 07, step 8): one folder on D: with finals, raw, before/after and the team viewer | the package's verify line |
+| a change is asked on a delivered file | a new version beside it, never an overwrite: [stage 07, Revisions](stages/07_package/CONTEXT.md) | the render's `pass` and the package's verify line |
+| an episode's media is missing locally (fresh clone, clean-up) | `python3 _tools/media_links.py episodes/epNNN --package <D: folder>`: the finals and raw files live in the hand-over folder on D: | |
+| asked to hand an episode over to TEB | `_tools/package.py` (stage 07, step 8): one folder on D: with finals, raw, before/after and the team viewer | the package's verify line, then the user's review on D: |
+| the user OKs a package (or a new version of it) on D: | `python3 _tools/pcloud_push.py` (stage 07, step 8): only what changed goes to the team's pCloud folder `P:\TEB\<package>` | its verify line, then "pCloud upload queue: … empty" |
 | choosing or installing tools, or connecting Artlist/Higgsfield | [stack](setup/stack.md) | |
 | designing the engine | [roadmap](setup/roadmap.md), [open questions](setup/questionnaire.md) | |
 

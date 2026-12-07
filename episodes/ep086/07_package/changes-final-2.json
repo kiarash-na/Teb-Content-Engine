@@ -1,0 +1,41 @@
+{
+  "$comment": "What final 2 changes against the first version, for the viewer's 'Final 2 · YouTube' page. Every figure is measured (report.md, 05_video/ep086_youtube_final-2.qc.json, flicker-final-2.json). Written 2026-12-07.",
+  "summary": "The full episode for YouTube with TEB's opening card, TEB's own name tags and thumbnail, and the flickering TV behind the speakers fixed. The cut, sound, colour and everything else are as in the first version, which stays as delivered. Upload this one to YouTube with the thumbnail, subtitles and texts below. Spotify, the trailers and the reels don't change.",
+  "changes": [
+    {
+      "what": "Screen flicker",
+      "before": "8.5 levels",
+      "after": "0.1",
+      "how": "the TV on the back wall beat against the camera, a dark band rolling down it every 5 frames. Now it's steady, and the people in front of it are untouched"
+    },
+    {
+      "what": "Opening",
+      "before": "cold open at 0:00",
+      "after": "Hosted by card",
+      "how": "TEB's own opening, as on S2E19: the card fades in over 2 s on a sting of the intro music, holds, then the cold open starts. 6.24 s longer"
+    },
+    {
+      "what": "Name tags",
+      "before": "engine style",
+      "after": "TEB style",
+      "how": "the slanted light-blue panel with the cyan bar, measured on S2E19 and animated the same way. Daniel's is mirrored on the left"
+    },
+    {
+      "what": "Thumbnail",
+      "before": "Season 2 \"$20?\"",
+      "after": "TEB cover",
+      "how": "TEB's blank cover template with Kiarash's photo (a frame from the episode), name and role, as on S2E19"
+    },
+    {
+      "what": "Timestamps",
+      "before": "02:48, 08:00 …",
+      "after": "02:54, 08:06 …",
+      "how": "chapters, description and subtitles all moved by the card's 6.24 s, exact to the frame"
+    }
+  ],
+  "flicker": {
+    "before": 8.52,
+    "after": 0.1,
+    "note": "6 wide shots across the episode, against the first version"
+  }
+}

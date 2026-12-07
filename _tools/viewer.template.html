@@ -255,6 +255,7 @@ const I = {
 const svg = (k) => `<svg viewBox="0 0 24 24">${I[k]}</svg>`;
 const SECTIONS = [
   { id: "overview", label: "Overview", icon: "home", grp: "Start here" },
+  { id: "version", label: "Final 2 · YouTube", icon: "play", grp: "Watch & listen" },   // label set per episode
   { id: "episode", label: "Full episode", icon: "play", grp: "Watch & listen" },
   { id: "trailers", label: "Trailers", icon: "film" },
   { id: "reels", label: "Reels", icon: "phone" },
@@ -269,6 +270,16 @@ const SECTIONS = [
 const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
                 set(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} } };
 let EP = DATA.episodes[0];
+const latest = () => (EP.versions || [])[(EP.versions || []).length - 1];
+// the sections this episode has: "version" only when a later version exists; one header per group
+function visibleSections() {
+  let last = "";
+  return SECTIONS.filter((s) => s.id !== "version" || latest()).map((s) => {
+    const o = { ...s, label: s.id === "version" ? `${latest().label} · YouTube` : s.label, grp: s.grp && s.grp !== last ? s.grp : "" };
+    if (s.grp) last = s.grp;
+    return o;
+  });
+}
 
 // ---- paths, clipboard, folder ----
 function winPath(rel) {
@@ -276,6 +287,8 @@ function winPath(rel) {
   let p = decodeURIComponent(u.pathname);
   if (u.protocol !== "file:") return u.href;
   p = u.host ? "\\\\" + u.host + p.replace(/\//g, "\\") : p.replace(/^\/([A-Za-z]:)/, "$1").replace(/\//g, "\\");
+  // a Windows drive seen through WSL (\\wsl.localhost\<distro>\mnt\d\...) is plain D:\... to Explorer
+  p = p.replace(/^\\\\wsl(?:\.localhost|\$)\\[^\\]+\\mnt\\([a-z])(?=\\|$)/i, (m, d) => d.toUpperCase() + ":");
   return p.replace(/\\$/, "");
 }
 async function copyText(t) {
@@ -312,7 +325,7 @@ function fileMeta(f, opts = {}) {
     </div></div>`;
 }
 function posterFor(f) {        // the cover still (or the YouTube thumbnail) instead of the video's first frame
-  const want = f.group === "episode" ? "thumbnail_youtube_1280" : f.name.replace(/_(youtube|instagram-reels|instagram|linkedin)\.mp4$/, "_cover.jpg");
+  const want = f.group === "episode" ? "thumbnail_youtube_1280" : f.group === "final" ? `thumbnail_youtube_${(f.name.match(/final-\d+/) || [""])[0]}_1280` : f.name.replace(/_(youtube|instagram-reels|instagram|linkedin)\.mp4$/, "_cover.jpg");
   const p = EP.files.find((x) => x.name.includes(want) && x.kind === "image"); return p ? ` poster="${esc(p.path)}"` : "";
 }
 const videoCard = (f) => `<div class="card f-${f.fmt}"><div class="stage"><video controls preload="metadata" playsinline src="${esc(f.path)}"${posterFor(f)}></video></div>${fileMeta(f)}</div>`;
@@ -323,13 +336,21 @@ const secs = (t) => t.split(":").reduce((a, x) => a * 60 + Number(x), 0);
 
 // ---- sections ----
 const R = {};
+// the thumbnail YouTube takes: at most 2 MB, the largest that fits
+const uploadThumb = (fs) => fs.filter((f) => f.kind === "image" && /thumbnail_youtube/.test(f.name) && f.bytes <= 2e6).sort((a, b) => b.bytes - a.bytes)[0];
 R.overview = () => {
-  const vids = EP.files.filter((f) => f.kind === "video" || f.group === "images" && f.name.includes("thumbnail_youtube_1920"));
+  const V = latest();
+  // what gets posted: with a later version, its video and thumbnail replace the first version's on YouTube
+  const mine = V ? new Set(V.files.map((f) => f.name)) : new Set(), thumb = V && (uploadThumb(V.files) || {}).name;   // (V.files are copies: compare names)
+  const vids = V ? EP.files.filter((f) => f.group === "final" ? mine.has(f.name) && (f.kind === "video" || f.name === thumb)
+                                       : f.kind === "video" && f.group !== "episode")
+                 : EP.files.filter((f) => f.kind === "video" || f.group === "images" && f.name.includes("thumbnail_youtube_1920"));
   const posted = vids.filter((f) => store.get(postedKey(f)) === "1").length;
   const pic = (n) => (EP.files.find((f) => f.name.includes(n)) || {}).path || "";
   const tile = (id, title, sub, img) => `<a class="tile" href="#${EP.id}/${id}" style="background-image:url('${esc(img)}')"><b>${title}</b><span>${sub}</span></a>`;
   const nflags = (EP.flagsHtml.match(/<tr>/g) || []).length - 1;
   const todo = [];
+  if (V) todo.push(`Upload <b>${esc(V.label)}</b> to YouTube, not the first version: it has its own thumbnail, subtitles and description (chapters ${esc((V.chapters[1] || {}).t || "")}…). <a href="#${EP.id}/version">${esc(V.label)}</a>`);
   if (EP.placeholders) todo.push(`<b>${EP.placeholders} link placeholders</b> in the copy (like "&lt;link to the full episode&gt;"): fill them in after the YouTube upload.`);
   if (nflags > 0 && !DATA.team) todo.push(`<b>${nflags} edit flags</b> wait for Kiarash's call (F6 is the $500 wording). <a href="#${EP.id}/review">For your review</a>`);
   if (EP.ab.length && !DATA.team) todo.push(`Listen to the <b>before/after audio</b> clips once, on headphones. <a href="#${EP.id}/review">A/B audio</a>`);
@@ -344,6 +365,7 @@ R.overview = () => {
       <div class="stat"><b>${(EP.copyHtml.match(/<pre>/g) || []).length}</b><span>texts to paste</span></div>
       <div class="stat"><b>${EP.files.length}</b><span>files</span></div></div></div>
     <div class="tiles">
+      ${latest() ? tile("version", `${esc(latest().label)} · YouTube`, "upload this version", pic(`thumbnail_youtube_${latest().tag}_1280`)) : ""}
       ${tile("episode", "Full episode", `YouTube video + Spotify audio · ${esc(EP.duration)}`, pic("thumbnail_youtube_1280"))}
       ${tile("trailers", "Trailers", "16:9 · 9:16 · 4:5, on the beat", pic("_trailer_16x9_cover"))}
       ${tile("reels", "Reels", "Instagram 9:16 · LinkedIn 4:5", pic("_reel-R1_4x5_cover"))}
@@ -362,10 +384,30 @@ R.episode = () => {
   const v = EP.files.find((f) => f.group === "episode" && f.kind === "video");
   const aud = files("episode").filter((f) => f.kind === "audio");
   const chaps = (target) => `<div class="card chapters" data-target="${target}"><h3>Chapters</h3>${EP.chapters.map((c) => `<div class="chap" data-t="${secs(c.t)}"><div class="t">${esc(c.t)}</div><div><b>${esc(c.title)}</b><span>${esc(c.line)}</span></div></div>`).join("")}</div>`;
-  return sectionHead("Watch & listen", "Full episode", "The YouTube video (with our graphics, captions in the CC menu) and the Spotify audio share one timeline, so the chapters work on both. Click a chapter to jump.")
+  const V = latest();
+  return sectionHead("Watch & listen", "Full episode", (V ? `For YouTube, upload <a href="#${EP.id}/version">${esc(V.label)}</a>; this first version stays as delivered. The Spotify audio below is unchanged. ` : "")
+      + "The YouTube video (with our graphics, captions in the CC menu) and the Spotify audio share one timeline, so the chapters work on both. Click a chapter to jump.")
     + (v ? `<div class="ep-grid"><div class="card wide" id="epVideoCard"><div class="stage"><video id="epVideo" controls preload="metadata" playsinline src="${esc(v.path)}"${posterFor(v)}></video></div>${fileMeta(v)}</div>${chaps("epVideo")}</div>`
          : `<div class="empty">The YouTube video is still rendering. Rebuild this page when it's done (<code>_tools/py _tools/viewer.py</code>).</div>`)
     + aud.map((a, i) => `<div class="card audio-card"><div class="art">${svg("wave")}</div><div><div class="meta" style="padding-bottom:4px"><audio id="epAudio${i}" controls preload="${a.name.endsWith(".wav") ? "none" : "metadata"}" src="${esc(a.path)}"></audio></div>${fileMeta(a)}</div></div>`).join("");
+};
+R.version = () => {
+  const V = latest(); if (!V) return "";
+  const v = V.files.find((f) => f.kind === "video");
+  const up = uploadThumb(V.files);
+  const imgs = V.files.filter((f) => f.kind === "image").sort((a, b) => (b === up) - (a === up));
+  const over = imgs.filter((f) => f.bytes > 2e6);
+  const subs = V.files.filter((f) => /captions/.test(f.name));
+  const box = boxify(Object.assign(document.createElement("div"), { innerHTML: V.copyHtml }));
+  box.querySelectorAll("h2").forEach((h) => h.remove());
+  const chaps = `<div class="card chapters"><h3>Chapters</h3>${V.chapters.map((c) => `<div class="chap" data-t="${secs(c.t)}"><div class="t">${esc(c.t)}</div><div><b>${esc(c.title)}</b><span>${esc(c.line)}</span></div></div>`).join("")}</div>`;
+  return sectionHead("Upload this to YouTube", `${esc(V.label)} of the full episode`, esc(V.summary), dirOf((v || imgs[0] || subs[0]).path))
+    + (v ? `<div class="ep-grid"><div class="card wide"><div class="stage"><video id="vVideo" controls preload="metadata" playsinline src="${esc(v.path)}"${posterFor(v)}></video></div>${fileMeta(v)}</div>${chaps}</div>`
+         : `<div class="empty">The ${esc(V.label)} video is still rendering. Rebuild this page when it's done.</div>`)
+    + (V.changes.length ? `<h2 class="sub">What changed <span>against the first version</span></h2><div class="chg">${V.changes.map((c) => `<div class="chg-card"><small>${esc(c.what)}</small><div class="ba"><span class="b">${esc(c.before)}</span><span class="arr">→</span><span class="a">${esc(c.after)}</span></div><p>${esc(c.how)}</p></div>`).join("")}</div>` : "")
+    + `<h2 class="sub">Thumbnail <span>upload ${up && /\.jpe?g$/.test(up.name) ? "the JPG" : "it"} with the video${over.length ? ` · the ${over.map((f) => f.name.split(".").pop().toUpperCase()).join(", ")} is the master, over YouTube's 2 MB` : ""}</span></h2><div class="img-grid">${imgs.map((f) => `<div class="card f-16x9"><div class="stage" data-zoom="${esc(f.path)}"><img loading="lazy" src="${esc(f.path)}" alt="${esc(f.name)}"></div>${fileMeta(f, { post: f === up })}</div>`).join("")}</div>`
+    + `<h2 class="sub">Subtitles <span>upload the SRT as English</span></h2><div class="img-grid" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">${subs.map((f) => `<div class="card">${fileMeta(f, { post: false })}</div>`).join("")}</div>`
+    + `<h2 class="sub">Title, description, chapters <span>paste into YouTube Studio</span></h2><div class="prose">${box.innerHTML}</div>`;
 };
 R.trailers = () => {
   const vs = files("trailers").filter((f) => f.kind === "video");
@@ -377,9 +419,7 @@ R.reels = () => sectionHead("Watch", "Reels", "Active-speaker cut with word-by-w
   + `<div class="tall-row">${files("reels").filter((f) => f.kind === "video").map((f) => videoCard(f)).join("")}</div>`;
 R.images = () => sectionHead("Upload with the videos", "Thumbnail & covers", "The YouTube thumbnail, plus a cover for every trailer and reel (Instagram and LinkedIn let you pick one). Click to view full size.")
   + `<div class="img-grid">${files("images").sort((a, b) => b.name.includes("thumbnail") - a.name.includes("thumbnail")).map((f) => `<div class="card f-${f.name.includes("16x9") || f.name.includes("thumbnail") ? "16x9" : "tall"}"><div class="stage" data-zoom="${esc(f.path)}"><img loading="lazy" src="${esc(f.path)}" alt="${esc(f.name)}"></div>${fileMeta(f, { post: f.name.includes("thumbnail_youtube_1920") })}</div>`).join("")}</div>`;
-R.copy = () => {
-  const box = document.createElement("div"); box.innerHTML = EP.copyHtml;
-  const h2s = [...box.querySelectorAll("h2")]; h2s.forEach((h, i) => (h.id = "c" + i));
+function boxify(box) {          // every fenced text becomes a box with its label, a character count and a Copy button
   [...box.querySelectorAll("pre")].forEach((pre, i) => {
     let lab = "Text", note = "", p = pre.previousElementSibling;
     const st = p && p.tagName === "P" && p.firstElementChild && p.firstElementChild.tagName === "STRONG" && p.textContent.trim().startsWith(p.firstElementChild.textContent) ? p.firstElementChild : null;
@@ -390,6 +430,12 @@ R.copy = () => {
     wrap.innerHTML = `<div class="bar"><b>${esc(lab)}</b>${note ? `<span class="note">${note}</span>` : ""}<span class="cnt">${text.length} characters</span><button class="btn small" data-copy="${i}">${svg("copy")}Copy</button></div>`;
     pre.replaceWith(wrap); wrap.appendChild(pre); pre.dataset.i = i;
   });
+  return box;
+}
+R.copy = () => {
+  const box = document.createElement("div"); box.innerHTML = EP.copyHtml;
+  const h2s = [...box.querySelectorAll("h2")]; h2s.forEach((h, i) => (h.id = "c" + i));
+  boxify(box);
   const file = EP.files.find((f) => f.name === "copy.md");
   return sectionHead("Post", "Captions & copy", "Every title, description, post and caption, per platform. Each box has a Copy button; the character count helps with limits (YouTube titles ≤ 100).", file ? dirOf(file.path) : EP.folder)
     + `<div class="copy-wrap"><div class="subnav">${h2s.map((h) => `<a href="#" data-jump="${h.id}">${esc(h.textContent)}</a>`).join("")}</div><div class="prose" id="copyBody">${box.innerHTML}</div></div>`;
@@ -416,21 +462,21 @@ function renderShell() {
   $("#epPill").innerHTML = `<small>${esc(EP.code)} · ${esc(EP.id)}</small><div>${esc(EP.title)}</div>` + (DATA.episodes.length > 1
     ? `<select id="epSel">${DATA.episodes.map((e) => `<option value="${e.id}" ${e.id === EP.id ? "selected" : ""}>${esc(e.code)} · ${esc(e.title)}</option>`).join("")}</select>` : "");
   const sel = $("#epSel"); if (sel) sel.onchange = () => (location.hash = sel.value + "/overview");
-  const count = { episode: files("episode").length, trailers: files("trailers").filter((f) => f.kind === "video").length, reels: files("reels").filter((f) => f.kind === "video").length,
+  const count = { version: latest() ? latest().files.length : 0, episode: files("episode").length, trailers: files("trailers").filter((f) => f.kind === "video").length, reels: files("reels").filter((f) => f.kind === "video").length,
                   images: files("images").length, copy: (EP.copyHtml.match(/<pre>/g) || []).length, subtitles: files("subtitles").length };
-  $("#nav").innerHTML = SECTIONS.map((s) => (s.grp ? `<div class="grp">${s.grp}</div>` : "")
+  $("#nav").innerHTML = visibleSections().map((s) => (s.grp ? `<div class="grp">${s.grp}</div>` : "")
     + `<a href="#${EP.id}/${s.id}" data-sec="${s.id}">${svg(s.icon)}${s.label}${s.id === "review" ? '<span class="dot" title="needs you"></span>' : count[s.id] ? `<span class="n">${count[s.id]}</span>` : ""}</a>`).join("");
   $("#sideFolder").innerHTML = `${svg("folder")}Go to folder`; $("#sideFolder").dataset.folder = EP.folder;
   $("#brandSub").textContent = DATA.team ? "Episode pack" : "Content engine";
   $("#built").textContent = DATA.team ? `Prepared ${DATA.built}` : `Built ${DATA.built} · _tools/viewer.py`;
-  $("#main").innerHTML = SECTIONS.map((s) => `<section class="sec" id="sec-${s.id}"></section>`).join("");
+  $("#main").innerHTML = visibleSections().map((s) => `<section class="sec" id="sec-${s.id}"></section>`).join("");
 }
 let current = "";
 function route() {
   const [eid, sid] = (location.hash.slice(1) || "").split("/");
   const ep = DATA.episodes.find((e) => e.id === eid) || EP;
   if (ep !== EP || !$("#nav").children.length) { EP = ep; renderShell(); current = ""; }
-  const id = SECTIONS.some((s) => s.id === sid) ? sid : "overview";
+  const id = visibleSections().some((s) => s.id === sid) ? sid : "overview";
   document.querySelectorAll("video, audio").forEach((m) => m.pause());
   const el = $("#sec-" + id);
   if (id !== current || id === "overview") { el.innerHTML = R[id](); wire(el, id); }
@@ -449,7 +495,15 @@ function wire(el, id) {
     const mark = (t) => { let k = -1; chs.forEach((c, i) => { if (t >= Number(c.dataset.t)) k = i; }); chs.forEach((c, i) => c.classList.toggle("on", i === k)); };
     el.querySelectorAll("video, audio").forEach((m) => m.addEventListener("timeupdate", () => mark(m.currentTime)));
   }
-  if (id === "copy") {
+  if (id === "version") {
+    const V = latest(), v = $("#vVideo", el);
+    if (v && V.vtt) { const tr = document.createElement("track"); tr.kind = "subtitles"; tr.srclang = "en"; tr.label = "English";
+      tr.src = URL.createObjectURL(new Blob([V.vtt], { type: "text/vtt" })); v.appendChild(tr); }
+    const chs = [...el.querySelectorAll(".chap")];
+    chs.forEach((c) => (c.onclick = () => { if (!v) return; v.currentTime = Number(c.dataset.t); v.play(); }));
+    if (v) v.addEventListener("timeupdate", () => { let k = -1; chs.forEach((c, i) => { if (v.currentTime >= Number(c.dataset.t)) k = i; }); chs.forEach((c, i) => c.classList.toggle("on", i === k)); });
+  }
+  if (id === "copy" || id === "version") {
     el.querySelectorAll("[data-copy]").forEach((b) => (b.onclick = async () => {
       const pre = el.querySelector(`pre[data-i="${b.dataset.copy}"]`); await copyText(pre.textContent.replace(/\n$/, ""));
       b.innerHTML = `${svg("check")}Copied`; b.classList.add("on"); setTimeout(() => { b.innerHTML = `${svg("copy")}Copy`; b.classList.remove("on"); }, 1600);

@@ -25,3 +25,6 @@ episodes/*/deliver/
 
 # render scratch: shot lists and staged media, rebuilt by _tools/longform_render.py (holds absolute paths)
 episodes/*/05_video/work/
+
+# the full-size thumbnail PNG is a render (rebuilt from its props) and lives in the D: package; the 1280x720 JPG is tracked
+episodes/*/07_package/*_thumbnail_youtube*_1920x1080.png

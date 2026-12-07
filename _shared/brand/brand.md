@@ -5,6 +5,8 @@ status: draft  # from the site, logo pack and legacy covers (2026-11-17); TEB's 
 
 # TEB brand - who we edit for and how it should look
 
+> **Rebrand coming** (TEB, 2026-12-07): a new brand pack replaces this soon. Until then nothing here changes. The cover template and "Hosted by" card TEB supplied for ep086 final 2 are one-off, kept in `episodes/ep086/sources/`, and are not part of this guide. Neither is `LowerThirdTEB`, the name tag measured on TEB's own uploads.
+
 Every stage that writes copy or makes visuals reads this file. Colour and font values live in [tokens.json](tokens.json); this file says how to use them.
 
 ## Who they are

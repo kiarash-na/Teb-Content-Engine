@@ -1,0 +1,15 @@
+{
+ "$comment": "Thumbnail for ep086 final 2: TEB's one-off cover template (sources/cover-template.png) filled the way their S2E19 thumbnail is. Circle and bubble measured on the template PNG (circle fit residual 0.7 px). The wipe whitens the template's faint placeholder text and stays inside the bubble's rounded corners. Render: _tools/py _tools/cover_fill.py --props <this file> [--extract-from CAM --patch PATCH].",
+ "template": "episodes/ep086/sources/cover-template.png",
+ "photo": "assets/cover-final-2/guest.png",
+ "photo_source": {"at": 2357.74, "crop": [1052, 380, 270], "grade": "episodes/ep086/05_video/grade.json",
+                  "why": "Kiarash smiling, turned toward the camera; the sharpest of 50 frames around 39:18 of the raw (face Laplacian)"},
+ "circle": {"cx": 217.6, "cy": 794.9, "r": 176.6},
+ "wipe": {"x": 430, "y": 700, "w": 460, "h": 195, "color": "#FEFEFE"},
+ "text": {"x0": 400, "x1": 906, "cy": 790},
+ "name": "Kiarash N.A.",
+ "role": ["AI Researcher & Builder", "1slash"],
+ "nameSize": 66,
+ "roleSize": 34,
+ "out": "episodes/ep086/07_package/ep086_thumbnail_youtube_final-2"
+}

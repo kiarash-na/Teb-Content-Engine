@@ -24,6 +24,7 @@ One episode pack. Specs per output are in [platforms](platforms.md), and the loo
 - Loudness: Spotify/RSS −16 LUFS integrated; YouTube and social clips −14 LUFS; all ≤ −1 dBTP.
 - No audible bleed, echo or room boom when only one person speaks. Voices sound close and even.
 - White balance neutral on the white wall, skin natural, no clipped highlights added.
+- No flicker on a screen in shot (a TV or monitor behind the guests): every screen pixel steady at the beat frequency, median ≤ 1 level (8-bit). `_tools/deflicker.py` is a standard step of 05_video since 2026-12-07 (ep086's TV beat at 10 Hz against the 50 fps camera).
 - No dead air longer than about 1.5 s, with natural pauses kept. Tight, but not robotic.
 - Every name, organisation, number and technical term is right, checked against the episode's term list and sources.
 - No cut changes what a speaker meant. Anything sensitive gets flagged for TEB, not decided by us.

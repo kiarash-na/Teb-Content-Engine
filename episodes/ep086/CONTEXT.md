@@ -5,7 +5,7 @@ teb_number: S2E17  # assumed: the site's latest is S2E16 and Kiarash said to fol
 guest: kiarash-na
 host: daniel-schaub
 recorded: 2026-11-16  # camera XML: 15:55 to about 16:46 CET. The P8 recorder clock wrongly says 2020-06-09
-status: packaged  # 03-07 checks pass (2026-11-18); delivered once Kiarash signs off flags F1-F6 and the A/B audio. MIC1 = Daniel, MIC2 = Kiarash
+status: packaged  # 03-07 checks pass (2026-11-18); final 2 of the YouTube full episode approved by Kiarash and in the team's pCloud folder `P:\TEB\TEB_S2E17_The-Real-Price-of-AI` (2026-12-07, every copy verified); delivered once Kiarash signs off flags F1-F6 and the A/B audio. MIC1 = Daniel, MIC2 = Kiarash
 source: 'P:\TEB\Teb Podcast #86\Raw'
 ---
 
@@ -18,8 +18,12 @@ The pilot. Every stage gets designed on this episode. Host [Daniel Schaub](../..
 |---|---|---|
 | `questionnaire-the-real-price-of-ai.md` | Kiarash's prep doc for TEB: profile, the "big question", cost tables, the questionnaire in 5 parts, references. Not every question was covered | from the user, 2026-11-17 (`TEB_EPXX_Questionnaire_Kiarash- AI costs.docx.md`) |
 | `article-your-chatgpt-subscription-does-not-cost-20-dollars.md` | Kiarash's article on the same topic, published 2026-11-13 and updated 2026-11-16 | fetched 2026-11-17 from kiarash.online |
+| `hosted-by-card.jpeg` | TEB's "Hosted by / Sponsored by" card (Rahul Mishra, Daniel Schaub; Tecloman, TU Wien, baligroup), 1600×891. Opens final 2 for about 6 s, as in TEB's S2E19 | from the user, 2026-12-07 (`2nd scene.jpeg`) |
+| `cover-template.png` | TEB's blank YouTube/podcast cover: "THE ENERGY BRIDGE" on a bridge blueprint, an empty photo circle and speech bubble for the guest, 1920×1080. Filled in for final 2's thumbnail | from the user, 2026-12-07 (`Podcast and YT covers.png`) |
 
-Use them to check every figure said on air, to supply the trailer's questions and the "key metrics", and for links in the description. They are verbatim, so never edit them.
+Use the documents to check every figure said on air, to supply the trailer's questions and the "key metrics", and for links in the description. Everything here is verbatim, so never edit it.
+
+**The two images are one-off, for ep086 final 2 only.** TEB is about to rebrand (said 2026-12-07), so they are not brand standards: don't copy them into `_shared/brand/` or reuse them on another episode without asking. The reference for how they were used is TEB's S2E19 on YouTube (`youtu.be/5W9sb2mz0VI`, Lukas Renz): the card opens the video (2 s fade-in, about 4 s hold, music under it), the cover carries the guest's photo, name and "ROLE, COMPANY".
 
 ## Raw inventory
 | File in `raw/` | What it is | Use it for |
@@ -58,3 +62,5 @@ Everything in [definition of done](../../_shared/definition-of-done.md). The tra
 - 2026-11-18: the long-form's own check failed lip sync (sound 33 ms late: noise reducer 25 ms + limiters 7 ms). Chain now compensates and is checked; audio re-mastered, long-form re-muxed (1.2-2.3 ms), promo clips re-cut (within ±4 ms) and re-rendered.
 - 2026-11-18: copy extended (Shorts, trailer upload, Daniel's post, stories, alt text, posting plan; YouTube title cut to 98 characters), covers exported, `deliver/` filled, viewer `00_OPEN_ME.html` built at the workspace root.
 - 2026-11-18: hand-over package copied to `D:\TEB_S2E17_The-Real-Price-of-AI` (40 files, 38 GB, all verified). Session cost for the whole pilot: $62.39 API-equivalent, see [cost](../../setup/cost.md).
+- 2026-12-07: final 2 of the YouTube full episode, asked by TEB with their S2E19 as the reference (`youtu.be/5W9sb2mz0VI`). Their "Hosted by" card opens it (6.24 s, 2 s fade-in, a SOURWAH sting at the intro's loudness), their cover template is the thumbnail (Kiarash's photo, name and role), the name tags are in their style (`LowerThirdTEB`, measured on S2E19), and the TV flicker is fixed (`_tools/deflicker.py`, now a standard step: 8.5 → 0.1 levels on 6 wide shots). Subtitles, chapters and the YouTube texts moved by the card. Render passed: 148,803 frames, −14.0 LUFS / −1.0 dBTP, lip sync ≤ 2.3 ms. The first version is untouched. Packaged into `D:\TEB_S2E17_The-Real-Price-of-AI\01_finals\full-episode-final-2\` (46/46 copies, 48/48 viewer links) with a "Final 2 · YouTube" page in both viewers. Media had moved to D: (2026-11-24); `_tools/media_links.py` links it back. Next: Kiarash reviews on D:, then only the changes go to the team's pCloud folder `P:\TEB\TEB_S2E17_The-Real-Price-of-AI`.
+- 2026-12-07: Kiarash approved final 2 ("solid"). Pushed to the team's pCloud folder `P:\TEB\TEB_S2E17_The-Real-Price-of-AI` with the new `_tools/pcloud_push.py`: the `01_finals/full-episode-final-2/` folder (6 files; the 14.5 GB video took 5 min 20 s), then `01_finals/texts/report.md`, then `00_OPEN_ME.html` last. Nothing else was touched, and the first version stays as delivered. Verified: every copy matches D: in size, date and content, P: holds 47/47 files of the package, and robocopy finds no difference. pCloud's cache is `D:\pcloud-cache`, so C: was not touched (34 GB free throughout). pCloud then uploaded at about 2.5 MB/s, with the report and viewer queued behind the video: about 1 h 40 min, the queue expected empty around 18:00. `python3 _tools/pcloud_push.py --wait-only` shows when it is empty; the team can download from then on.

@@ -64,7 +64,15 @@ def kind(name):
     return "text"
 
 
+def version(name):
+    """'final-2' for the files of a later version (ep086_youtube_final-2.mp4, youtube-final-2.md, ...), else None."""
+    m = re.search(r"(?:_|^youtube-)(final-\d+)", name)
+    return m.group(1) if m else None
+
+
 def group(name):
+    if version(name):
+        return "final"
     if re.search(r"^ep\d+_(youtube\.mp4|spotify\.(mp3|wav))$", name):
         return "episode"
     if name.endswith("_cover.jpg") or "thumbnail" in name:
@@ -87,8 +95,9 @@ def specs(report):
 
 
 def rel(path):
-    """Workspace mode: links relative to the workspace root."""
-    return os.path.relpath(path, ROOT).replace(os.sep, "/")
+    """Workspace mode: links relative to the workspace root. Media linked in from D: (_tools/media_links.py)
+    resolve to their real place, so Windows opens them through wsl.localhost/<distro>/mnt/d/..."""
+    return os.path.relpath(os.path.realpath(path), ROOT).replace(os.sep, "/")
 
 
 def raw_files(E, loc):
@@ -156,6 +165,35 @@ def episode(E, loc=rel):
     if lags:
         checks.append({"ok": max(abs(v) for v in lags) <= 5, "what": "Promo clips",
                        "res": f"lip sync within ±{max(abs(v) for v in lags):.1f} ms ({len(lags)} clips; a frame is 20 ms)"})
+    versions = []                                           # later versions of the full episode (final 2, ...)
+    for tag in sorted({version(f["name"]) for f in files if version(f["name"])}, key=lambda t: int(t.split("-")[1])):
+        mine = [f for f in files if version(f["name"]) == tag]
+        tl = json.loads(read(os.path.join(E, f"05_video/timeline.{tag}.json"), "{}"))
+        off = tl.get("preroll", {}).get("seconds", 0.0)
+        def later(t, off=off):                              # page timeline stamps on the new timeline
+            if t in ("00:00", "0:00"):
+                return t
+            m, sec = map(int, t.split(":")[-2:])
+            v = round(m * 60 + sec + off)
+            return f"{v // 60:02d}:{v % 60:02d}"
+        q = json.loads(read(os.path.join(E, "05_video", f"{ep}_youtube_{tag}.qc.json"), "{}"))
+        vchecks = []
+        if q:
+            vchecks.append({"ok": q.get("verdict") == "pass", "what": f"Full episode, {tag.replace('-', ' ')}",
+                            "res": f"{q['frames']:,} frames · {q['loudness']['I']} LUFS, {q['loudness']['TP']} dBTP · "
+                                   f"lip sync ≤ {max(abs(v) for v in q['sync_lags_ms'])} ms at {len(q['sync_lags_ms'])} points"})
+        ch = json.loads(read(os.path.join(E, f"07_package/changes-{tag}.json"), "{}"))
+        if ch.get("flicker"):
+            fl = ch["flicker"]
+            vchecks.append({"ok": fl["after"] <= 1.0, "what": "Screen flicker",
+                            "res": f"{fl['before']} → {fl['after']} levels (median, 10 + 20 Hz) on the screen behind: {fl['note']}"})
+        versions.append({"tag": tag, "label": tag.replace("-", " ").capitalize(), "files": mine,
+                         "chapters": [dict(c, t=tl["chapters"][i]["stamp"] if len(tl.get("chapters", [])) == len(page.get("timeline", []))
+                                           else later(c["t"])) for i, c in enumerate(page.get("timeline", []))],   # the stamps YouTube gets
+                         "copyHtml": md(read(os.path.join(E, f"07_package/youtube-{tag}.md"))),
+                         "vtt": read(os.path.join(E, "07_package", f"{ep}_captions_en_{tag}.vtt")),
+                         "changes": ch.get("changes", []), "summary": ch.get("summary", ""), "checks": vchecks})
+    checks = checks + [c for v in versions for c in v["checks"]]
     copy = read(os.path.join(E, "07_package/copy.md"))
     vtt = read(os.path.join(E, "07_package", f"{ep}_captions_en.vtt"))
     srt = read(os.path.join(E, "07_package", f"{ep}_captions_en.srt"))
@@ -173,7 +211,7 @@ def episode(E, loc=rel):
         "files": files, "vtt": vtt, "srt": "\n\n".join(srt.strip().split("\n\n")[:40]),
         "copyHtml": md(copy), "pageHtml": md(read(os.path.join(E, "07_package/episode-page.md"))),
         "reportHtml": md(report), "flagsHtml": md(flags.group(0)) if flags else "", "ab": ab,
-        "placeholders": len(re.findall(r"<link[^>]*>", copy)), "checks": checks,
+        "placeholders": len(re.findall(r"<link[^>]*>", copy)), "checks": checks, "versions": versions,
     }
 
 

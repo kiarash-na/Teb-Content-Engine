@@ -5,6 +5,7 @@
 
 Layout:  00_OPEN_ME.html                    the viewer (team version: no internal review notes)
          01_finals/<full-episode|trailers|reels|thumbnail|subtitles|texts>/
+         01_finals/full-episode-final-N/      a later version: video, thumbnail, subtitles, YouTube texts
          02_raw/<camera|audio>/             verbatim copies of raw/
          03_before-after/<picture|audio>/   compare stills and the A/B audio
 Run deliver.py and compare_stills.py first. Copies are resumable (a file with the same size and
@@ -29,6 +30,9 @@ CHUNK = 32 << 20
 
 
 def finals_dir(name):
+    v = re.search(r"(?:_|^youtube-)(final-\d+)", name)
+    if v:                                   # a later version: video, thumbnail, subtitles and texts in one folder
+        return f"full-episode-{v.group(1)}"
     if re.search(r"^ep\d+_(youtube\.mp4|spotify\.(mp3|wav))$", name):
         return "full-episode"
     if "_trailer_" in name:

@@ -4,6 +4,8 @@ import { Trailer, TrailerProps } from "./trailer/Trailer";
 import { Reel, ReelProps } from "./reel/Reel";
 import { ChapterTag, EndScreen, InfoCard, LowerThird, TitleCard } from "./longform/Longform";
 import { Thumbnail } from "./longform/Thumbnail";
+import { LowerThirdTEB } from "./longform/LowerThirdTEB";
+import { CoverFill } from "./longform/CoverFill";
 
 // Every composition takes its content from a props JSON built by a _tools/*_props.py script.
 const SIZE = { "9x16": [1080, 1920], "4x5": [1080, 1350], "16x9": [1920, 1080] } as const;
@@ -50,7 +52,7 @@ export const Root: React.FC = () => (
     />
     {/* long-form graphics, 1920x1080; length comes from props.durationInFrames (render_many.mjs sets it) */}
     {([["TitleCard", TitleCard], ["EndScreen", EndScreen], ["LowerThird", LowerThird], ["ChapterTag", ChapterTag],
-       ["InfoCard", InfoCard], ["Thumbnail", Thumbnail]] as const).map(([id, comp]) => (
+       ["InfoCard", InfoCard], ["Thumbnail", Thumbnail], ["LowerThirdTEB", LowerThirdTEB], ["CoverFill", CoverFill]] as const).map(([id, comp]) => (
       <Composition key={id} id={id} component={comp as unknown as Any} width={1920} height={1080} fps={50}
         durationInFrames={250} defaultProps={{} as Record<string, unknown>}
         calculateMetadata={({ props }) => ({ durationInFrames: Number(props.durationInFrames ?? 250) })} />

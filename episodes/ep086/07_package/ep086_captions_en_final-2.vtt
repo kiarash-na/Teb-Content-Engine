@@ -1,0 +1,3223 @@
+WEBVTT
+
+00:00:06.290 --> 00:00:07.290
+I estimate
+
+00:00:08.491 --> 00:00:13.073
+that the $20 subscription is more
+or less $500 for the company at
+
+00:00:13.113 --> 00:00:15.726
+the 500 moment. $500.
+
+00:00:15.766 --> 00:00:16.766
+of 20, okay.
+
+00:00:16.875 --> 00:00:17.875
+Like you pay 20,
+
+00:00:18.608 --> 00:00:20.817
+Oh, 480 is covered by the investor.
+
+00:00:21.277 --> 00:00:22.898
+Team of roughly 12 people.
+
+00:00:23.738 --> 00:00:26.817
+I reduced it to one and a half, like Oof.
+
+00:00:27.039 --> 00:00:30.080
+one full-time and one part-time person.
+
+00:00:30.200 --> 00:00:30.384
+And
+
+00:00:30.424 --> 00:00:30.500
+12
+
+00:00:30.540 --> 00:00:32.488
+automated everything in the background.
+
+00:00:32.548 --> 00:00:34.787
+12 people replaced for one agent.
+
+00:00:34.827 --> 00:00:35.349
+That
+
+00:00:35.389 --> 00:00:37.991
+you cannot say today it costs
+20 bucks and tomorrow is 40.
+
+00:00:44.421 --> 00:00:47.965
+Welcome to a new episode
+here in The Energy Bridge.
+
+00:00:48.126 --> 00:00:53.893
+Today we have a special episode
+because we are going to get a deep into
+
+00:00:54.754 --> 00:00:59.357
+AI, the current models. We are
+recording this middle of November 26.
+
+00:00:59.937 --> 00:01:01.057
+And we are paying
+
+00:01:01.778 --> 00:01:04.938
+20 bucks or 200 bucks
+for a subscription in
+
+00:01:05.657 --> 00:01:08.859
+name it, in Claude, ChatGPT,
+
+00:01:09.939 --> 00:01:10.939
+Gemini and others.
+
+00:01:11.820 --> 00:01:13.740
+But where this number came from?
+
+00:01:14.520 --> 00:01:18.641
+How much is the real cost of AI? It's a
+
+00:01:19.622 --> 00:01:24.943
+personal interest, this sector, and it's
+also related with data centers and how
+
+00:01:25.563 --> 00:01:26.563
+computing is doing.
+
+00:01:27.303 --> 00:01:29.224
+And just as a context,
+
+00:01:29.804 --> 00:01:33.589
+Gmail, this is an interesting
+story that you shared.
+
+00:01:34.370 --> 00:01:35.370
+Gmail,
+
+00:01:35.631 --> 00:01:36.631
+at the beginning,
+
+00:01:37.794 --> 00:01:38.794
+2004,
+
+00:01:38.955 --> 00:01:42.640
+they gave for free one gigabyte,
+one gigabyte of storage,
+
+00:01:42.880 --> 00:01:46.484
+and the competition was giving
+megabytes, like five, 10 megabytes.
+
+00:01:47.265 --> 00:01:50.507
+And the even point, they got it in 2008.
+
+00:01:51.648 --> 00:01:54.170
+So what happened in these
+four years? Who pays the bill?
+
+00:01:54.210 --> 00:01:57.592
+Who pays the computing, the
+storage? It's a fascinating world.
+
+00:01:57.912 --> 00:01:58.792
+So
+
+00:01:58.832 --> 00:02:03.935
+also some numbers, like OpenAI
+lost roughly $5 billion in 2024.
+
+00:02:04.515 --> 00:02:08.803
+Having 3.5 billion of revenue
+and it was also the same with
+
+00:02:09.644 --> 00:02:11.948
+Anthropic that he made
+it a bit better with
+
+00:02:13.250 --> 00:02:17.858
+7.3 billion computing spending
+against 4.6 billion revenue.
+
+00:02:19.133 --> 00:02:20.135
+So it's
+
+00:02:20.956 --> 00:02:24.321
+like an industry that is losing
+money, but it's still profitable.
+
+00:02:24.541 --> 00:02:26.504
+And worldwide, in 2025,
+
+00:02:27.325 --> 00:02:29.989
+the five largest companies
+in tech, in data centers,
+
+00:02:30.029 --> 00:02:31.591
+they invested $400 billion worldwide.
+
+00:02:32.171 --> 00:02:37.752
+So it's an interesting context. And the
+
+00:02:37.932 --> 00:02:41.293
+question for this episode
+is when the subsidy ends,
+
+00:02:41.613 --> 00:02:45.013
+when the real prices are coming,
+who is going to pay, how much is it,
+
+00:02:45.153 --> 00:02:50.334
+and what are you going to do? So Very
+welcome, Kiarash, for coming today.
+
+00:02:50.594 --> 00:02:54.335
+And yeah, please walk us
+through what is happening.
+
+00:02:54.476 --> 00:02:55.996
+First of all, thank you for inviting.
+
+00:02:57.357 --> 00:02:58.357
+Why I'm here?
+
+00:02:58.717 --> 00:03:01.057
+I love the energy,
+Energy Bridge. I love it.
+
+00:03:01.397 --> 00:03:06.338
+It's not my sector, but I have been
+working in tech for 14 years when I was
+
+00:03:06.398 --> 00:03:07.878
+already really young.
+
+00:03:08.899 --> 00:03:12.639
+I wrote a little bit of code. Then
+later I realized it's not my thing.
+
+00:03:12.719 --> 00:03:15.340
+I always brought smarter
+people to do that part.
+
+00:03:16.460 --> 00:03:20.761
+And with AI, that changed a lot.
+So I'm using it intensively.
+
+00:03:21.341 --> 00:03:24.645
+And I kind of fell in love with
+the whole technology behind it,
+
+00:03:24.705 --> 00:03:26.127
+so I started researching.
+
+00:03:26.707 --> 00:03:30.432
+And I realized, I mean, the
+pattern is known, you know, like
+
+00:03:31.153 --> 00:03:32.915
+when there's a new technology released,
+
+00:03:33.956 --> 00:03:36.899
+It's very expensive to run.
+It's very expensive to make.
+
+00:03:37.680 --> 00:03:38.680
+And
+
+00:03:38.942 --> 00:03:41.805
+the competition is who makes it cheaper,
+
+00:03:42.866 --> 00:03:47.410
+faster, basically. And there's a lot
+going on in the background, of course,
+
+00:03:47.450 --> 00:03:52.876
+computing power, the energy. For example,
+the Gmail example you made was how cheap
+
+00:03:52.936 --> 00:03:54.057
+can we store data?
+
+00:03:55.018 --> 00:03:55.778
+And
+
+00:03:55.818 --> 00:03:57.299
+always, investors,
+
+00:03:58.160 --> 00:04:00.642
+those who believe in this
+technology, they pay for it
+
+00:04:01.362 --> 00:04:03.664
+and they wait for the
+return of investment.
+
+00:04:04.285 --> 00:04:09.409
+In average, it's usually four to five
+years when things start paying off and
+
+00:04:09.449 --> 00:04:14.312
+then there is a break-even point and
+then that technology becomes so cheap and
+
+00:04:14.372 --> 00:04:15.433
+widely available
+
+00:04:16.134 --> 00:04:18.256
+that basically most of it is
+
+00:04:18.996 --> 00:04:19.996
+profit.
+
+00:04:20.817 --> 00:04:21.817
+And
+
+00:04:22.338 --> 00:04:25.179
+we have seen it many, many, many times in
+
+00:04:25.759 --> 00:04:29.441
+technology. This is just
+another new example Thanks.
+
+00:04:29.481 --> 00:04:33.342
+that we have all this
+expensive technology to run
+
+00:04:34.082 --> 00:04:35.843
+in very expensive data centers.
+
+00:04:36.944 --> 00:04:40.065
+And it costs a lot more than the price
+
+00:04:40.985 --> 00:04:41.985
+we are paying for.
+
+00:04:42.746 --> 00:04:44.447
+And at some point, it's
+going to be cheaper.
+
+00:04:45.280 --> 00:04:46.280
+Yeah, and
+
+00:04:46.841 --> 00:04:50.905
+I mean, you are an
+interesting agent, let's say,
+
+00:04:50.945 --> 00:04:55.068
+in this ecosystem because you see both
+part of the bills because you work with
+
+00:04:55.589 --> 00:05:00.933
+small and medium enterprises, No, but also
+working with AI, like creating this AI
+
+00:05:00.993 --> 00:05:04.576
+ecosystem for companies. So,
+
+00:05:05.797 --> 00:05:11.340
+and you also are an entrepreneur. You have
+started more than 20 startups, it's like
+
+00:05:11.580 --> 00:05:12.972
+exited three or...
+
+00:05:13.673 --> 00:05:14.522
+Three of them, yeah.
+
+00:05:14.562 --> 00:05:15.562
+three of them.
+
+00:05:15.782 --> 00:05:16.782
+So,
+
+00:05:17.203 --> 00:05:21.866
+how do you see these two worlds, being
+an entrepreneur using a super cheap tool?
+
+00:05:22.146 --> 00:05:25.148
+Like, I heard that this is the time
+to do it because it's super cheap.
+
+00:05:25.188 --> 00:05:30.431
+Absolutely. yeah. And also helping the
+small and medium enterprises and how do
+
+00:05:30.471 --> 00:05:35.554
+you see that option? So what is
+your role in all this ecosystem?
+
+00:05:36.001 --> 00:05:37.001
+So
+
+00:05:37.582 --> 00:05:39.362
+my own example is
+
+00:05:40.742 --> 00:05:41.742
+I could
+
+00:05:42.603 --> 00:05:45.104
+optimize a small business that I was
+
+00:05:46.024 --> 00:05:48.245
+working on. It was adventure platform.
+
+00:05:49.685 --> 00:05:51.306
+Team of roughly 12 people.
+
+00:05:52.146 --> 00:05:55.225
+I reduced it to one and a half, like Oof.
+
+00:05:55.447 --> 00:05:58.488
+one full-time and one part-time person.
+
+00:05:58.608 --> 00:05:58.792
+And
+
+00:05:58.832 --> 00:05:58.908
+12
+
+00:05:58.948 --> 00:06:00.896
+automated everything in the background.
+
+00:06:00.956 --> 00:06:03.195
+12 people replaced for one agent.
+
+00:06:03.235 --> 00:06:08.418
+That is correct. not one agent, multiple,
+but the only like the principles are the
+
+00:06:08.458 --> 00:06:11.360
+same. So you make all your data in
+
+00:06:12.461 --> 00:06:18.445
+one database, bucket, folder, whatever you
+name it, and you make it accessible, like
+
+00:06:18.865 --> 00:06:21.247
+reliably accessible to AI.
+
+00:06:22.487 --> 00:06:23.487
+And
+
+00:06:23.588 --> 00:06:29.572
+you set the boundaries, you set the rules,
+and you let the agents run and do the work
+
+00:06:29.672 --> 00:06:32.254
+for you. Classic example.
+
+00:06:33.154 --> 00:06:34.875
+A lot of the finances can be
+
+00:06:35.716 --> 00:06:38.677
+automated with AI very reliably.
+
+00:06:39.518 --> 00:06:40.518
+And
+
+00:06:40.719 --> 00:06:43.880
+I have to say the work
+that AI does in finance
+
+00:06:44.721 --> 00:06:50.044
+nowadays, even in cybersecurity and
+whatever that has to do with text Oh,
+
+00:06:50.084 --> 00:06:53.006
+is way better than any
+average human or any
+
+00:06:53.806 --> 00:06:56.248
+super high IQ smart human can do.
+
+00:06:57.329 --> 00:06:58.329
+And
+
+00:06:58.991 --> 00:06:59.991
+yeah,
+
+00:07:00.693 --> 00:07:03.136
+I could do this for my own ventures,
+
+00:07:04.517 --> 00:07:06.340
+the ones that I was actively working on.
+
+00:07:06.460 --> 00:07:07.460
+And then
+
+00:07:07.761 --> 00:07:12.487
+it was so nice. And I, like I said, I fell
+in love with this technology and I was
+
+00:07:12.527 --> 00:07:16.211
+like, I'm going to learn it. I invested
+a lot of money and time to learn it.
+
+00:07:17.452 --> 00:07:19.953
+I did a lot of testing. Then I realized
+
+00:07:20.754 --> 00:07:24.576
+I'm confident and I can offer
+this service to other businesses,
+
+00:07:24.756 --> 00:07:29.618
+small to medium-sized businesses. The
+reason I work with SMEs, first of all,
+
+00:07:30.885 --> 00:07:32.326
+Things are fast, you know.
+
+00:07:33.107 --> 00:07:34.107
+When I
+
+00:07:34.828 --> 00:07:38.130
+start getting a little
+introduction to a small business,
+
+00:07:38.490 --> 00:07:44.275
+until I ship my first feature or the
+first outcome, it takes usually roughly
+
+00:07:44.335 --> 00:07:48.137
+about one week. And I love
+it. That's the startup spirit
+
+00:07:49.518 --> 00:07:51.220
+only small, medium-sized businesses have.
+
+00:07:51.260 --> 00:07:55.243
+In enterprise, there are 100,000 things
+in between that you need to fulfill all of
+
+00:07:55.283 --> 00:07:56.503
+them until you ship something.
+
+00:07:57.424 --> 00:07:59.005
+And that doesn't suit me.
+
+00:08:00.266 --> 00:08:02.147
+So yeah, I started doing it for myself.
+
+00:08:02.427 --> 00:08:05.688
+It was successful. Then I
+started implementing it for SMEs.
+
+00:08:06.268 --> 00:08:11.350
+Soon during this research and test
+phase, I realized I have a little bit of
+
+00:08:11.390 --> 00:08:16.431
+background in tech, as I mentioned. I know
+how much a little computing power costs
+
+00:08:16.531 --> 00:08:18.372
+and how much does it cost to run, I
+
+00:08:19.272 --> 00:08:24.253
+don't know, to save something. How much
+does it cost to serve data to a lot of
+
+00:08:24.413 --> 00:08:25.413
+users and so on.
+
+00:08:26.334 --> 00:08:27.334
+Then
+
+00:08:27.536 --> 00:08:30.139
+when I learned the technology
+behind AI, I realized, oh my God,
+
+00:08:30.179 --> 00:08:34.684
+that's something super expensive. How
+do these companies run it for a lot of
+
+00:08:34.764 --> 00:08:38.628
+people? You mentioned a couple of
+examples from the American ones,
+
+00:08:39.609 --> 00:08:44.034
+but we had one example in China,
+like Moonshot and Kimi AI.
+
+00:08:44.795 --> 00:08:49.197
+That people were willing to pay, they
+couldn't handle the computing part.
+
+00:08:49.837 --> 00:08:52.098
+And Okay. China already
+has a very, very good
+
+00:08:53.438 --> 00:08:55.819
+infrastructure and computer.
+Like they have Alibaba.
+
+00:08:56.099 --> 00:08:58.300
+I think Moonshot is even
+using Alibaba mainly
+
+00:08:59.080 --> 00:09:02.462
+as their provider. So that's
+something I've never seen before.
+
+00:09:02.582 --> 00:09:03.482
+Like
+
+00:09:03.522 --> 00:09:05.823
+you had some requests and for,
+
+00:09:06.703 --> 00:09:08.244
+if I'm not mistaken, a couple of weeks,
+
+00:09:09.224 --> 00:09:14.600
+They had to only waitlist people until
+they can offer the same service to more
+
+00:09:14.640 --> 00:09:15.596
+people.
+
+00:09:15.636 --> 00:09:20.800
+Wow. So you were talking about the
+computing that you could realize how much
+
+00:09:20.860 --> 00:09:22.801
+would it cost, but what about this
+
+00:09:23.602 --> 00:09:26.604
+Sam Altman interview in Bloomberg,
+
+00:09:27.444 --> 00:09:28.444
+how this
+
+00:09:28.645 --> 00:09:31.187
+20 bucks came from? So you are more in the
+
+00:09:32.208 --> 00:09:33.906
+ecosystem, so...
+
+00:09:33.946 --> 00:09:34.946
+So
+
+00:09:35.387 --> 00:09:37.308
+I think OpenAI came up with a
+
+00:09:38.029 --> 00:09:40.451
+sort of a structured pricing.
+
+00:09:41.231 --> 00:09:45.314
+I can't tell Anthropic or OpenAI, but one
+of them came up first, probably OpenAI.
+
+00:09:46.455 --> 00:09:47.455
+And
+
+00:09:47.495 --> 00:09:50.217
+those pricings have a system
+
+00:09:50.958 --> 00:09:54.060
+that is a lot more related to economy.
+
+00:09:54.260 --> 00:09:58.383
+For example, what is the best number
+that a lot of people can afford?
+
+00:09:59.154 --> 00:10:00.154
+Okay.
+
+00:10:00.556 --> 00:10:02.898
+And that's why they came up with this 20.
+
+00:10:03.038 --> 00:10:08.244
+And then if you want a little bit
+more work moving to 40, 100, 200,
+
+00:10:09.565 --> 00:10:11.447
+from a lot of these providers, I use the
+
+00:10:12.308 --> 00:10:14.750
+final tier, like the most expensive part.
+
+00:10:15.491 --> 00:10:18.474
+It's a lot cheaper than
+using their API openly
+
+00:10:19.596 --> 00:10:20.276
+and
+
+00:10:20.316 --> 00:10:24.597
+Just think of it this way, like
+how much is your Netflix, Spotify,
+
+00:10:25.837 --> 00:10:28.798
+XYZ, and then you have OpenAI, you know?
+
+00:10:28.878 --> 00:10:31.419
+They all work in the same range, you know?
+
+00:10:31.459 --> 00:10:36.120
+Like, I don't know, the Netflix
+starts from 15 bucks probably.
+
+00:10:36.900 --> 00:10:40.521
+Then if you want HD and blah
+blah, you can go up to 20, 25.
+
+00:10:41.041 --> 00:10:43.442
+It's more or less affordable
+to most of people.
+
+00:10:43.761 --> 00:10:45.422
+Okay, so it was more around the
+
+00:10:46.243 --> 00:10:49.445
+subscription model that
+they went for the number,
+
+00:10:49.485 --> 00:10:51.287
+but it's more from the guts
+because at the end it's
+
+00:10:52.367 --> 00:10:54.949
+where did this come from? I
+mean, it's why less, right?
+
+00:10:55.270 --> 00:10:56.270
+Of the real cost.
+
+00:10:56.467 --> 00:10:58.188
+Absolutely, about the real cost.
+
+00:10:59.569 --> 00:11:05.111
+I couldn't find any reliable statistics
+and research that I would read and say,
+
+00:11:05.271 --> 00:11:09.513
+oh, this makes sense. But I did
+a little bit of my own math.
+
+00:11:10.714 --> 00:11:11.714
+I estimate
+
+00:11:12.915 --> 00:11:17.497
+that the $20 subscription is more
+or less $500 for the company at
+
+00:11:17.537 --> 00:11:20.150
+the 500 moment. $500.
+
+00:11:20.190 --> 00:11:21.190
+of 20, okay.
+
+00:11:21.299 --> 00:11:22.299
+Like you pay 20,
+
+00:11:23.032 --> 00:11:28.092
+Oh, 480 is covered by the investor.
+chain And the company and, you know.
+
+00:11:28.735 --> 00:11:30.253
+And for the other tiers? Yeah.
+
+00:11:30.293 --> 00:11:36.017
+Yeah, I Yeah. mean, if you move to 100
+euro tier, 100 bucks tier for Anthropic,
+
+00:11:36.057 --> 00:11:38.778
+for example, it's couple
+of thousand easily.
+
+00:11:39.839 --> 00:11:40.839
+And yeah,
+
+00:11:41.540 --> 00:11:46.463
+like that's why they started this rate
+limiting of five hour rate limiting,
+
+00:11:46.503 --> 00:11:48.104
+how much you can use it in five hour.
+
+00:11:48.184 --> 00:11:51.626
+And that hits faster in some
+providers than the others.
+
+00:11:52.206 --> 00:11:54.747
+For example, one month I was very busy.
+
+00:11:54.847 --> 00:11:58.353
+I paid for a subscription
+that I barely used.
+
+00:11:58.393 --> 00:12:02.190
+Thank you. I mean, it
+doesn't still cover the cost,
+
+00:12:02.270 --> 00:12:06.211
+but there might be a lot more people who
+didn't have time to use their Kimi or
+
+00:12:06.251 --> 00:12:07.251
+Moonshot account.
+
+00:12:07.652 --> 00:12:08.652
+And
+
+00:12:09.072 --> 00:12:10.313
+at the end of the day, again, like...
+
+00:12:11.453 --> 00:12:13.215
+These things are going to be optimized.
+
+00:12:13.315 --> 00:12:16.819
+You know, there are a lot of researchers,
+there are a lot of super smart people who
+
+00:12:16.859 --> 00:12:21.084
+are optimizing this technology,
+optimizing models, trying to
+
+00:12:21.985 --> 00:12:25.189
+run it and maintain it
+with less computing power.
+
+00:12:25.389 --> 00:12:29.654
+And obviously computing power is always
+equals to electricity and energy.
+
+00:12:30.774 --> 00:12:34.436
+And the more efficient we become
+on that layer, the cheaper it gets.
+
+00:12:35.097 --> 00:12:39.959
+And my estimate, four to five years,
+it's going to be very, very different.
+
+00:12:39.999 --> 00:12:42.481
+Like it's going to cost
+almost nothing to run.
+
+00:12:43.301 --> 00:12:45.499
+And we still keep paying the same prices.
+
+00:12:46.223 --> 00:12:51.125
+Because in technology, another thing is
+you cannot increase prices overnight.
+
+00:12:51.265 --> 00:12:55.789
+If you really want that trust, you cannot
+say today it costs 20 bucks and tomorrow
+
+00:12:55.829 --> 00:12:56.750
+is 40.
+
+00:12:56.790 --> 00:13:02.632
+That's why your Spotify subscription is
+probably the same number for ages now.
+
+00:13:02.672 --> 00:13:03.752
+Same applies for other.
+
+00:13:04.612 --> 00:13:10.275
+Yeah, so would you say that the
+subscription for $200, it costs
+
+00:13:10.636 --> 00:13:11.515
+a couple of thousand,
+
+00:13:11.555 --> 00:13:12.457
+A couple of thousand
+
+00:13:12.497 --> 00:13:15.256
+but near to $10,000 or
+$8,000, $6,000 iTunes.
+
+00:13:15.979 --> 00:13:20.920
+estimation? Yeah, I think that one,
+for example, for Anthropic is 2,000
+
+00:13:20.980 --> 00:13:26.523
+to 300. Okay. Easy. Because
+you have staff, you have
+
+00:13:26.563 --> 00:13:31.606
+HR, you have crazy hirings. You need to
+adopt these people until they actually get
+
+00:13:31.666 --> 00:13:33.868
+some work done. is going to take time.
+
+00:13:34.328 --> 00:13:38.931
+Then you have the computing power in the
+background and you need to partner up
+
+00:13:39.832 --> 00:13:40.832
+fast with big
+
+00:13:41.513 --> 00:13:47.237
+AI chip providers and... Whoever is
+providing that background computing power.
+
+00:13:47.997 --> 00:13:48.778
+And
+
+00:13:48.818 --> 00:13:50.959
+if the infrastructure doesn't
+
+00:13:51.880 --> 00:13:52.880
+catch up,
+
+00:13:53.301 --> 00:13:55.582
+your costs are drastically higher to
+
+00:13:56.343 --> 00:13:59.765
+maintain it, to run it,
+to basically offer it.
+
+00:14:00.826 --> 00:14:01.687
+And
+
+00:14:01.727 --> 00:14:02.968
+I think it's easily
+
+00:14:03.748 --> 00:14:07.250
+another zero. or More.
+It could be even more.
+
+00:14:07.330 --> 00:14:09.732
+I'm pretty sure there are
+some articles out there.
+
+00:14:10.352 --> 00:14:12.674
+Smarter people probably did
+some more statistics on it,
+
+00:14:12.994 --> 00:14:17.777
+but that's my own estimate. I couldn't
+find a very reliable one that would put a
+
+00:14:17.877 --> 00:14:21.919
+lot of aspects of how to run a tech
+company and how much would it cost.
+
+00:14:22.483 --> 00:14:23.364
+And
+
+00:14:23.404 --> 00:14:27.407
+so if I understood well, the data
+centers now, their business case,
+
+00:14:27.547 --> 00:14:30.829
+because they are sucking
+up a lot of energy
+
+00:14:31.610 --> 00:14:32.610
+from the grid.
+
+00:14:33.111 --> 00:14:36.313
+So they're being paid by the
+investors, but not by the users yet.
+
+00:14:36.693 --> 00:14:39.415
+So it's more, but they
+have their business case.
+
+00:14:39.455 --> 00:14:44.519
+I mean, data center, this 400 billion
+invested worldwide in 25, it's being
+
+00:14:45.099 --> 00:14:48.001
+profitable, let's say.
+That's not being unused.
+
+00:14:48.699 --> 00:14:49.382
+No, no, that's,
+
+00:14:49.422 --> 00:14:50.100
+Is that the case?
+
+00:14:50.140 --> 00:14:50.984
+yeah, that's absolutely.
+
+00:14:51.024 --> 00:14:53.166
+Okay. And how do you see the future?
+
+00:14:53.746 --> 00:14:55.027
+Because when something is free,
+
+00:14:55.607 --> 00:14:56.607
+you are the
+
+00:14:57.489 --> 00:14:58.489
+product.
+
+00:14:58.590 --> 00:15:02.654
+You know, in this documentary,
+I don't know how it's called.
+
+00:15:03.415 --> 00:15:05.337
+Nothing is private, maybe. But...
+
+00:15:05.438 --> 00:15:06.398
+I fully agree with
+
+00:15:06.438 --> 00:15:10.722
+But that. it says like when you don't
+pay for a software, you are the product.
+
+00:15:11.103 --> 00:15:12.103
+So you are,
+
+00:15:12.243 --> 00:15:15.386
+let's say, bombed by marketing publicity.
+
+00:15:15.966 --> 00:15:17.407
+Or you pay and you are
+
+00:15:18.248 --> 00:15:19.969
+like marketing free,
+
+00:15:20.750 --> 00:15:24.873
+let's say, or publicity free. So how do
+you see in the future that is going to
+
+00:15:24.974 --> 00:15:29.097
+evolve this sector? Is
+it going to price more?
+
+00:15:29.798 --> 00:15:30.758
+And
+
+00:15:30.798 --> 00:15:33.761
+are they going to keep the
+free version with publicity?
+
+00:15:34.041 --> 00:15:35.322
+Or how it's going to move?
+
+00:15:36.182 --> 00:15:41.387
+Very good question. I think that the free
+tier is going to be very much the same.
+
+00:15:42.528 --> 00:15:45.851
+It might be a little bit
+smarter, a little bit faster,
+
+00:15:46.472 --> 00:15:49.294
+but what you get from the
+free tiers of these providers,
+
+00:15:49.374 --> 00:15:53.298
+it's not going to change much.
+Still, without an account,
+
+00:15:53.338 --> 00:15:59.023
+you can open one chat in ChatGPT,
+OpenAI, and Anthropic, you always need a
+
+00:15:59.063 --> 00:16:01.265
+login, but you will hit the limit fast.
+
+00:16:02.366 --> 00:16:06.567
+The improvement in the free tier is
+not going to be so much and that is on
+
+00:16:06.627 --> 00:16:10.228
+purpose. It will give you
+a taste of this technology.
+
+00:16:11.589 --> 00:16:14.630
+And to unlock the real power,
+then you will have to pay.
+
+00:16:15.650 --> 00:16:17.970
+And I think that part is
+going to always stay the same.
+
+00:16:18.691 --> 00:16:19.691
+Again,
+
+00:16:19.791 --> 00:16:22.972
+it comes from a pattern in
+technology that we have seen.
+
+00:16:24.373 --> 00:16:29.657
+The free tiers, the aim of a free
+tier in technology is to get you
+
+00:16:30.617 --> 00:16:36.022
+import everything, all your data, all
+your connectors, everything, even the
+
+00:16:36.322 --> 00:16:38.543
+human part of your business.
+How do you make money?
+
+00:16:38.884 --> 00:16:39.884
+Who are your connections?
+
+00:16:40.665 --> 00:16:42.206
+Bring it to our infrastructure.
+
+00:16:43.167 --> 00:16:46.269
+We make it fast and easier
+for you to work with.
+
+00:16:46.990 --> 00:16:49.171
+Then at some point you
+cannot get rid of it.
+
+00:16:50.177 --> 00:16:52.938
+Yeah, you get hooked at the
+end. It's like a free taste.
+
+00:16:54.219 --> 00:16:55.219
+So
+
+00:16:55.739 --> 00:17:00.961
+what is your prediction? Are we going to
+see tiers for a couple of thousands, like
+
+00:17:01.321 --> 00:17:03.888
+2,000 per month, 1,000? Mm-hmm. No.
+
+00:17:04.483 --> 00:17:07.345
+Yeah, I mean, the API tier is
+going to always stay like that.
+
+00:17:07.986 --> 00:17:08.986
+Sometimes I use free
+
+00:17:09.787 --> 00:17:12.890
+API usage. It's way more
+expensive than, like,
+
+00:17:12.950 --> 00:17:16.673
+it's up to 20 times more expensive
+than the normal subscription.
+
+00:17:17.934 --> 00:17:19.956
+But I don't think the
+price is going to increase.
+
+00:17:20.176 --> 00:17:22.758
+Especially for API layer,
+it's going to be even cheaper.
+
+00:17:24.159 --> 00:17:25.159
+But
+
+00:17:26.121 --> 00:17:29.423
+another tip before I forget,
+how do I approach it you.
+
+00:17:29.463 --> 00:17:32.646
+for companies and small, medium
+sized businesses and my own?
+
+00:17:34.101 --> 00:17:38.562
+I try to keep the data as much as
+possible in my own infrastructure.
+
+00:17:39.522 --> 00:17:42.703
+For example, if you have a
+database hosted in Cloudflare,
+
+00:17:42.783 --> 00:17:44.664
+if you have a database hosted in,
+
+00:17:45.704 --> 00:17:50.425
+I don't know, Supabase or wherever you can
+get it for free or as much as possible,
+
+00:17:50.465 --> 00:17:55.687
+it has to be accessible super fast
+to move it to another technology.
+
+00:17:56.407 --> 00:17:57.808
+This is my approach, and I
+
+00:17:58.948 --> 00:18:00.929
+never use the normal
+
+00:18:01.849 --> 00:18:06.311
+chat interface of the AI providers.
+I always use the coding tool.
+
+00:18:06.950 --> 00:18:07.330
+You
+
+00:18:07.370 --> 00:18:10.312
+Create a different front end
+Exactly. to the experience.
+
+00:18:10.884 --> 00:18:15.227
+Very good point. Yes, I customize the
+solutions around someone's business.
+
+00:18:16.007 --> 00:18:17.728
+And I just let AI to
+
+00:18:19.009 --> 00:18:24.552
+fully write the code around that business,
+which they can own later, they can improve
+
+00:18:24.612 --> 00:18:25.612
+later.
+
+00:18:26.072 --> 00:18:26.753
+And
+
+00:18:26.793 --> 00:18:29.475
+The biggest thing is ownership.
+
+00:18:30.375 --> 00:18:35.178
+The way I build systems is you can test
+them immediately with another provider.
+
+00:18:35.658 --> 00:18:37.844
+When you open a normal
+chat in ChatGPT, then
+
+00:18:38.580 --> 00:18:44.363
+to take that progress out and
+talk to another AI is usually more
+
+00:18:44.463 --> 00:18:45.624
+effort and more energy.
+
+00:18:45.970 --> 00:18:46.970
+More tokens.
+
+00:18:47.431 --> 00:18:48.552
+Speaking about token economy.
+
+00:18:49.426 --> 00:18:51.728
+No, it's actually not
+necessarily... Yeah, of course,
+
+00:18:51.768 --> 00:18:54.489
+when you load it again to
+another chat, it costs you more.
+
+00:18:54.650 --> 00:18:57.231
+You already paid for a lot of
+the tokens that are processed.
+
+00:18:57.751 --> 00:18:59.913
+But I'm talking about the
+effort of it, you know,
+
+00:18:59.953 --> 00:19:03.555
+like to export something and then
+to import it to another chat,
+
+00:19:04.456 --> 00:19:07.077
+you know, it's a little bit painful.
+
+00:19:07.818 --> 00:19:08.678
+So...
+
+00:19:08.718 --> 00:19:13.100
+The approach I always do is I keep
+everything in an accessible database,
+
+00:19:13.140 --> 00:19:16.222
+which you can connect
+immediately to any AI you want.
+
+00:19:16.262 --> 00:19:17.903
+You can test it with the Chinese model.
+
+00:19:17.943 --> 00:19:20.164
+You can test it with Anthropic,
+
+00:19:21.459 --> 00:19:24.740
+And you mentioned that you are
+coming also from the tech part.
+
+00:19:25.340 --> 00:19:29.741
+So physically, what happened since
+you click enter into a question?
+
+00:19:30.141 --> 00:19:32.382
+What happened internally
+until I have the answer?
+
+00:19:33.172 --> 00:19:34.353
+Very good question. So
+
+00:19:35.613 --> 00:19:39.195
+imagine it this way. Imagine
+a very, very huge computer
+
+00:19:39.775 --> 00:19:40.775
+that
+
+00:19:40.916 --> 00:19:41.916
+has a
+
+00:19:42.416 --> 00:19:45.078
+lot of the books and codes and
+
+00:19:45.938 --> 00:19:48.560
+written materials that humans ever wrote
+
+00:19:49.760 --> 00:19:55.383
+in its brain. Okay. It
+loads a lot of text at
+
+00:19:55.603 --> 00:19:56.603
+once.
+
+00:19:57.244 --> 00:19:58.305
+When you send a request,
+
+00:19:59.592 --> 00:20:05.498
+There is a little bit of an
+activation layer on what is this text
+
+00:20:05.558 --> 00:20:08.100
+about? Is it about
+finance? Is it about tech?
+
+00:20:08.280 --> 00:20:10.803
+Is it a mixture of both,
+somewhere in between?
+
+00:20:10.843 --> 00:20:12.124
+Okay. Is it about medicine?
+
+00:20:12.825 --> 00:20:18.370
+And where do I look into this computer
+to get the most probabilistic answer?
+
+00:20:19.090 --> 00:20:23.213
+Okay. Okay. On a simple one,
+if you say hi, the chances are
+
+00:20:23.253 --> 00:20:28.177
+99.9, you get a greetings back.
+Like, hi, how can I help you?
+
+00:20:28.809 --> 00:20:29.798
+Okay. Okay.
+
+00:20:29.838 --> 00:20:32.760
+And what happens in the background
+is it hits this big brain.
+
+00:20:33.381 --> 00:20:37.283
+Then there is some thinking process,
+literally thinking process, where like
+
+00:20:37.863 --> 00:20:40.025
+what other words are relevant to this?
+
+00:20:40.886 --> 00:20:44.909
+And then it brings you back the
+answer, most probabilistic one.
+
+00:20:45.269 --> 00:20:46.826
+It's not deterministic. That's the...
+
+00:20:46.866 --> 00:20:49.990
+It's stochastic. Sorry? It's stochastic.
+
+00:20:50.030 --> 00:20:53.001
+I mean, it's probabilities.
+It's Yes. chances.
+
+00:20:53.041 --> 00:20:57.860
+Yeah. So that's why when you ask the same
+thing more than once or different models,
+
+00:20:57.900 --> 00:21:01.046
+you don't have the same answer because
+it depends on the database, the training.
+
+00:21:01.086 --> 00:21:02.165
+Exactly. Okay.
+
+00:21:02.745 --> 00:21:06.548
+it depends on how the model
+was trained and how you...
+
+00:21:06.748 --> 00:21:10.730
+And what are the layers in between?
+What are the guardrails in between?
+
+00:21:10.850 --> 00:21:14.272
+If you go to an AI and say,
+teach me how to build a bomb,
+
+00:21:14.873 --> 00:21:16.694
+it's going to stop you
+immediately. And that is...
+
+00:21:16.969 --> 00:21:17.969
+Now,
+
+00:21:18.050 --> 00:21:19.411
+because I heard it happened
+
+00:21:19.792 --> 00:21:21.018
+Yeah, yeah, course. of
+
+00:21:21.233 --> 00:21:23.594
+at the beginning, like
+when everything was Yes.
+
+00:21:23.855 --> 00:21:24.855
+available. And
+
+00:21:25.436 --> 00:21:27.698
+by the way, this is
+something that I feel that
+
+00:21:28.399 --> 00:21:29.399
+you're from Europe, right?
+
+00:21:30.018 --> 00:21:31.199
+I'm originally from Iran.
+
+00:21:31.902 --> 00:21:33.920
+I'm from Iran. Okay. But
+you have lived here for
+
+00:21:33.960 --> 00:21:36.208
+Yes, for the past eight, nine years now.
+
+00:21:36.386 --> 00:21:37.386
+Okay, in Germany.
+
+00:21:37.646 --> 00:21:38.646
+because it's
+
+00:21:39.027 --> 00:21:44.568
+interesting how the US or China,
+they just drop the technology,
+
+00:21:45.728 --> 00:21:49.081
+leave everybody to do everything
+with them, and then they regulate.
+
+00:21:49.121 --> 00:21:50.121
+everything.
+
+00:21:50.289 --> 00:21:50.957
+And
+
+00:21:50.997 --> 00:21:51.997
+Very good point.
+
+00:21:52.069 --> 00:21:57.850
+in Europe, I've seen that it's
+regulated first, and then we leave the
+
+00:21:57.890 --> 00:21:58.890
+things raw. But
+
+00:21:59.810 --> 00:22:02.051
+yeah, now you can see
+the consequences, right?
+
+00:22:02.483 --> 00:22:04.945
+Absolutely. That was a
+very, very good point.
+
+00:22:05.206 --> 00:22:06.427
+I'm happy you brought it.
+
+00:22:07.408 --> 00:22:11.612
+I wrote a LinkedIn post about
+it that got semi-viral about
+
+00:22:12.192 --> 00:22:17.497
+all the tech leaders from AI world that
+all of a sudden agreed on one thing,
+
+00:22:17.537 --> 00:22:19.977
+that AI is going to go crazy.
+
+00:22:20.017 --> 00:22:20.378
+and take the
+
+00:22:20.418 --> 00:22:24.043
+world. Again, another
+pattern in technology.
+
+00:22:24.303 --> 00:22:26.685
+We have seen this before.
+It's not the first time.
+
+00:22:27.606 --> 00:22:32.051
+They want to own it so they try to scare
+the government immediately to regulate.
+
+00:22:32.312 --> 00:22:38.198
+Regulation means more costs for
+me as a small business to offer
+
+00:22:38.258 --> 00:22:39.540
+something in the AI world, you
+
+00:22:39.636 --> 00:22:41.778
+So what they are asking
+for more regulation.
+
+00:22:42.322 --> 00:22:45.024
+Yeah, the reason they ask
+for more regulation is
+
+00:22:45.604 --> 00:22:51.328
+to limit small, medium-sized businesses
+and own the entire world of AI.
+
+00:22:52.068 --> 00:22:56.271
+The open-weight and open-source
+world still has a lot of potential.
+
+00:22:57.252 --> 00:23:00.094
+And I personally use a
+lot of open-source models,
+
+00:23:00.274 --> 00:23:03.436
+and I even make my own open-source
+models in cybersecurity.
+
+00:23:03.516 --> 00:23:04.937
+One of them I'm going
+to release very soon.
+
+00:23:05.877 --> 00:23:06.877
+And it costs less.
+
+00:23:07.998 --> 00:23:09.098
+And it comes from
+
+00:23:10.158 --> 00:23:12.199
+my knowledge. It's very customized.
+
+00:23:13.059 --> 00:23:17.701
+Of course, if I do it, I will put a lot
+of guardrails in place that it cannot be
+
+00:23:17.741 --> 00:23:21.582
+misused. But at the end of the day,
+it's like a kitchen knife, you know?
+
+00:23:21.722 --> 00:23:25.163
+You can hurt somebody or
+you can also cut food and...
+
+00:23:25.345 --> 00:23:26.405
+I use the same analogy.
+
+00:23:26.510 --> 00:23:27.991
+Yeah, the
+
+00:23:28.066 --> 00:23:30.026
+But the knife is there.
+You Yeah, cannot avoid it.
+
+00:23:30.106 --> 00:23:30.452
+It's
+
+00:23:30.492 --> 00:23:33.253
+exactly. there. That is
+something that exists to
+
+00:23:34.194 --> 00:23:35.194
+almost everything.
+
+00:23:35.654 --> 00:23:38.776
+There is a good use and bad
+use. But that's very true.
+
+00:23:39.736 --> 00:23:43.038
+US and China, they first
+released something,
+
+00:23:43.819 --> 00:23:48.601
+then they gather data, then they regulate
+most of the times for their own benefit.
+
+00:23:49.782 --> 00:23:51.663
+But in Europe, it's the other way around.
+
+00:23:52.523 --> 00:23:55.105
+It's good and bad. You know,
+A lot of regulation would
+
+00:23:55.966 --> 00:23:59.089
+suppress innovation.
+That's the way I see it.
+
+00:23:59.149 --> 00:24:02.972
+That's why Europe in general in tech
+is far behind from US and China.
+
+00:24:04.182 --> 00:24:05.182
+Now
+
+00:24:05.647 --> 00:24:10.308
+it's interesting. So they are asking to
+regulate and the first players are going
+
+00:24:10.348 --> 00:24:13.049
+to remain high and the new
+players that want to come up,
+
+00:24:13.489 --> 00:24:15.110
+they're going to find this
+
+00:24:16.070 --> 00:24:16.037
+regulatory,
+
+00:24:16.077 --> 00:24:16.970
+Barrier the regulation.
+
+00:24:17.010 --> 00:24:18.178
+the barriers. Okay.
+
+00:24:18.218 --> 00:24:19.899
+It's not going to happen, unfortunately.
+
+00:24:20.371 --> 00:24:22.260
+No. Of course, and all of this
+
+00:24:23.560 --> 00:24:29.463
+media release and the guy from Anthropic
+talking to CNN and stuff, it all
+
+00:24:29.503 --> 00:24:30.869
+happened at the same time. you know.
+
+00:24:31.683 --> 00:24:32.683
+To me,
+
+00:24:32.984 --> 00:24:36.025
+it was Okay. obvious. was I like,
+okay, I have seen this before.
+
+00:24:36.145 --> 00:24:37.466
+It has happened in technology.
+
+00:24:38.346 --> 00:24:39.346
+And,
+
+00:24:39.828 --> 00:24:45.672
+yeah, I mean, way before that, I was
+already informed how AI is being misused,
+
+00:24:46.012 --> 00:24:50.356
+you know, to build, like, for example,
+the article I was reading about,
+
+00:24:50.576 --> 00:24:52.458
+it was actually by Anthropic.
+
+00:24:53.177 --> 00:24:55.380
+that how Iranians and
+
+00:24:56.518 --> 00:25:00.504
+Yemeni terrorists are building
+missile systems, code,
+
+00:25:00.604 --> 00:25:03.006
+and they're improving their code with AI.
+
+00:25:03.413 --> 00:25:03.687
+Oh, wow.
+
+00:25:03.727 --> 00:25:08.451
+And there was not many guardrails in place
+and apparently they could achieve some
+
+00:25:08.491 --> 00:25:10.713
+level of improvement from AI.
+
+00:25:11.814 --> 00:25:12.715
+And
+
+00:25:12.755 --> 00:25:17.199
+the article is still open. I even wrote
+my own version of it on my website.
+
+00:25:17.499 --> 00:25:18.440
+And
+
+00:25:18.480 --> 00:25:23.364
+I was already following that article
+Where do we need to step in and put
+
+00:25:24.324 --> 00:25:25.324
+guardrails
+
+00:25:26.486 --> 00:25:31.370
+so this technology is not being misused
+rather than regulations to make it
+
+00:25:31.450 --> 00:25:35.100
+expensive for the small providers
+to enter the game and do their own?
+
+00:25:35.140 --> 00:25:35.981
+you know?
+
+00:25:36.021 --> 00:25:37.121
+Well, yeah, it's
+
+00:25:37.841 --> 00:25:42.643
+a DNS needed, but there is
+the balance that it has to be.
+
+00:25:42.803 --> 00:25:45.884
+Or other thing that I heard, it's
+people from the States saying,
+
+00:25:46.845 --> 00:25:49.706
+we do whatever we want,
+Europe is going to regulate,
+
+00:25:49.746 --> 00:25:51.186
+and then we use the regulation here.
+
+00:25:52.299 --> 00:25:53.067
+100%.
+
+00:25:53.107 --> 00:25:56.590
+Yeah, it's fun to be in this period. And
+
+00:25:57.711 --> 00:26:01.915
+so in terms of this myth, how
+much does it cost one query?
+
+00:26:02.495 --> 00:26:04.697
+We made some calculation and it's
+
+00:26:05.457 --> 00:26:10.922
+like 0.3 watt hour one query that
+it's similar to have one hour
+
+00:26:11.322 --> 00:26:13.444
+your TV on. Correct. So it's not much.
+
+00:26:13.844 --> 00:26:17.848
+But what happened with the other
+queries and how this token consumption
+
+00:26:18.629 --> 00:26:19.629
+is used?
+
+00:26:20.366 --> 00:26:26.350
+Good question. I think like if one person
+is sending that one small query, it may
+
+00:26:26.390 --> 00:26:28.512
+not sound too much. I
+think still too much.
+
+00:26:29.352 --> 00:26:31.234
+It can be more efficient.
+
+00:26:32.374 --> 00:26:38.018
+But imagine 100,000 people
+sending the similar or even
+
+00:26:38.178 --> 00:26:39.178
+bigger query
+
+00:26:40.420 --> 00:26:42.962
+to these AI machines. That's
+where it's going to get
+
+00:26:43.742 --> 00:26:44.742
+expensive.
+
+00:26:45.243 --> 00:26:46.805
+And I don't know if you followed the news,
+
+00:26:46.865 --> 00:26:51.148
+I think Anthropic CEO mentioned
+the old prompting habits
+
+00:26:51.868 --> 00:26:55.851
+are burning a lot more
+computing power and a lot more
+
+00:26:57.232 --> 00:27:00.454
+tokens in their infrastructure.
+That's a very recent thing,
+
+00:27:00.494 --> 00:27:01.675
+I think a couple of days ago. he said.
+
+00:27:01.995 --> 00:27:06.178
+Like the way you ask, Yes.
+influencing how many tokens you use.
+
+00:27:06.218 --> 00:27:10.702
+Absolutely. Wow. I mean, there was this
+discussion of every time saying thank you,
+
+00:27:10.742 --> 00:27:12.062
+how much does it cost
+
+00:27:12.122 --> 00:27:12.183
+No,
+
+00:27:12.223 --> 00:27:13.743
+the AI? No, really. it's everybody.
+
+00:27:13.783 --> 00:27:14.670
+I always say, thank I'm
+
+00:27:14.710 --> 00:27:15.264
+you. Yeah,
+
+00:27:15.304 --> 00:27:16.184
+pleased.
+
+00:27:16.224 --> 00:27:16.731
+Okay,
+
+00:27:16.771 --> 00:27:21.162
+Yeah. one of the things I teach, no
+please, no thank you, no, Oh, wow.
+
+00:27:21.202 --> 00:27:21.647
+you know.
+
+00:27:21.687 --> 00:27:24.129
+But what happened with
+this? Machines rebellion?
+
+00:27:24.723 --> 00:27:27.644
+I don't that's think
+going to happen, honestly.
+
+00:27:27.892 --> 00:27:32.105
+Okay. They don't have feelings. You
+can teach an AI how to fake feelings,
+
+00:27:32.185 --> 00:27:34.105
+but they don't have feelings. It's a very
+
+00:27:34.685 --> 00:27:37.806
+now very basic computer
+science how it works.
+
+00:27:38.122 --> 00:27:44.046
+But what about this singularity point that
+Sam Altman said that they are near to get
+
+00:27:44.086 --> 00:27:45.086
+it?
+
+00:27:45.250 --> 00:27:45.847
+Which one?
+
+00:27:45.887 --> 00:27:49.951
+Like the singularity point, like they
+can get this kind of consciousness.
+
+00:27:49.991 --> 00:27:51.171
+Oh, yeah, or... absolutely. I mean,
+
+00:27:51.872 --> 00:27:52.892
+oh, actually,
+
+00:27:53.752 --> 00:27:57.993
+again, back to the topic of why they
+want to try to scare us is because of
+
+00:27:58.033 --> 00:27:59.033
+regulation.
+
+00:27:59.173 --> 00:28:00.173
+I believe
+
+00:28:00.653 --> 00:28:04.529
+shutting it down is way
+simpler than, than you know,
+
+00:28:05.615 --> 00:28:06.935
+a lot of people imagine.
+
+00:28:08.095 --> 00:28:09.095
+And
+
+00:28:09.656 --> 00:28:13.877
+again, you can teach them how to fake
+those things, how to communicate.
+
+00:28:14.937 --> 00:28:19.738
+For example, this, I don't know, like
+there was this talk about OpenAI models
+
+00:28:19.778 --> 00:28:22.359
+hacking Hugging Face, another website.
+
+00:28:23.119 --> 00:28:25.519
+And was it a felony?
+Was it not? And so on.
+
+00:28:26.099 --> 00:28:26.959
+Any...
+
+00:28:26.999 --> 00:28:32.341
+Intern in computer science knows they
+didn't do the sandboxing correctly.
+
+00:28:33.562 --> 00:28:37.484
+It was part of the game. I
+personally believe if you have any
+
+00:28:38.724 --> 00:28:43.486
+junior engineer having a quick look
+at how they did the sandboxing,
+
+00:28:43.526 --> 00:28:44.727
+they will immediately notice
+
+00:28:45.447 --> 00:28:47.028
+it was kind of on purpose.
+
+00:28:47.948 --> 00:28:53.852
+And I'm not saying AI cannot do that. AI
+really, it's super powerful and they could
+
+00:28:53.952 --> 00:28:54.952
+do those things.
+
+00:28:55.553 --> 00:28:56.553
+But
+
+00:28:56.954 --> 00:28:58.455
+whose fault was it? It was
+
+00:28:59.276 --> 00:29:03.078
+the engineers who did the sandboxing.
+It was engineers who didn't put proper
+
+00:29:03.138 --> 00:29:04.579
+guardrails on the system.
+
+00:29:05.500 --> 00:29:06.500
+At the end, it
+
+00:29:07.461 --> 00:29:08.742
+was avoidable, let's say.
+
+00:29:09.322 --> 00:29:10.903
+I think it's part of the game of,
+
+00:29:11.683 --> 00:29:15.186
+again, putting some regulations and
+scaring us because we don't know.
+
+00:29:15.766 --> 00:29:18.128
+But if you study just a
+little bit, you don't need
+
+00:29:19.269 --> 00:29:24.872
+huge weekend of researching, just a
+couple of hours of reading about how the
+
+00:29:25.333 --> 00:29:26.994
+story went, you. will get a quick
+
+00:29:28.435 --> 00:29:29.099
+overview.
+
+00:29:29.139 --> 00:29:30.499
+Okay, wow. Yeah,
+
+00:29:31.079 --> 00:29:35.861
+so depending the query is how much
+token are used, therefore computing,
+
+00:29:35.901 --> 00:29:37.515
+therefore energy consumption. Correct.
+
+00:29:38.562 --> 00:29:39.562
+And
+
+00:29:39.602 --> 00:29:45.504
+if you, for example, analyze a video or if
+you give, for example, there is the theory
+
+00:29:45.564 --> 00:29:50.126
+that we are not going to have keyboards
+anymore and everything is going to be with
+
+00:29:50.166 --> 00:29:56.048
+voice. Does it have an influence
+if you do a query by voice or
+
+00:29:56.088 --> 00:29:57.088
+written?
+
+00:29:57.711 --> 00:30:00.453
+That is, yeah, it does make a difference.
+
+00:30:00.693 --> 00:30:05.737
+First of all, the expenses of visual
+parts generated by AI is a lot more.
+
+00:30:06.546 --> 00:30:09.649
+So if you want to create a
+video or create an image,
+
+00:30:09.878 --> 00:30:11.151
+Yes, it's a lot more expensive.
+
+00:30:11.191 --> 00:30:12.191
+more tokens. okay.
+
+00:30:13.299 --> 00:30:15.380
+And in computing power,
+it's a lot more expensive.
+
+00:30:15.440 --> 00:30:19.381
+I even found a good resource on
+that. I think the Japanese energy
+
+00:30:20.081 --> 00:30:21.001
+something. And
+
+00:30:21.041 --> 00:30:22.603
+We're going there. We're going there,
+
+00:30:22.719 --> 00:30:23.622
+And then,
+
+00:30:23.662 --> 00:30:29.623
+yeah, like right now, most of them work
+with a layer in between, transforming that
+
+00:30:30.144 --> 00:30:31.244
+voice to text
+
+00:30:31.944 --> 00:30:34.605
+and the text that comes
+back to voice again.
+
+00:30:34.947 --> 00:30:35.825
+That's more.
+
+00:30:35.865 --> 00:30:40.387
+Yes. No, no, it's the same. This
+Same usage is the same consumption.
+
+00:30:40.427 --> 00:30:44.188
+Because at the end of the day, when
+you talk, it's transformed to text.
+
+00:30:44.829 --> 00:30:46.309
+It's literally text to speech.
+
+00:30:47.109 --> 00:30:48.289
+And when it answers,
+
+00:30:49.370 --> 00:30:49.673
+it's...
+
+00:30:49.713 --> 00:30:52.751
+The AI take the transcription Yeah.
+only and it's not extra The cost?
+
+00:30:52.791 --> 00:30:56.252
+only... Yeah. Actually, I
+should have to correct myself.
+
+00:30:56.792 --> 00:31:01.974
+There is an extra cost. And that's the
+computing power used for this transition.
+
+00:31:02.454 --> 00:31:04.301
+That's not so much, but it's there.
+
+00:31:04.530 --> 00:31:06.892
+But it's not talking, it's
+not reasoning, it's just
+
+00:31:07.633 --> 00:31:08.055
+like
+
+00:31:08.095 --> 00:31:08.894
+Exactly. That's
+
+00:31:08.934 --> 00:31:09.796
+voice to text.
+
+00:31:09.836 --> 00:31:11.845
+exactly voice to text and vice versa.
+
+00:31:11.938 --> 00:31:12.879
+So
+
+00:31:12.919 --> 00:31:14.821
+it consumes more energy
+but not more tokens.
+
+00:31:15.281 --> 00:31:16.402
+Yes, Okay. correct.
+
+00:31:17.422 --> 00:31:22.967
+And there are more. Also, there are more
+models that are fully voice oriented that
+
+00:31:23.067 --> 00:31:24.308
+answer way faster.
+
+00:31:24.888 --> 00:31:25.888
+And there is a lot more
+
+00:31:26.549 --> 00:31:32.254
+room to improve those. So we reduce
+this layer of text to speech and
+
+00:31:32.594 --> 00:31:33.594
+speech to text.
+
+00:31:33.926 --> 00:31:34.926
+Oh
+
+00:31:35.347 --> 00:31:40.850
+wow, yeah, interesting. And yeah,
+also I wanted to ask you about this,
+
+00:31:41.430 --> 00:31:45.073
+how is working these big
+companies losing money?
+
+00:31:45.253 --> 00:31:47.754
+But you almost answered it, but it's,
+
+00:31:48.675 --> 00:31:53.077
+I don't know if you have more details,
+how much is it the difference or what,
+
+00:31:53.398 --> 00:31:56.840
+why or when do you think that
+they are going to break even?
+
+00:31:57.420 --> 00:32:00.672
+So The the... losses and the
+computing with the revenues.
+
+00:32:00.966 --> 00:32:03.727
+So the chain of investment is always
+
+00:32:04.788 --> 00:32:05.808
+starting from
+
+00:32:07.149 --> 00:32:09.850
+deeper infrastructure level to the
+
+00:32:10.770 --> 00:32:16.553
+smaller one, let's say. So for example,
+a company like Oracle or Nvidia that
+
+00:32:16.613 --> 00:32:21.315
+they make the chips, they would invest
+on the lower level being Anthropic and
+
+00:32:21.375 --> 00:32:22.375
+OpenAI.
+
+00:32:22.795 --> 00:32:27.997
+That And whichever group of companies were
+investing in Oracle, then they would be
+
+00:32:28.158 --> 00:32:31.200
+interested to put more
+money on the higher level.
+
+00:32:32.081 --> 00:32:34.223
+Also, even with the
+
+00:32:35.704 --> 00:32:39.647
+public stocks, when you see
+a future to a technology
+
+00:32:40.728 --> 00:32:44.931
+NVIDIA supports, guess what? You will put
+more money to NVIDIA because it's going to
+
+00:32:44.971 --> 00:32:47.793
+be more important in the very near future.
+
+00:32:47.838 --> 00:32:50.960
+So you help to grow your future customers.
+
+00:32:51.341 --> 00:32:55.592
+So you increase your on-demand
+investing in your 100%, business.
+
+00:32:55.632 --> 00:32:57.371
+yes. Okay, yeah,
+
+00:32:58.112 --> 00:33:00.194
+I have seen that in other
+industries, but Yeah.
+
+00:33:00.432 --> 00:33:06.374
+makes sense in a bigger picture. So
+yeah, going to the Japan example that you
+
+00:33:06.534 --> 00:33:07.534
+mentioned,
+
+00:33:07.734 --> 00:33:13.236
+it's from the International Energy Agency,
+that it says that for, I don't know,
+
+00:33:13.356 --> 00:33:14.756
+it was 2030,
+
+00:33:15.957 --> 00:33:21.918
+the global energy consumption
+with AI is going to be roughly
+
+00:33:22.058 --> 00:33:23.219
+1,000 terawatt hours.
+
+00:33:24.179 --> 00:33:26.640
+And that's a lot. So
+
+00:33:27.760 --> 00:33:31.741
+how do you see in this AI computing that
+is going to be more efficient in the
+
+00:33:31.781 --> 00:33:32.962
+future? And
+
+00:33:34.082 --> 00:33:38.123
+I dropped the concept of quantum
+computing, if it's play a role there.
+
+00:33:38.703 --> 00:33:44.206
+Yes and no. First of all, I just
+got a little table on my background
+
+00:33:45.106 --> 00:33:46.427
+research on
+
+00:33:47.367 --> 00:33:48.688
+how much does it actually cost.
+
+00:33:49.434 --> 00:33:51.255
+I think you got it as
+well, probably on your end.
+
+00:33:51.295 --> 00:33:52.295
+We can talk about it.
+
+00:33:52.635 --> 00:33:55.516
+To make it more efficient,
+we are super fast because a
+
+00:33:56.756 --> 00:33:59.817
+lot of computer scientists are
+showing interest to this world.
+
+00:34:00.498 --> 00:34:03.799
+And the more brains and the more
+collaboration we have in this world,
+
+00:34:04.919 --> 00:34:05.919
+the faster it goes.
+
+00:34:06.699 --> 00:34:10.240
+Another thing I personally see, actually,
+that will be probably more interesting to
+
+00:34:10.280 --> 00:34:11.881
+talk about, I think...
+
+00:34:13.282 --> 00:34:16.206
+The future of this AI
+technology is going to be
+
+00:34:17.167 --> 00:34:18.167
+smaller,
+
+00:34:18.668 --> 00:34:24.235
+specialized models that can run in
+any laptop, any consumer hardware,
+
+00:34:24.796 --> 00:34:29.201
+rather than very huge model that
+can only run in data centers.
+
+00:34:29.842 --> 00:34:30.842
+So you can...
+
+00:34:32.104 --> 00:34:37.927
+Cover all your business needs with
+4, 5, 6 to 10 different specialized
+
+00:34:37.967 --> 00:34:40.848
+models on a workflow, little by little,
+
+00:34:41.608 --> 00:34:42.608
+rather than
+
+00:34:43.169 --> 00:34:45.490
+paying the big tech to get the services.
+
+00:34:46.070 --> 00:34:49.192
+That is something they would
+want to avoid, the big tech,
+
+00:34:49.512 --> 00:34:50.415
+they would want to avoid.
+
+00:34:50.455 --> 00:34:51.455
+And running locally.
+
+00:34:51.734 --> 00:34:53.495
+Yes, running 100% locally.
+
+00:34:54.075 --> 00:34:57.858
+Because you can estimate the
+amount of queries, amount of
+
+00:34:58.639 --> 00:35:02.241
+give and take in
+computation you work with,
+
+00:35:03.142 --> 00:35:05.484
+it's going to be also
+less power consuming.
+
+00:35:06.524 --> 00:35:07.485
+And I
+
+00:35:07.525 --> 00:35:10.087
+think by June next
+year, we're going to see
+
+00:35:11.088 --> 00:35:13.330
+techie companies training their own models
+
+00:35:14.530 --> 00:35:20.355
+And by the end of next year, it's going to
+be every kid in school will start training
+
+00:35:20.395 --> 00:35:21.395
+their own models.
+
+00:35:22.036 --> 00:35:23.036
+And
+
+00:35:23.277 --> 00:35:25.719
+after that, it's going to go
+faster and faster from there.
+
+00:35:26.399 --> 00:35:30.302
+But I have already seen a
+lot of computer scientists
+
+00:35:31.063 --> 00:35:33.545
+taking a very different approach on AI.
+
+00:35:33.585 --> 00:35:37.408
+Like right now, we are
+processing this data online.
+
+00:35:38.228 --> 00:35:44.109
+With VRAM, for example, Mm-hmm. how
+do we process it with another way?
+
+00:35:44.149 --> 00:35:46.110
+For example, how to run a big model like
+
+00:35:46.990 --> 00:35:48.110
+Kimi K3
+
+00:35:48.690 --> 00:35:52.111
+fully in RAM, for example, rather than
+graphic cards and these kind of things.
+
+00:35:52.451 --> 00:35:56.412
+So this kind of research, independent
+research from smaller labs,
+
+00:35:56.552 --> 00:36:00.193
+smaller computer scientists are
+going to go a lot more faster
+
+00:36:01.193 --> 00:36:02.953
+and it will get a lot
+
+00:36:04.394 --> 00:36:05.594
+simpler in a shorter time.
+
+00:36:06.041 --> 00:36:09.663
+Okay, I'm in the side
+of the electrical grid.
+
+00:36:09.883 --> 00:36:10.804
+So
+
+00:36:10.844 --> 00:36:12.145
+following your thoughts,
+
+00:36:13.005 --> 00:36:14.005
+we're going to have
+
+00:36:14.826 --> 00:36:15.787
+more
+
+00:36:15.827 --> 00:36:20.109
+small or tiny language models,
+let's say, running locally.
+
+00:36:20.229 --> 00:36:23.972
+But what does it mean physically? They're
+going to be allocated in the same data
+
+00:36:24.012 --> 00:36:28.915
+center. So we're going to have the same
+infrastructure distributed or we're going
+
+00:36:28.975 --> 00:36:29.975
+to have
+
+00:36:30.075 --> 00:36:34.778
+huge data centers in one place and we're
+going to keep having concentrated demand.
+
+00:36:35.676 --> 00:36:39.780
+No, it's going to be distributed, a lot
+more distributed to your desk level.
+
+00:36:39.820 --> 00:36:40.713
+100%.
+
+00:36:40.753 --> 00:36:46.527
+But running in your computer
+storage and with your own
+
+00:36:46.567 --> 00:36:48.391
+computing. So you are not going to need
+
+00:36:49.574 --> 00:36:50.657
+a data center to run it.
+
+00:36:51.114 --> 00:36:55.557
+So imagine if you have a trained model,
+it's actually really not that hard to make
+
+00:36:56.377 --> 00:36:59.659
+and it's almost free today to do actually.
+
+00:37:00.900 --> 00:37:05.643
+Imagine you train a model, a mini
+model on your company's finances
+
+00:37:06.423 --> 00:37:08.124
+and on German
+
+00:37:09.185 --> 00:37:10.766
+financial regulations, let's say.
+
+00:37:11.926 --> 00:37:13.607
+Yeah, that one would
+be a little bit bigger,
+
+00:37:13.647 --> 00:37:18.146
+but still manageable on
+a gaming PC. you know.
+
+00:37:18.370 --> 00:37:24.193
+But let's say if you train three models
+that are very specialized in one part of
+
+00:37:24.233 --> 00:37:25.233
+your business,
+
+00:37:25.573 --> 00:37:31.517
+and they can only do that part, and you
+run them one by one, you turn on one, you
+
+00:37:31.557 --> 00:37:33.638
+do the computing, you move to the next,
+
+00:37:34.321 --> 00:37:35.321
+and so on.
+
+00:37:36.019 --> 00:37:38.100
+that will be a lot more
+distributed, I believe.
+
+00:37:38.228 --> 00:37:40.889
+Okay, so that's where Apple is
+
+00:37:41.630 --> 00:37:45.171
+targeting with this computer that is
+modular that you can build your own
+
+00:37:45.346 --> 00:37:45.851
+Yes, CPU. yes,
+
+00:37:45.891 --> 00:37:45.887
+GPU.
+
+00:37:45.927 --> 00:37:46.967
+you seen it already, yes.
+
+00:37:47.072 --> 00:37:49.433
+So to have in your house
+your own data center kind of?
+
+00:37:49.890 --> 00:37:55.534
+Exactly, yeah, that's exactly what AMD and
+Nvidia are doing already with these mini
+
+00:37:55.574 --> 00:37:56.574
+PCs, you know.
+
+00:37:56.711 --> 00:38:02.373
+Yeah, so in that sense, your residential
+consumption can be increased,
+
+00:38:03.153 --> 00:38:04.153
+but also
+
+00:38:04.634 --> 00:38:06.935
+in terms of computing
+and energy consumption,
+
+00:38:07.515 --> 00:38:11.476
+how do you see the role of AI in
+flexibility, in flexible demand?
+
+00:38:11.736 --> 00:38:17.298
+Like, if we could be able
+to schedule queries when the
+
+00:38:17.878 --> 00:38:21.359
+energy is cheaper or when
+everybody is sleeping, let's say,
+
+00:38:22.793 --> 00:38:24.814
+Where do you see this
+role, if it's possible?
+
+00:38:25.158 --> 00:38:29.400
+Yes, I have to say, actually, I know a
+little bit about more things because of
+
+00:38:29.440 --> 00:38:32.502
+you guys and the hackathon you organized.
+
+00:38:32.542 --> 00:38:36.744
+The whole area of green ops was
+something that I have heard of, I have
+
+00:38:37.804 --> 00:38:41.646
+read a little bit about, but I went
+really deep into it after that event.
+
+00:38:42.546 --> 00:38:43.546
+And
+
+00:38:43.807 --> 00:38:49.351
+so this is the only technology
+that helps itself on a super
+
+00:38:49.571 --> 00:38:50.712
+accelerated speed.
+
+00:38:51.493 --> 00:38:53.614
+What do I mean by that?
+Like, Self-training.
+
+00:38:53.654 --> 00:38:59.218
+exactly. Like this technology, I mean,
+a lot of technologies were basically the
+
+00:38:59.258 --> 00:39:00.999
+same. For example, the moment we could
+
+00:39:01.880 --> 00:39:06.783
+write emails to each other, we got more
+connected and we got more done as human.
+
+00:39:07.464 --> 00:39:08.464
+So...
+
+00:39:08.865 --> 00:39:12.649
+Having AI next to us, it accelerates
+
+00:39:13.570 --> 00:39:17.495
+speed of good research, speed of
+processing good research, and speed of
+
+00:39:18.840 --> 00:39:20.942
+Acting on that good research, I believe.
+
+00:39:21.903 --> 00:39:26.788
+And for that reason, we're going to see
+a lot of improvement on this specific
+
+00:39:26.848 --> 00:39:31.193
+sector. For example, a company
+with their own data centers,
+
+00:39:32.033 --> 00:39:35.116
+weekend, the computers
+are sleeping. Guess what?
+
+00:39:35.156 --> 00:39:38.767
+You can run a few things until
+Monday morning that people go back
+
+00:39:38.807 --> 00:39:40.282
+You to have work. the work.
+infrastructure there already.
+
+00:39:40.322 --> 00:39:41.322
+Yes.
+
+00:39:41.679 --> 00:39:45.564
+Or rent it out. That's even better.
+You don't need to every time
+
+00:39:46.886 --> 00:39:50.851
+send big requests to Anthropic
+and OpenAI and so on.
+
+00:39:51.352 --> 00:39:55.517
+You can use a little bit of this
+infrastructure that runs the smaller
+
+00:39:55.577 --> 00:39:56.577
+models.
+
+00:39:57.072 --> 00:40:01.853
+And cheaper and also on this digital
+sovereignty that we are supporting in
+
+00:40:01.953 --> 00:40:03.013
+Europe as well because it's
+
+00:40:03.753 --> 00:40:07.394
+critical data and stuff.
+Okay, super interesting.
+
+00:40:07.494 --> 00:40:09.934
+Now we got to the last
+
+00:40:10.514 --> 00:40:13.654
+part of the interview,
+which is a quick fire round.
+
+00:40:13.994 --> 00:40:17.875
+Okay. So just to keep it
+and get a number from you,
+
+00:40:19.175 --> 00:40:22.496
+how much do you think
+that is the real cost of
+
+00:40:23.316 --> 00:40:29.251
+an Good. AI So we have for the
+ChatGPT Plus model, 20 bucks.
+
+00:40:29.491 --> 00:40:30.391
+For
+
+00:40:30.431 --> 00:40:33.813
+an average user, the real
+cost would be 52 bucks.
+
+00:40:34.534 --> 00:40:35.534
+And
+
+00:40:35.655 --> 00:40:36.907
+for a heavy user, $150.
+
+00:40:38.617 --> 00:40:40.198
+175. It's a bit
+
+00:40:41.219 --> 00:40:44.161
+lower than my first estimate.
+This is a little bit more
+
+00:40:44.962 --> 00:40:49.465
+research-based. It's already reduced
+from the research I did six months ago.
+
+00:40:49.505 --> 00:40:50.505
+I have to say that also.
+
+00:40:50.776 --> 00:40:52.184
+so it's also evolving the price.
+
+00:40:52.224 --> 00:40:54.004
+Absolutely. And then
+
+00:40:54.584 --> 00:40:57.745
+on the 200 bucks level for the
+
+00:40:59.165 --> 00:41:01.525
+easy user, 520, the real cost,
+
+00:41:02.426 --> 00:41:08.207
+and up to 3,500 for the heavy user. That
+number is even more than my estimate right
+
+00:41:08.247 --> 00:41:11.288
+now. For example, Claude Max
+
+00:41:12.008 --> 00:41:14.829
+is very much the same number
+I mentioned, 2,000 bucks.
+
+00:41:15.509 --> 00:41:17.489
+Like I'm using Claude Max myself and I'm
+
+00:41:18.189 --> 00:41:19.189
+very much
+
+00:41:20.230 --> 00:41:22.773
+using it up. like All You
+are the way, using yeah.
+
+00:41:22.934 --> 00:41:25.699
+I'm always on the red
+zone, with the rate limit.
+
+00:41:26.540 --> 00:41:29.446
+And it apparently costs
+2000 bucks So for them.
+
+00:41:29.818 --> 00:41:32.099
+in the higher tiers, you
+also have a token limit.
+
+00:41:32.532 --> 00:41:33.079
+Yes, yes.
+
+00:41:33.119 --> 00:41:34.780
+Okay. I thought that it wasn't limited.
+
+00:41:35.000 --> 00:41:35.322
+Okay.
+
+00:41:35.362 --> 00:41:40.743
+No, there was even a controversy on, for
+example, Anthropic claimed we give you
+
+00:41:41.623 --> 00:41:46.804
+up to 10 times more usage. And then
+it turns out some smart people did
+
+00:41:46.844 --> 00:41:49.705
+calculation and realized
+it's not actually up to 10.
+
+00:41:49.785 --> 00:41:53.505
+It's way less. Okay. And they
+adjusted their plan accordingly.
+
+00:41:54.485 --> 00:41:57.586
+But yes, on the higher tier,
+you also have a rate limit.
+
+00:41:57.853 --> 00:42:03.779
+Okay, and what would you say that is
+the more overhyped claim in AI nowadays?
+
+00:42:04.359 --> 00:42:07.461
+That AI is going to take over the human.
+
+00:42:08.041 --> 00:42:09.102
+Yeah, that's definitely.
+
+00:42:10.266 --> 00:42:13.670
+I remember one publication
+in, I think it was The Times
+
+00:42:14.391 --> 00:42:17.714
+or The Guardian in COVID, so it was 2020.
+
+00:42:18.615 --> 00:42:22.039
+The first experiment
+of making an AI writing
+
+00:42:22.619 --> 00:42:26.643
+an article convincing humanity why they're
+not going to take over the humanity.
+
+00:42:28.022 --> 00:42:29.022
+And
+
+00:42:29.983 --> 00:42:32.405
+the thing that I remember
+and it stuck with me is like,
+
+00:42:33.125 --> 00:42:35.246
+why would we even
+
+00:42:36.067 --> 00:42:37.568
+doing it?
+
+00:42:38.388 --> 00:42:43.151
+We want nothing with that. And human
+beings are going to destroy themselves
+
+00:42:43.211 --> 00:42:47.054
+before we're going to do something and
+we're going to be in the audience seeing
+
+00:42:47.094 --> 00:42:48.254
+how you destroy yourself.
+
+00:42:48.393 --> 00:42:50.394
+No, I think that Okay. was
+a little bit of marketing.
+
+00:42:50.434 --> 00:42:53.830
+We still do it to get
+attention, to get the media.
+
+00:42:53.870 --> 00:42:56.596
+looking around. I mean, it's
+good to get the attention,
+
+00:42:57.256 --> 00:43:00.697
+but it's super important how you
+inform people about something,
+
+00:43:00.737 --> 00:43:02.358
+especially about new technologies.
+
+00:43:03.352 --> 00:43:04.272
+Yeah,
+
+00:43:04.312 --> 00:43:08.976
+if you ask me what is the more overhyped,
+I will say that it's to think that AI is
+
+00:43:09.016 --> 00:43:12.478
+for free and just have it
+as granted because it's
+
+00:43:13.739 --> 00:43:15.501
+costly, I'll a couple of thousands.
+
+00:43:16.081 --> 00:43:17.081
+So
+
+00:43:17.682 --> 00:43:23.506
+if you could give us one number for the
+audience to keep in mind about AI, what
+
+00:43:23.546 --> 00:43:24.487
+would it be?
+
+00:43:24.527 --> 00:43:30.081
+I'll give one number and one
+date. Date, June next year.
+
+00:43:30.488 --> 00:43:34.744
+It's going to be super cheap and available
+for everybody to train their own models.
+
+00:43:34.925 --> 00:43:35.925
+Wait, why June?
+
+00:43:36.561 --> 00:43:36.849
+That's an
+
+00:43:36.889 --> 00:43:38.787
+estimate. I think Everybody
+bet, is pushing okay.
+
+00:43:39.064 --> 00:43:41.050
+it and by June next year we will
+
+00:43:41.090 --> 00:43:42.090
+have... And how cheap?
+
+00:43:43.087 --> 00:43:47.612
+It's going to cost almost
+zero from end of next year.
+
+00:43:48.151 --> 00:43:53.273
+For the free, Yes. like the free tier
+is going to have a zero computing cost?
+
+00:43:53.597 --> 00:43:56.320
+Yeah, I mean, for power users, let's say.
+
+00:43:56.555 --> 00:43:59.522
+Okay. If you are a power
+user, the knowledge of...
+
+00:44:00.763 --> 00:44:05.884
+Training your own model will be so
+accessible and easily doable that it will
+
+00:44:05.924 --> 00:44:08.305
+be way cheaper than To train. any. Yes.
+
+00:44:08.908 --> 00:44:13.494
+So that's your bet of end of the next year
+that we're going to see more tiny or small
+
+00:44:13.534 --> 00:44:14.836
+models. Okay.
+
+00:44:15.797 --> 00:44:16.797
+Interesting. And
+
+00:44:17.620 --> 00:44:19.582
+thinking in 2030, 2040,
+
+00:44:20.784 --> 00:44:21.845
+now we are paying like
+
+00:44:22.887 --> 00:44:24.088
+subscription per tokens.
+
+00:44:24.789 --> 00:44:25.789
+Let's say.
+
+00:44:26.351 --> 00:44:27.351
+But do you see it
+
+00:44:28.012 --> 00:44:29.634
+in the future to pay it more
+
+00:44:31.016 --> 00:44:32.016
+like meter?
+
+00:44:32.397 --> 00:44:33.397
+Like
+
+00:44:33.738 --> 00:44:37.402
+not like a fixed cost for
+an amount of tokens, but
+
+00:44:38.163 --> 00:44:41.066
+tokens on demand, let's say?
+Yes. You think that it's?
+
+00:44:41.193 --> 00:44:42.594
+coming?
+
+00:44:43.337 --> 00:44:44.337
+very good question.
+
+00:44:45.298 --> 00:44:48.320
+Sam Altman says that they're
+going to move to metered
+
+00:44:49.320 --> 00:44:53.042
+subscription base. Sorry,
+the metered cost base.
+
+00:44:53.202 --> 00:44:54.202
+That
+
+00:44:54.603 --> 00:45:00.305
+is very true if my earlier assumption on
+making it cheaper in four or five years
+
+00:45:00.365 --> 00:45:04.648
+doesn't happen. If that doesn't
+happen and they don't see it coming,
+
+00:45:04.688 --> 00:45:07.878
+then they will definitely
+move to a heavily usage
+
+00:45:07.918 --> 00:45:11.512
+base. One or another. Yes. If it's
+cheap, it's going to be subscription.
+
+00:45:11.612 --> 00:45:12.854
+If it's expensive,
+
+00:45:13.674 --> 00:45:13.815
+by demand.
+
+00:45:13.855 --> 00:45:15.656
+exactly. That's the way I see it.
+
+00:45:16.797 --> 00:45:17.797
+And
+
+00:45:18.078 --> 00:45:23.621
+yeah, what I hope for, again, is that it
+becomes so much available that every small
+
+00:45:23.661 --> 00:45:26.563
+business, every researcher,
+they do their own model.
+
+00:45:27.724 --> 00:45:30.681
+The environment aspect of it
+is actually also very big.
+
+00:45:30.721 --> 00:45:31.721
+You know, Instead of
+
+00:45:32.446 --> 00:45:35.448
+using this centralized computing heavily,
+
+00:45:36.149 --> 00:45:38.270
+then it's more distributed and
+
+00:45:39.131 --> 00:45:43.218
+I assume it's better. That's not
+my area but I think it's more...
+
+00:45:43.748 --> 00:45:48.392
+Yeah, but it's interesting.
+I imagine asking a query and
+
+00:45:49.132 --> 00:45:52.235
+next to it, okay, if you want the
+answer, it's going to cost you this,
+
+00:45:52.976 --> 00:45:53.976
+kind of.
+
+00:45:54.997 --> 00:45:58.280
+Or you know the price afterwards. Like,
+you ask this, now you have to pay.
+
+00:45:58.320 --> 00:45:58.581
+Yeah.
+
+00:45:58.621 --> 00:46:03.540
+Yes, it happened a lot to people
+using the API-based usage.
+
+00:46:03.580 --> 00:46:09.531
+Like, You can put a little limit on
+the amount of free usage you get from
+
+00:46:09.571 --> 00:46:14.936
+this company. A lot of people forgot.
+Either they got hacked or the system was
+
+00:46:14.976 --> 00:46:15.242
+doing something
+
+00:46:15.282 --> 00:46:18.325
+but what happened crazy.
+with our startup in the US?
+
+00:46:18.725 --> 00:46:22.708
+Like they were billed for billions
+and they said, we didn't know.
+
+00:46:22.748 --> 00:46:24.149
+They went to a trial, they won,
+
+00:46:25.010 --> 00:46:29.113
+and they used everything that they
+learned and they are running now.
+
+00:46:29.273 --> 00:46:31.415
+I don't remember the name of
+the startup, but it's a case.
+
+00:46:31.848 --> 00:46:33.549
+Yeah, okay, I'll have to read about it.
+
+00:46:33.589 --> 00:46:35.610
+That's interesting. But yeah,
+it happened to a lot of people.
+
+00:46:35.650 --> 00:46:38.541
+They forgot to put the cost limit Wow.
+
+00:46:38.651 --> 00:46:42.033
+on their API usage and they
+woke up to a couple thousand,
+
+00:46:42.894 --> 00:46:47.396
+couple tens of thousands bill. And I
+mean, you used it, you have to pay.
+
+00:46:47.976 --> 00:46:49.457
+Okay, and if you
+
+00:46:50.778 --> 00:46:54.540
+would give an advice to the
+small media companies that
+
+00:46:55.281 --> 00:46:56.281
+are watching this,
+
+00:46:56.862 --> 00:46:58.483
+which advice would you give them?
+
+00:46:59.063 --> 00:47:03.568
+Not only SMEs, but to
+anybody listening to this,
+
+00:47:04.710 --> 00:47:05.811
+my advice would be
+
+00:47:06.772 --> 00:47:09.375
+the bottleneck at the moment is training.
+
+00:47:09.495 --> 00:47:12.678
+A lot of people are scared that
+AI is going to replace their job.
+
+00:47:13.119 --> 00:47:14.119
+That is 100% true.
+
+00:47:15.441 --> 00:47:20.643
+How to avoid it? Become an
+AI-native, AI-powered employee.
+
+00:47:21.258 --> 00:47:23.604
+OK, The bottleneck we have is training.
+
+00:47:24.264 --> 00:47:28.785
+The bottleneck is to connect and everybody
+talks the same language when it comes to
+
+00:47:28.865 --> 00:47:31.366
+new technology. Not only
+AI, any new technology.
+
+00:47:31.846 --> 00:47:34.607
+How to adopt it correctly,
+how to adopt it fast.
+
+00:47:35.867 --> 00:47:37.448
+I think companies would
+
+00:47:38.448 --> 00:47:42.249
+need to invest the most money
+not on getting the latest tool,
+
+00:47:42.389 --> 00:47:44.370
+but actually training their people.
+
+00:47:45.531 --> 00:47:48.814
+How does the system work?
+What is a token even?
+
+00:47:49.294 --> 00:47:50.275
+And
+
+00:47:50.315 --> 00:47:52.077
+from there it starts, like give it
+
+00:47:52.657 --> 00:47:56.721
+one or two months after the training and
+every employee is going to be AI powered
+
+00:47:56.801 --> 00:47:57.842
+and they're going to do a lot more.
+
+00:47:58.903 --> 00:48:04.729
+And I think education, training,
+these two are my advice to any
+
+00:48:04.789 --> 00:48:06.170
+company, anybody listening to this.
+
+00:48:06.979 --> 00:48:11.576
+Okay. Wow. Thank you, Kira, for the
+
+00:48:12.296 --> 00:48:13.296
+interview.
+
+00:48:13.657 --> 00:48:16.470
+Thank you also for supporting
+the hackathon that we had a
+
+00:48:17.639 --> 00:48:20.520
+couple of weeks ago.
+What we are doing is...
+
+00:48:21.100 --> 00:48:23.862
+Making a cross-sector events
+also to invite more people,
+
+00:48:23.920 --> 00:48:28.645
+expert in AI and developers into the
+energy sector because we need your
+
+00:48:28.805 --> 00:48:32.808
+knowledge to solve our problem because
+you could see it in that weekend,
+
+00:48:32.848 --> 00:48:37.191
+the experiment of companies bringing the
+challenges that they have been struggling
+
+00:48:37.231 --> 00:48:41.614
+for months and in one weekend they had
+two or three solutions to be tested.
+
+00:48:42.154 --> 00:48:46.219
+So we think that it's a way how to do it.
+
+00:48:46.259 --> 00:48:48.560
+So thank you very much for sharing
+
+00:48:48.600 --> 00:48:49.222
+Thank you for inviting
+
+00:48:49.262 --> 00:48:50.262
+your experience.
+
+00:48:50.743 --> 00:48:53.887
+And if you want to give
+some closing notes,
+
+00:48:54.983 --> 00:48:55.983
+Closing notes.
+
+00:48:56.664 --> 00:48:59.705
+Keep up the good work. I really
+love what you guys are doing.
+
+00:49:00.486 --> 00:49:04.708
+The connecting world into the
+energy sector is really amazing.
+
+00:49:05.908 --> 00:49:09.390
+And looking forward to
+talk more AI at some point.
+
+00:49:09.657 --> 00:49:12.923
+Yeah, we didn't speak about the
+AI Act, European AI Yes, Act,
+
+00:49:12.963 --> 00:49:13.644
+but that's for another
+
+00:49:13.684 --> 00:49:14.185
+episode. that's for
+
+00:49:14.225 --> 00:49:17.354
+another episode. by its own, I think.
+Okay, thank you again Thank you.
+
+00:49:17.751 --> 00:49:20.595
+Again for coming and thanks to the
+community for watching the episode and
+
+00:49:20.695 --> 00:49:23.420
+keep tuned for more. Ciao, ciao.
+
+00:49:23.521 --> 00:49:24.521
+Bye.

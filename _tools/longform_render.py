@@ -3,14 +3,16 @@
 
     python _tools/longform_render.py --timeline timeline.json --video CAM.MP4 --sync sync.json \
         --grade grade.json --framing framing.json --audio youtube_audio.wav --workdir DIR/work \
-        --out DIR/epNNN_youtube.mp4 [--jobs 3] [--steps gfx shots concat final verify]
+        --out DIR/epNNN_youtube.mp4 [--jobs 3] [--steps gfx shots concat final verify] [--patch PATCH.mp4]
 
 gfx:    one Remotion bundle renders the intro/outro cards (H.264) and the overlays (ProRes 4444
         with alpha) listed in the timeline.
 shots:  every shot is its own ffmpeg run straight from the camera file (accurate seek, exact
         frame count): crop, Lanczos scale, the episode grade, light sharpening; cold-open clips
         dip to the brand dark. NVENC, identical settings, so they join without re-encoding.
-        Finished shots are skipped on a rerun.
+        Finished shots are skipped on a rerun. --patch (from _tools/deflicker.py) is laid over the
+        camera frame first, at the ROI in its .json, so the screen in the background stays steady
+        in every shot size. A "card" shot is a still (an opening card) with fades from the dark.
 concat: joins the shots (stream copy) and checks the frame count.
 final:  overlays every graphic at its frame, muxes the -14 LUFS YouTube audio (AAC 320k),
         H.264 High, closed 25-frame GOP (YouTube: half the frame rate), +faststart.
@@ -75,10 +77,20 @@ def gfx(tl, a, W):
     print(f"gfx: {len(jobs)} renders ok")
 
 
-def shot_cmd(s, i, tl, a, W, sync, grade, shots_def):
+def shot_cmd(s, i, tl, a, W, sync, grade, shots_def, patch=None):
     fps = tl["fps"]
     n = s["f1"] - s["f0"]
     out = os.path.join(W, "shots", f"{i:04d}.mp4")
+    if s["kind"] == "card":                     # a still: cover the frame, fade in from and out to the dark
+        d = n / fps
+        # stills (JPEG) are full-range BT.601: convert explicitly, via RGB, to BT.709 video range
+        vf = ["scale=in_range=pc:in_color_matrix=bt601", "format=gbrp",
+              "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos", "crop=1920:1080",
+              "scale=out_color_matrix=bt709:out_range=tv", "format=yuv420p", f"fps={fps}",
+              f"fade=t=in:st=0:d={s.get('fade_in', 0.5):.3f}:color={DARK}",
+              f"fade=t=out:st={d - s.get('fade_out', 0.3):.3f}:d={s.get('fade_out', 0.3):.3f}:color={DARK}", "setsar=1"]
+        return out, n, ["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", str(fps), "-i", s["image"],
+                        "-frames:v", str(n), "-vf", ",".join(vf)] + ENC + [out]
     if s["kind"] == "gap":
         return out, n, ["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c={DARK}:s=1920x1080:r={fps}",
                         "-frames:v", str(n)] + ENC + [out]
@@ -94,15 +106,24 @@ def shot_cmd(s, i, tl, a, W, sync, grade, shots_def):
         d = n / fps
         vf += [f"fade=t=in:st=0:d=0.12:color={DARK}", f"fade=t=out:st={d - 0.12:.3f}:d=0.12:color={DARK}"]
     tc = sync["a"] * s["src0"] + sync["b"]
+    if patch:                                   # deflickered screen: same frame timing as the camera
+        px, py = patch["roi"][:2]
+        return out, n, ["ffmpeg", "-v", "error", "-y", "-ss", f"{tc:.4f}", "-i", a.video, "-ss", f"{tc:.4f}", "-i", patch["path"],
+                        "-frames:v", str(n), "-an", "-filter_complex",
+                        f"[0:v][1:v]overlay={px}:{py}:eof_action=pass," + ",".join(vf + ["setsar=1"]) + "[v]", "-map", "[v]"] + ENC + [out]
     return out, n, ["ffmpeg", "-v", "error", "-y", "-ss", f"{tc:.4f}", "-i", a.video, "-frames:v", str(n), "-an",
                     "-vf", ",".join(vf + ["setsar=1"])] + ENC + [out]
 
 
 def shots(tl, a, W, sync, grade, shots_def):
     os.makedirs(os.path.join(W, "shots"), exist_ok=True)
+    patch = None
+    if a.patch:
+        patch = dict(tebkit.read_json(os.path.splitext(a.patch)[0] + ".json"), path=a.patch)
+        print(f"shots: deflicker patch {os.path.basename(a.patch)} at {patch['roi']}", flush=True)
     todo = []
     for i, s in enumerate(tl["shots"]):
-        out, n, cmd = shot_cmd(s, i, tl, a, W, sync, grade, shots_def)
+        out, n, cmd = shot_cmd(s, i, tl, a, W, sync, grade, shots_def, patch)
         if os.path.exists(out) and nframes(out) == n:
             continue
         if s["kind"] in ("intro", "outro") and not os.path.exists(os.path.join(W, "gfx", f"{s['kind']}.mp4")):
@@ -206,6 +227,7 @@ def main():
         ap.add_argument(f"--{k}", required=True)
     ap.add_argument("--logo", default="_shared/brand/logo/teb-logo-white.png")
     ap.add_argument("--jobs", type=int, default=3)
+    ap.add_argument("--patch", help="deflickered screen patch from _tools/deflicker.py (its .json holds the ROI)")
     ap.add_argument("--steps", nargs="+", default=["gfx", "shots", "concat", "final", "verify"])
     a = ap.parse_args()
     tl, sync = tebkit.read_json(a.timeline), tebkit.read_json(a.sync)
